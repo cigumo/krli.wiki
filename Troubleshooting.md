@@ -11,7 +11,7 @@ Causes:
 Solutions:
 - Make sure the files are properly donwloade and installed.
   - On Steam you can go to the game properties (right-click) and in the LOCAL FILES tab click on VERIFY INTEGRITY OF GAME FILES.
-- See [OpenGL drivers troubleshooting](OpenGLDriversTroubleshooting)
+- See [OpenGL drivers troubleshooting](OpenGL Drivers Troubleshooting)
 
 ## A message appears about OpenGL 2.1 support
 Problem: the following message appears on the screen when launching the game
@@ -25,7 +25,7 @@ Causes:
  
 Solutions:
 - Install the latest drivers from the GPU manufacturer. 
-- Check the driver supports OpenGL 2.1 or later. See [OpenGL drivers troubleshooting](OpenGLDriversTroubleshooting)
+- Check the driver supports OpenGL 2.1 or later. See [OpenGL drivers troubleshooting](OpenGL Drivers Troubleshooting)
 - Upgrade your hardware with a compatible GPU.
 
 ## The game starts but the window is black
@@ -36,7 +36,7 @@ Causes:
 - Not enough VRAM to show the game in the specified resolution
 
 Solutions: 
-- Install updated video drivers from the GPU manufacturer. See [OpenGL drivers troubleshooting](OpenGLDriversTroubleshooting)
+- Install updated video drivers from the GPU manufacturer. See [OpenGL drivers troubleshooting](OpenGL Drivers Troubleshooting)
 - Reduce the game resolution in the game settings window shown when the game is launched.
 - Play the game in lower image quality (HD instead of Full HD).
 
