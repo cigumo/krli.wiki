@@ -11,7 +11,7 @@ Causes:
 Solutions:
 - Make sure the files are properly donwloade and installed.
   - On Steam you can go to the game properties (right-click) and in the LOCAL FILES tab click on VERIFY INTEGRITY OF GAME FILES.
-- See [OpenGL drivers troubleshooting](OpenGL Drivers Troubleshooting)
+- See [OpenGL drivers troubleshooting](OpenGL%20Drivers%20Troubleshooting)
 
 ## A message appears about OpenGL 2.1 support
 Problem: the following message appears on the screen when launching the game
