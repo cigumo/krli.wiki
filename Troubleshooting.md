@@ -1,0 +1,85 @@
+# Troubleshooting guide 
+
+## Windows
+
+### The game does not launch
+
+Causes:
+- The files are corrupted.
+- The system has no OpenGL dirvers installed
+
+Solutions:
+- Make sure the files are properly donwloade and installed.
+  - On Steam you can go to the game properties (right-click) and in the LOCAL FILES tab click on VERIFY INTEGRITY OF GAME FILES.
+- See [OpenGL drivers troubleshooting](OpenGLDriversTroubleshooting)
+
+### A message appears about OpenGL 2.1 support
+Problem: the following message appears on the screen when launching the game
+
+![](i/sdl-opengl-required.png)
+ 
+Causes: 
+- There is a problem with the GPU OpenGL drivers. 
+- The version supported by the current OpenGL drivers is below 2.1. 
+- The hardware does not support OpenGL. 
+ 
+Solutions:
+- Install the latest drivers from the GPU manufacturer. 
+- Check the driver supports OpenGL 2.1 or later. See [OpenGL drivers troubleshooting](OpenGLDriversTroubleshooting)
+- Upgrade your hardware with a compatible GPU.
+
+### The game starts but the window is black
+Problem: the game starts but the window is completely black. You can listen to sounds and the mouse cursor works. 
+
+Causes: 
+- Outdated or incompatible OpenGL drivers
+- Not enough VRAM to show the game in the specified resolution
+
+Solutions: 
+- Install updated video drivers from the GPU manufacturer. See [OpenGL drivers troubleshooting](OpenGLDriversTroubleshooting)
+- Reduce the game resolution in the game settings window shown when the game is launched.
+- Play the game in lower image quality (HD instead of Full HD).
+
+
+### The game shows a blue screen with text
+Problem: there can be many problems that show the blue screen. Keep searching the list below.
+
+#### Blue screen with "OpenGL error: out of memory" message. 
+Cause: the system does not have enough VRAM to run the game. 
+
+Solutions: 
+- Play the game in lower image quality (HD instead of Full HD).
+- Reduce the resolution of your screen and the game.
+- Close other applications or games that might also be using VRAM.
+- Install updated video drivers from the GPU manufacturer.
+- See if your video card has some setting in the drivers or BIOS configuration to increase the VRAM.
+- Install a GPU with at least 512MB VRAM.
+- There are some tricks to increase the VRAM that depend on the GPU. These are just last resort and *not an official solution* as they probably will not work.
+  - Intel HD Graphics 530 trick: https://www.youtube.com/watch?v=Ju7vmU5h0Z8
+
+#### Blue screen with 
+
+### Blue screen with other message
+Cause: it's probably a game bug
+
+Solution: please send the following info to our [support email](mailto:support@ironhidegames.com)
+- a screenshot of the blue screen text that we can read
+- a brief explanation of what was happening in the game (level name or screen, hero, specific attack, etc.)
+- the version of the game (shown in the launch settings window or Credits screen)
+- OS version, GPU model and VRAM size. 
+
+
+### Game looks low resolution with display scaling higher than 100% (Windows only)
+Cause: Windows is configured to show the size of text, apps and other items with a value higher than 100% (display scaling, or high DPI). This is shown in Settings > Display.  The game engine does not support settings over 100%
+
+Solution options:
+- A. Configure the game to disable high DPI settings. 
+  - Find the game executable (from Steam, in the game properties, LOCAL FILES tab, click on BROWSE LOCAL FILES...)
+  - Right click on the exe file
+  - Click on Compatibility tab
+  - Check the "Disable display scaling on high DPI settings" as shown in the image below
+  - Click OK and launch the game as always.
+![](i/windows10-highdpi-disable.png)
+  
+- B. Set the display scaling to 100% in Settings > Display 
+![](i/win10-settings-display.png)

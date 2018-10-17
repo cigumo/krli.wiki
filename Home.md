@@ -1,5 +1,13 @@
 # Kingdom Rush Love2d Wiki
-Hi! This repository is used to report bugs for KRF and KRO PC/Mac/Linux and KRF Android ports. 
+Some versions of Kingdom Rush were ported to the Love2D engine:
+- Kingdom Rush Frontiers
+  - PC/Mac/Linux (kr2-desktop)
+  - Android (kr2-phone)
 
-- Issues [here](https://github.com/cigumo/krli/issues)
+This wiki is a central knowledgebase about the project issues and support questions. 
+
+Index: 
+- Known issues [here](https://github.com/cigumo/krli/issues)
+- [Hardware and software requirements](Requirements)
 - [Troubleshooting Guide](Troubleshooting)
+
