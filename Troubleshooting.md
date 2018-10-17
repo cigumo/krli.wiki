@@ -1,5 +1,7 @@
 # Issues 
 
+Please check the [game requirements](Requirements) before proceeding with this troubleshooting guide.
+
 ## The game does not launch
 
 Causes:
