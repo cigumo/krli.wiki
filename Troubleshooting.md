@@ -1,8 +1,6 @@
-# Troubleshooting guide 
+# Issues 
 
-## Windows
-
-### The game does not launch
+## The game does not launch
 
 Causes:
 - The files are corrupted.
@@ -13,7 +11,7 @@ Solutions:
   - On Steam you can go to the game properties (right-click) and in the LOCAL FILES tab click on VERIFY INTEGRITY OF GAME FILES.
 - See [OpenGL drivers troubleshooting](OpenGLDriversTroubleshooting)
 
-### A message appears about OpenGL 2.1 support
+## A message appears about OpenGL 2.1 support
 Problem: the following message appears on the screen when launching the game
 
 ![](i/sdl-opengl-required.png)
@@ -28,7 +26,7 @@ Solutions:
 - Check the driver supports OpenGL 2.1 or later. See [OpenGL drivers troubleshooting](OpenGLDriversTroubleshooting)
 - Upgrade your hardware with a compatible GPU.
 
-### The game starts but the window is black
+## The game starts but the window is black
 Problem: the game starts but the window is completely black. You can listen to sounds and the mouse cursor works. 
 
 Causes: 
@@ -41,10 +39,10 @@ Solutions:
 - Play the game in lower image quality (HD instead of Full HD).
 
 
-### The game shows a blue screen with text
+## The game shows a blue screen with text
 Problem: there can be many problems that show the blue screen. Keep searching the list below.
 
-#### Blue screen with "OpenGL error: out of memory" message. 
+### Blue screen with "OpenGL error: out of memory" message. 
 Cause: the system does not have enough VRAM to run the game. 
 
 Solutions: 
@@ -57,8 +55,6 @@ Solutions:
 - There are some tricks to increase the VRAM that depend on the GPU. These are just last resort and *not an official solution* as they probably will not work.
   - Intel HD Graphics 530 trick: https://www.youtube.com/watch?v=Ju7vmU5h0Z8
 
-#### Blue screen with 
-
 ### Blue screen with other message
 Cause: it's probably a game bug
 
@@ -69,7 +65,7 @@ Solution: please send the following info to our [support email](mailto:support@i
 - OS version, GPU model and VRAM size. 
 
 
-### Game looks low resolution with display scaling higher than 100% (Windows only)
+## Game looks low resolution with display scaling higher than 100% (Windows only)
 Cause: Windows is configured to show the size of text, apps and other items with a value higher than 100% (display scaling, or high DPI). This is shown in Settings > Display.  The game engine does not support settings over 100%
 
 Solution options:

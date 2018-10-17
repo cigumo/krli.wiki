@@ -1,6 +1,4 @@
-# OpenGL drivers troubleshooting
-
-## Download updated drivers (Windows)
+# Download updated drivers (Windows)
 - First you need to determine the manufacturer of your GPU to download the proper drivers.
   - the dxdiag.exe tool can help you
   - also windows "Device Manager" app can help you determine it.
@@ -10,9 +8,9 @@
   - Nvidia: https://www.nvidia.com/drivers
   - AMD: https://www.amd.com/drivers
 
-## Checking the OpenGL version currently supported in your system
+# Checking the OpenGL version currently supported in your system
 
-### 1. Check for basic drivers install (Win)
+## 1. Check for basic drivers install (Win)
   - Click Start -> Run in the taskbar
   - Type 'dxdiag', and the dxdiag application should show up (if you have DirectX installed)
   - Click the dxdiag application to run it
@@ -21,7 +19,7 @@
 
 ![](i/dxdiag.png)
 
-### 2. Check for OpenGL support (Win/macOS)
+## 2. Check for OpenGL support (Win/macOS)
 - WARNING: this require installing a third party software. Do it at your own risk.
 - download, install and run [OpenGL Extensions Viewer](http://realtech-vr.com/admin/glview).
 - the supported OpenGL version appears in the Summary page, in black bold font.
@@ -32,7 +30,7 @@ Otherwise the game might not launch, or launch and crash after a few screens.
 
 ![](i/glextviewer.png)
 
-## Testing if the game engine works
+# Testing the game engine
 As a way to determine if the problem is with the game or your system (hardware/software) you can download the game engine and try it separately. 
 
 - WARNING: this require installing a third party software. Do it at your own risk.
@@ -43,8 +41,8 @@ As a way to determine if the problem is with the game or your system (hardware/s
 - Run love.exe
 - You should see an image like the one below. 
 - If love.exe does not launch or the screen is black or corrupted, the game will not run. 
-  - Try downloading updated drivers
-  - Check the display color depth is 32
+  - Try downloading updated GPU drivers with OpenGL 3+ support.
+  - Check the display color depth is 32-bit.
 
 ![](i/nogame-0-10-2.png)
 
