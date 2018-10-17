@@ -25,7 +25,7 @@ Causes:
  
 Solutions:
 - Install the latest drivers from the GPU manufacturer. 
-- Check the driver supports OpenGL 2.1 or later. See [OpenGL drivers troubleshooting](OpenGL Drivers Troubleshooting)
+- Check the driver supports OpenGL 2.1 or later. See [OpenGL drivers troubleshooting](OpenGL%20Drivers%20Troubleshooting)
 - Upgrade your hardware with a compatible GPU.
 
 ## The game starts but the window is black
@@ -36,7 +36,7 @@ Causes:
 - Not enough VRAM to show the game in the specified resolution
 
 Solutions: 
-- Install updated video drivers from the GPU manufacturer. See [OpenGL drivers troubleshooting](OpenGL Drivers Troubleshooting)
+- Install updated video drivers from the GPU manufacturer. See [OpenGL drivers troubleshooting](OpenGL%20Drivers%20Troubleshooting)
 - Reduce the game resolution in the game settings window shown when the game is launched.
 - Play the game in lower image quality (HD instead of Full HD).
 
