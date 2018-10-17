@@ -47,6 +47,9 @@ Problem: there can be many problems that show the blue screen. Keep searching th
 ### Blue screen with "OpenGL error: out of memory" message. 
 Cause: the system does not have enough VRAM to run the game. 
 
+It looks like this: 
+![](i/blue-screen-oom.jpg)
+
 Solutions: 
 - Play the game in lower image quality (HD instead of Full HD).
 - Reduce the resolution of your screen and the game.
@@ -59,6 +62,9 @@ Solutions:
 
 ### Blue screen with other message
 Cause: it's probably a game bug
+
+It looks like this: 
+![](i/blue-screen-game.jpg)
 
 Solution: please send the following info to our [support email](mailto:support@ironhidegames.com)
 - a screenshot of the blue screen text that we can read
