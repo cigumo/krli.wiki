@@ -10,4 +10,5 @@ Index:
 - Known issues [here](https://github.com/cigumo/krli/issues)
 - [Hardware and software requirements](Requirements)
 - [Troubleshooting Guide](Troubleshooting)
-- [Releases Changelog](Changelog)
+- Changelogs
+  - [kr3-desktop (KRO Win/Mac/Linux)](kr3-desktop-changelog)
