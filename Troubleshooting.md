@@ -28,8 +28,8 @@ Solutions:
 - Check the driver supports OpenGL 2.1 or later. See [OpenGL drivers troubleshooting](OpenGL%20Drivers%20Troubleshooting)
 - Upgrade your hardware with a compatible GPU.
 
-## The game starts but the window is black
-Problem: the game starts but the window is completely black. You can listen to sounds and the mouse cursor works. 
+## The game starts but the window is black or white.
+Problem: the game starts but the window is completely black/white.
 
 Causes: 
 - Outdated or incompatible OpenGL drivers
