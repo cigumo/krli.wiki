@@ -10,7 +10,8 @@
 
 # Checking the OpenGL version currently supported in your system
 
-## 1. Check for basic drivers install (Win)
+## 1. Check for basic drivers install 
+### Windows
   - Click Start -> Run in the taskbar
   - Type 'dxdiag', and the dxdiag application should show up (if you have DirectX installed)
   - Click the dxdiag application to run it
@@ -18,6 +19,10 @@
   - If the manufacturer is 'blank' and the driver name is 'VGA.DLL', there is no driver installed in your system, and you need to go to the manufacturer website to download and install one.
 
 ![](i/dxdiag.png)
+
+### Linux + Steam
+- On the Steam client, click the menu named HELP > System Information. 
+- Scroll to the Video Card section and you will see the OpenGL version and VRAM the system has.
 
 ## 2. Check for OpenGL support (Win/macOS)
 - WARNING: this require installing a third party software. Do it at your own risk.
