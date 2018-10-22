@@ -9,7 +9,7 @@ Causes:
 - The system has no OpenGL dirvers installed
 
 Solutions:
-- Make sure the files are properly donwloade and installed.
+- Make sure the files are properly donwloaded and installed.
   - On Steam you can go to the game properties (right-click) and in the LOCAL FILES tab click on VERIFY INTEGRITY OF GAME FILES.
 - See [OpenGL drivers troubleshooting](OpenGL%20Drivers%20Troubleshooting)
 
