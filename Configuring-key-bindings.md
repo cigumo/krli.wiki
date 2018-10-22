@@ -12,6 +12,8 @@ Available key bindings:
 - key_hero_2 : secondary hero rally point change, defaults to 5
 - key_wave : send next wave, defaults to w
 
+Some keys have special names. Use this list to find it: https://love2d.org/wiki/KeyConstant
+
 This example shows how to add a key binding: the number 3 on the numeric keypad to the hero ultimate. (Make sure you add a ; at the end of the line).
 ```
 local obj1 = {
@@ -19,5 +21,4 @@ local obj1 = {
    ... (rest of the settings)
 }
 ```
-Some keys have special names. Use this list to find it: https://love2d.org/wiki/KeyConstant
 
