@@ -13,3 +13,4 @@ Index:
 - Changelogs
   - [kr3-desktop (KRO Win/Mac/Linux)](kr3-desktop-changelog)
 - [Logging game errors](Logging-game-errors)
+- [Manually configuring key bindings](Configuring-key-bindings)
