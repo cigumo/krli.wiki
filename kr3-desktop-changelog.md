@@ -1,5 +1,24 @@
 # Kingdom Rush Origins | PC/Mac/Linux
 
+## kr3-desktop-1.0.5 (2018-10-22)
+- mitigates cigumo/krli#408 - reduces initial flash in thunder to a 0.5 sec ramp
+- improves cigumo/krli#385 - ads configurable key bindings by manually editing settings.lua
+- mitigates cigumo/krli#408 - screen flashing is very unpleasant to people with sensitivity and epileptics / Killcreek2
+- fixes cigumo/krli#410 - Missing Spider Goddess tower/power block laugh / Void Dream
+- fixes cigumo/krli#409 - Missing bravebark melee attack sound / Void Dream
+- fixes cigumo/krli#347 - Bravebark's Branchball health limit / sunnydaler
+- adds version and flushes file when using -log_file
+- kr3: fixes Spider Goddess long range attack started before hit time
+- mitigates cigumo/krli#402 - Almost tripled Spider Goddess' attack speed compared to mobile / Void Dream
+- changes shaders p_drop_shadow.c and p_bands.c to be OpenGL ES 2.0 compatible
+
+## kr3-desktop-1.0.3
+- fixes cigumo/krli#401 - Reinforcement shout when summoned needs to be toned down or eliminated / Tman
+- fixes cigumo/krli#394 - Faerie Dragon attack sounds missing
+- fixes cigumo/krli#397 - Forest Keeper taunts play only one sound / Rindotokishi
+- fixes cigumo/krli#383 - timelapsed Bandersnatch stays on the level forever / Corobo
+- fixes cigumo/krli#395 - Regson path skill is not considered when leveling up / Rindotokishi
+
 ## kr3-desktop-1.0.2
 - fixes cigumo/krli#378 - Catapult bug when killed in stage five / Szynka013
 - fixes cigumo/krli#377 - removes option to have fullscreen + highdpi
