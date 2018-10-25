@@ -9,3 +9,6 @@ The procedure to switch to a specific branch (named "beta" in this example) is a
 - Click CLOSE (5)
 
 To return to the default game version, perform the same procedure selecting NONE from the list in (4). 
+
+![](i/steam-branch-1.png)
+![](i/steam-branch-2.png)
