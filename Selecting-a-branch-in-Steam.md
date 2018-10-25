@@ -7,6 +7,8 @@ The procedure to switch to a specific branch (named "beta" in this example) is a
 - Click CHECK CODE (3)
 - Select the branch from the list, "beta" in the example (4)
 - Click CLOSE (5)
+- Wait for the download. 
+- The name of the game will have the branch name between brackets ("[beta]" in this example).
 
 To return to the default game version, perform the same procedure selecting NONE from the list in (4). 
 
