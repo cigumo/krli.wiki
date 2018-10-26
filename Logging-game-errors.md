@@ -27,12 +27,12 @@ On Steam, do this:
 - take a snapshot of the blue game window
 - take a snapshot of the black console text
 - *close the game window*
-- *after closing the game window* copy the kro_log.txt file from your save games dir.
+- *after closing the game window* copy the kro_log.txt file from your [save games dir](https://love2d.org/wiki/love.filesystem).
 - send the snapshots and the file to us [via email](mailto:support@ironhidegames.com). 
 
 ## B. If an error occurs that does not produce a crash (eg. a soldier freezes or something similar) do this
 - pause the game immediately
 - *close the game window*
-- *after closing the game window* copy the kro_log.txt file from your save games dir.
+- *after closing the game window* copy the kro_log.txt file from your [save games dir](https://love2d.org/wiki/love.filesystem).
 - send us the file [via email](mailto:support@ironhidegames.com).
 
