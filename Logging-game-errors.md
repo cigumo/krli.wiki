@@ -37,8 +37,8 @@ On Steam, do this:
 - send us the file [via email](mailto:support@ironhidegames.com).
 
 # Save game directory locations
-- Windows XP: C:\\Documents and Settings\\**username**\\Application Data\\*game*
-- Windows 7/8/10: C:\Users\**username**\AppData\Roaming\**game**
+- Windows XP: C:\\Documents and Settings\\**username**\\Application Data\\**game**
+- Windows 7/8/10: C:\\Users\\**username**\\AppData\Roaming\\**game**
 - Mac: /Users/**username**/Library/Application Support/**game**
 - Linux: ~/.local/share/**game**
 
