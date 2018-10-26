@@ -27,12 +27,21 @@ On Steam, do this:
 - take a snapshot of the blue game window
 - take a snapshot of the black console text
 - *close the game window*
-- *after closing the game window* copy the kro_log.txt file from your [save games dir](https://love2d.org/wiki/love.filesystem).
+- *after closing the game window* copy the kro_log.txt file from your save games dir.
 - send the snapshots and the file to us [via email](mailto:support@ironhidegames.com). 
 
 ## B. If an error occurs that does not produce a crash (eg. a soldier freezes or something similar) do this
 - pause the game immediately
 - *close the game window*
-- *after closing the game window* copy the kro_log.txt file from your [save games dir](https://love2d.org/wiki/love.filesystem).
+- *after closing the game window* copy the kro_log.txt file from your save games dir.
 - send us the file [via email](mailto:support@ironhidegames.com).
 
+# Save game directory locations
+- Windows XP: C:\Documents and Settings\((username))\Application Data\((game))\
+- Windows 7/8/10: C:\Users\((username))\AppData\Roaming\((game))
+- Mac: /Users/((username))/Library/Application Support/((game))/
+- Linux: ~/.local/share/((game))/
+
+Notes: 
+- ((username)): the name of the user you're using to login in the computer
+- ((game)): kingdom_rush_origins or kingdom_rush_frontiers
