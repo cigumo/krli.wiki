@@ -31,9 +31,9 @@ On Steam, do this:
 - send the snapshots and the file to us [via email](mailto:support@ironhidegames.com). 
 
 ## B. If an error occurs that does not produce a crash (eg. a soldier freezes) do this
-- pause the game immediately
-- *close the game window*
-- *after closing the game window* copy the kro_log.txt file from your save games dir.
+- pause the game immediately (if possible).
+- **close the game window**
+- **after** closing the game window copy the kro_log.txt file from your save games dir.
 - send us the file [via email](mailto:support@ironhidegames.com).
 
 # Save game directory locations
