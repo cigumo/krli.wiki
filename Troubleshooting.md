@@ -1,4 +1,4 @@
-# Issues 
+# PC/Mac/Linux Issues 
 
 Please check the [game requirements](Requirements) before proceeding with this troubleshooting guide.
 
@@ -87,3 +87,19 @@ Solution options:
   
 - B. Set the display scaling to 100% in Settings > Display 
 ![](i/win10-settings-display.png)
+
+
+# Android Issues
+
+## Error code 19 
+Error code 19 means that Google Play Services crashed because it found the Saved Games feature disabled.
+
+After the error shows up, the game works as expected, but cloud save and other google play services are disabled. 
+
+According to Google, the cache refreshes at least once every 24 hours, so the error should go away after a day or so. If you want to speed up the process, you can clean the cache manually following these instructions:
+- On your android phone or tablet, open your Settings app, then go to *Apps*
+- At the top of the screen, tap More (three vertical dots) and then *Show system*
+- Scroll down and tap *Google Play services*
+- Tap *Storage* > *Clear Cache*.
+- Then, tap *Manage Space* > *Clear all data*
+- Launch the game 
