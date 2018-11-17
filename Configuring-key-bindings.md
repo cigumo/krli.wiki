@@ -1,6 +1,6 @@
 We are planning to change the launch window and include a key bindings configurator. 
 
-In the meantime, you can configure them manually by editing the settings.lua file in your save game directory, and restarting the game. 
+In the meantime, you can configure them manually by editing the **settings.lua** file in your save game directory, and restarting the game. 
 
 WARNING: changing the settings.lua file might lead to the game not starting. If that happens, delete the settings.lua file and the game will create a new one. 
 
