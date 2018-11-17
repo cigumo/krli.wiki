@@ -10,6 +10,7 @@ Available key bindings:
 - key_pow_3 : hero ultimate key, defaults to 3
 - key_hero_1 : main hero rally point change, defaults to 4
 - key_hero_2 : secondary hero rally point change, defaults to 5
+- key_hero_3 : Durax clones rally point change, defaults to 6
 - key_wave : send next wave, defaults to w
 
 Some keys have special names. Use this list to find it: https://love2d.org/wiki/KeyConstant
