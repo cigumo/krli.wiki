@@ -3,7 +3,6 @@
 ## kr3-desktop-1.2.0 (NOT YET RELEASED)
 - adds Hulking Rage stages
 - adds new heroes: Razz & Rags, Lilith and Durax.
-
 - fixes cigumo/krli#484 - kill raggified enemies with kill_all_enemies
 - fixes cigumo/krli#458 - check malik's xp point / sunnydaler
 - fixes cigumo/krli#379 - Eridan running in place
