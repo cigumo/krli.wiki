@@ -1,5 +1,86 @@
 # Kingdom Rush Origins | PC/Mac/Linux
 
+## kr3-desktop-1.2.0 (NOT YET RELEASED)
+- adds Hulking Rage stages
+- adds new heroes: Razz & Rags, Lilith and Durax.
+
+- fixes cigumo/krli#484 - kill raggified enemies with kill_all_enemies
+- fixes cigumo/krli#458 - check malik's xp point / sunnydaler
+- fixes cigumo/krli#379 - Eridan running in place
+- fixes cigumo/krli#483 - Wave 14 icon of Blood Quarry is glitched / sunnydaler
+- fixes cigumo/krli#230 - Arivan has trouble targeting Bandersnatch / sunnydaler
+- fixes cigumo/krli#316 - Renegades spawn along with Drider from cocoon / Franisz
+- fixes cigumo/krli#321 - wild magus eldritch fails on teleport / sunnydaler
+- fixes cigumo/krli#322 - Intro not skipped on Unseelie Court restart / sunnydaler
+- fixes cigumo/krli#350 - change renegades to avoid last service damage / sunnydaler
+- fixes cigumo/krli#351 -  Eldritch Doom overrides last service on mobile. / sunnydaler
+- kr3: fixes mod_freeze with perython carrier, adjusts freeze offset
+- fixes cigumo/krli#368 - Frozen Cloud Stalkers are pink / sunnydaler
+- fixes cigumo/krli#416 - Ranged Barracks shoot faster on Steam / sunnydaler
+- kr3: shows fireball damage_icon for tower_baby_ashbite and soldier_baby_ashbite
+- all-desktop: shows all damage_icon types in infobar
+- fixes cigumo/krli#421 - baby ashbite removed when killed while changing rally point / Arozin
+- fixes cigumo/krli#411 - Simcity achievement cannot be earned on Unseelie Court / Enforcer
+- fixes cigumo/krli#349 - changes special plants/crystals reset in debug
+- won't fix cigumo/krli#419 - sorcere's stone is lethal or not / sunnydaler
+- fixes cigumo/krli#422 - damage icon in onfo bar for many units / Arozin
+- fixes cigumo/krli#423 - Damage icon in tower upgrade preview is wrong for mages / Derek
+- fixes cigumo/krli#465 - damage type of Lilith's Infernal Wheel / sunnydaler
+- fixes cigumo/krli#466 - the mining sound is heard in Beheader's Seat / sunnydaler
+- fixes cigumo/krli#467 - Durax's movement speed in long distance is slower. / sunnydaler
+- fixes cigumo/krli#468 - Bloodsydian has no electric arc around it / sunnydaler
+- fixes cigumo/krli#469 - Infernal Wheel leaves no flame on bosses / sunnydaler
+- fixes cigumo/krli#475 - Lilith's Fallen Angels stuns Bram / sunnydaler
+- fixes cigumo/krli#472 - Xin's ultimate does nothing to bosses. / sunnydaler
+- fixes cigumo/krli#471 - Durax's ultimate cannot be used on Spider Goddess. / sunnydaler
+- fixes cigumo/krli#473 - Loss of control of Durax's copy / sunnydaler
+- fixes cigumo/krli#474 - Durax's Shard Lance misses on the rolling Bandersnatch / sunnydaler
+- fixes cigumo/krli#470 - Bram instantly kills Vez'nan's demon / sunnydaler
+- fixes cigumo/krli#348 - Vez'nan's Demon can be killed by Red Cap's Death Strike / sunnydaler
+- fixes cigumo/krli#426 - Scourger Banshee triggers Sylvan Curse / sunnydaler
+- fixes cigumo/krli#477 - Perythons drop their cargo when facing Faustus. / sunnydaler
+- fixes cigumo/krli#478 - Razz's ultimate needs an X-sign for the non-targets. / sunnydaler
+- kr3: fixes hero_rag bunnies going through faerie trail / sunnydaler
+- fixes cigumo/krli#479 - Steam Razz cannot polymorph bunnies in Unseelie Court Iron / sunnydaler
+- kr3: fixes missing painter gnome decal in stage 11
+- fixes cigumo/krli#481 - Gnoll Burner's torch burns Rag's crotch / sunnydaler
+- fixes cigumo/krli#428 - achievement counters are not increased in stage 15
+- kr3: fixes kamihare anchor points
+- kr3: reimplements mod_rag_raggified reusing the original enemy entity
+- kr3: fixes enemy_twilight_avenger shield to properly re insert in entities
+- kr3: fixes rabbit_kamihare entering waterfalls / sunnydaler
+- kr3: fixes hero_rag kamihare looking in the wrong direction / sunnydaler
+- fixed cigumo/krli#429 - Wave icon is missing for the wave 14 of The Ascent / DarkSide
+- fixes cigumo/krli#461 - ettin and magi do not regenerate while stunned on Steam / sunnydaler
+- fixes cigumo/krli#462 - bastion tower details / sunnydaler
+- updates infobar to show immune instead of hp points for immune enemies
+- fixes cigumo/krli#430 - Banshee regains health bar after passing portal / DarkSide
+- fixes cigumo/krli#424 - Rambo Style ach. not counting burst damage / February
+- fixes cigumo/krli#107 - ranged barracks, reinforcements, and Awoks almost never hit hyenas / kevin32
+- fixes cigumo/krli#444 - Ogre Magi share not just pain but also the fate / sunnydaler
+- fixes cigumo/krli#455 - crystal arcane was not working / sunnydaler
+- fixes cigumo/krli#442 - Description Durax ultimate damage wrong / sunnydaler
+- kr3: improves hero_baby_malik fissure positions to emulate original
+- fixes cigumo/krli#440 - A crevice in the cave on Beheader's Seat. / sunnydaler
+- fixes cigumo/krli#445 - Only one meteor in Lilith ultimate / sunnydaler
+- fixes cigumo/krli#446 - Wrong display on wave icons in Beheader's Seat / sunnydaler
+- fixes cigumo/krli#447 - Lilith Fallen Angels damage is glitched / sunnydaler
+- fixes cigumo/krli#438 - Ranger's sprite is displayed over the units / sunnydaler
+- fixes cigumo/krli#439 - Enemies give gold when they are transformed to dolls / sunnydaler
+- kr3: changes ultimate pointer to area style for Lilith and Rags
+- fixes cigumo/krli#441 - No taunt for Lilith in the Hero Room / sunnydaler
+- fixes cigumo/krli#449 - Razz says a taunt at the beginning / sunyydaler
+- fixes cigumo/krli#453 - Durax freezes on death. / sunnydaler
+- fixes cigumo/krli#451 - Galadrian's Wall Heroic does not proceed after wave 5. / sunnydaler
+- fixes cigumo/krli#450 - Bastion in the Heroic,Iron of Galadrian's Wall. / sunnydaler
+- fixes cigumo/krli#436, fixes cigumo/krli#437 - disable Durax clone levelup, fix cristallites cooldown
+- fixes cigumo/krli#452 - Malik's earthquake damage is lower than mobile / sunnydaler
+- kr3: changes Lilith ultimate angels damage to the description numbers
+- fixes tower bastion info
+- prevents hero_elves_archer_ultimate from firing in faerie trails
+- adds custom key shortcut processing for hero_durax clones
+- screen_settings: adds localization
+
 ## kr3-desktop-1.0.5 (2018-10-22)
 - mitigates cigumo/krli#408 - reduces initial flash in thunder to a 0.5 sec ramp
 - improves cigumo/krli#385 - ads configurable key bindings by manually editing settings.lua
