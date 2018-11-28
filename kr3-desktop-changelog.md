@@ -75,7 +75,6 @@
 - fixes cigumo/krli#436, fixes cigumo/krli#437 - disable Durax clone levelup, fix cristallites cooldown
 - fixes cigumo/krli#452 - Malik's earthquake damage is lower than mobile / sunnydaler
 - kr3: changes Lilith ultimate angels damage to the description numbers
-- fixes tower bastion info
 - prevents hero_elves_archer_ultimate from firing in faerie trails
 - adds custom key shortcut processing for hero_durax clones
 - screen_settings: adds localization
