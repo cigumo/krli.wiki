@@ -1,8 +1,31 @@
 # Kingdom Rush Origins | PC/Mac/Linux
 
-## kr3-desktop-1.2.0 (NOT YET RELEASED)
+## kr3-desktop-1.2.0
+New features: 
 - adds Hulking Rage stages
 - adds new heroes: Razz & Rags, Lilith and Durax.
+
+Fixes and improvements:
+- fixes cigumo/krli#494 - Lilith xp gain is too slow / sunnydaler
+- fixes cigumo/krli#496 - crimson sentence misses / sunnydaler
+- fixes cigumo/krli#489 - Stunned avenger will have high armor even while melee blocked / VirtualTT
+- kr3: adds check to Golden Longbows to skip targets already marked
+- fixes cigumo/krli#486 - Timelapsed Boomshroom in Fangus Breeder duplicates / VirtualTT
+- fixes cigumo/krli#495 - Durax's prism shoots at ground level with fliers / sunnydaler
+- fixes cigumo/krli#501 - stage 1 glitch to the left of the top flag / sunnydaler
+- kr3: fixes tower unlocking in encyclopedia without bulding / sunnydaler
+- adds level check for notification icon_signals
+- kr3: adds encyclopedia entries for R2
+- fixes cigumo/krli#497 - blood ogre initial cooldown missing / sunnydaler
+- fixes cigumo/krli#499 - middle two holders in galadrians wall heroic/iron can't be selected / sunnydaler
+- kr3: fixes crystal_unstable range and kill/infuse selection
+- fixes cigumo/krli#487 - Stage covers seen in Crystal Lake / VirtualTT
+- fixes cigumo/krli#490 - overlapping level select iron/heroic subtitle in russian / StiGMaT
+- fixes cigumo/krli#492 - truncated russian text in encyclopedia / StiGMaT
+- adds build and upgrade sounds to tower bastion
+- fixes cigumo/krli#485 - limit retina display resolution on macOS
+- fixes cigumo/krli#406 - intel linux mesa 13 and older glsl compiler glitches
+- kr3: adds missing hulking rage textures
 - fixes cigumo/krli#484 - kill raggified enemies with kill_all_enemies
 - fixes cigumo/krli#458 - check malik's xp point / sunnydaler
 - fixes cigumo/krli#379 - Eridan running in place
