@@ -1,5 +1,22 @@
 # Kingdom Rush Origins | PC/Mac/Linux
 
+## kr3-desktop-1.2.1 (2018-12-06)
+- kr3/stage13: trims grid to minimize heroes standing on air
+- fixes cigumo/krli#518 - implements sprite.hidden_count
+- fixes cigumo/krli#521 - Bravebark stuck in Bram's stair / sunnydaler
+- fixes cigumo/krli#517 - razorboar raggified while charing moves faster after spell wears out / sunnydaler
+- fixes cigumo/krli#519 - Ogre Magi shield aura does not honor silence or death
+- fixes cigumo/krli#506 - Check the CD of the merged bloodsydian's arc animation / sunnydaler
+- fixes cigumo/krli#503 - Baby Malik is not healed by Catha / sunnydaler
+- fixes cigumo/krli#504 - Durax ultimate damage in hero room different / sunnydaler
+- fixes cigumo/krli#505 - Xin's Inspire does not affect secondary heroes / sunnydaler
+- fixed cigumo/krli#512 - enemy with the blasting curse explodes on transformation / Oamlair
+- fixes cigumo/krli#509 - raggifying magi should remove the shield aura immediately / sunnydaler
+- fixes cigumo/krli#510 - Wild Magus does not cast Ward of Disruption on Blood Ogres / sunnydaler
+- kr3: prevents hero_veznan_ultimate from spawning demon in non-walkable areas
+- fixes cigumo/krli#515, fixes cigumo/krli#511 - changes how hero_rag raggify filters enemies and prevents non walkable areas
+- fixes cigumo/krli#507 - rock appearing while the perython was in timelapse / SealDarklight
+
 ## kr3-desktop-1.2.0
 New features: 
 - adds Hulking Rage stages
