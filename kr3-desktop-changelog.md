@@ -7,7 +7,6 @@
 - kr3: changes mac binary SDL.framework per Mac AppStore rejection (Accessibility request in Mojave)
 - kr3: removes COMING SOON text in heroroom plates per Mac AppStore rejection
 - fixes cigumo/krli#534 - Arivan with stone dance and Gnoll Burner issues / sunnydaler
-- adds build path per build alias, archival to dist tools and linux standalone
 - kr3: nerfing Lilith's infernal wheel per Sunnydaler request
 
 ## kr3-desktop-1.2.1 (2018-12-06)
