@@ -1,5 +1,31 @@
 # Kingdom Rush Origins | PC/Mac/Linux
 
+## kr3-desktop-1.2.5 (2018-12-19)
+- fixes cigumo/krli#523 - regson ultimate should stun bosses
+- modifies cigumo/krli#489 - changes avenger to drop to unshielded when stunned
+- fixes cigumo/krli#556 - charge sfx is still played when silenced Razorboars face soldiers / sunnydaler
+- kr3: fixes typo in Lilith skill description
+- fixes cigumo/krli#516 - magi not dying upon bram's defeat / sunnydaler
+- fixes cigumo/krli#520 - stage 17 black bars issue in top path
+- fixes cigumo/krli#554 - Hyena sound missing in hulking rage / sunnydaler
+- fixes cigumo/krli#552 - Bladesingers should not parry Bram's attacks / sunnydaler
+- fixes cigumo/krli#531 - Bonus barracks' rally point at the start of Royal Gardens campaign / sunnydaler
+- fixes cigumo/krli#543 - Faustus's hit animation is different from mobile / sunnydaler
+- fixes cigumo/krli#533 - Gnolls die but still spawn Blood Gnolls / sunnydaler
+- fixes cigumo/krli#537 - Gnolls give gold upon transformation / sunnydaler
+- fixes cigumo/krli#538 fixes cigumo/krli#539 - Towers and units ignore Magi that was teleported / sunnydaler
+- fixes cigumo/krli#529 - Veznan's demon is not immune to Drider's poison / sunnydaler
+- fixes cigumo/krli#528 - Mobile Veznan's demon burns enemy with its melee attacks / sunnydaler
+- fixed cigumo/krli#527 - Bravebark branchball not properly interrupted
+- fixes cigumo/krli#542 - Perythons don't drop stone/Gnawer when affected by Catha's sleep
+- fixes cigumo/krli#549 - Instakill and Freeze interactions / sunnydaler
+- closes cigumo/krli#544 - Malik Unchained achievement pops up too early / sunnydaler
+- fixes cigumo/krli#546 - Gnolls spawn from bush give gold on death / sunnydaler
+- fixes entrance paths and wave flags in stage 01
+- fixes cigumo/krli#547 - Bloodsydian teleport nullifies Vindicator. / sunnydaler
+- fixes cigumo/krli#548 - HEM sometimes shoots less than 3 bolts. / sunnydaler
+- fixed cigumo/krli#549 - Instakill and Freeze interactions / sunnydaler
+
 ## kr3-desktop-1.2.4 (2018-12-08)
 - kr3: removes COMING SOON text in heroroom plates per Mac AppStore rejection (missing ipad textures)
 
