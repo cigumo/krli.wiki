@@ -1,5 +1,9 @@
 # Kingdom Rush Origins | PC/Mac/Linux
 
+## kr3-desktop-1.2.6 (2018-12-20)
+- fixes cigumo/krli#560 - raggified face-hugging Stalker leaves soldier frozen / sunnydaler
+- fixes cigumo/krli#542 - changes mod_timelapse and mod_teleport stun moment in time and perython_carrier detects them
+
 ## kr3-desktop-1.2.5 (2018-12-19)
 - fixes cigumo/krli#523 - regson ultimate should stun bosses
 - modifies cigumo/krli#489 - changes avenger to drop to unshielded when stunned
