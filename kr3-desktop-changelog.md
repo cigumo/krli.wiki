@@ -1,5 +1,66 @@
 # Kingdom Rush Origins | PC/Mac/Linux
 
+## kr3-desktop-1.3.1 (2019-01-16)
+New features: 
+- adds Bittering Rancor stages
+- adds new heroes: Bruce and Lynn
+
+- fixes cigumo/krli#564 - Conflagration does not damage Cloud Stalkers. /sunnydaler
+- fixes cigumo/krli#625 - Evoker's healing /sunnydaler
+- fixes cigumo/krli#621 - Hermetic Insight description needs to be changed. /sunnydaler
+- fixes cigumo/krli#627 - Demon's ranged attack not happening while melee fighting /sunnydaler
+- fixes cigumo/krli#626 - Eerie Gardner duration /sunnydaler
+- fixes cigumo/krli#522 - Review kro_sfx_lilith_soulreaper[op1].ogg / sunnydaler
+- fixes cigumo/krli#561 - Gnolls during Bloodsydian transformation. /sunnydaler
+- fixes cigumo/krli#618 - Explosion overlaps Gnome's disintegration.
+- fixes cigumo/krli#584 - CDs of Harasser's arrow volley and shadow jump
+- kr3: fixes hoplite not summoning while melee fighting /sunnydaler
+- fixes cigumo/krli#567 - Forest Keepers do not throw upgraded spears to the enemies they are blocking. /sunnydaler
+- kr3: fixes soldier forest and blade not acknowledgeing multiple power level updates
+- mitigates cigumo/krli#620 - bolt that teleports the target does not deal damage to it. /sunnydaler
+- fixes cigumo/krli#607 - Explosions of Razz&Ragz's bunnies is drawn on top of building on Unseele Court map /VirtualTT
+- fixes cigumo/krli#563 - The slave patrol Gnawer on the right is not aimable with Thunderbolt /sunnydaler
+- fixes cigumo/krli#565 - Golden Longbow sfx problems. /sunnydaler
+- fixes cigumo/krli#566 - Eerie Gardener is missing a sound effect on Steam. /sunnydaler
+- fixes cigumo/krli#568 - Runed Bears' sfx problems. /sunnydaler
+- fixes cigumo/krli#573 - Moon Forged Blades is glitched /sunnydaler
+- fixes cigumo/krli#610 - Waterfall sound is missing in Waterfall Traile and Crystal Lake /sunnydaler
+- fixes cigumo/krli#612 - Mounted Avenger's HP swap between casual/normal / sunnydaler
+- fixes cigumo/krli#614 - Son of Mactans is missing a sound effect when it comes down a thread. /sunnydaler
+- kr3: fixes eb_bajnimen not ranging blocked soldier / sunnydaler
+- fixes cigumo/krli#613 - Drizzt is missing the running sound effect. /sunnydaler
+- fixes cigumo/krli#615 - Bruce's Ultimate ending sound is missing. /sunnydaler
+- kr3: fixes paralyzing_tree stun duration / sunnydaler
+- fixes cigumo/krli#617 - 3 sec respawn time on Durax copy's status bar /sunnydaler
+- fixes cigumo/krli#608 - (refactor of armor inc/dec) Weakening Curse and Avenger's shield / sunnydaler
+- fixes cigumo/krli#602 - enemies sometimes move faster after Curse of Despair wears off. / sunnydaler
+- fixes cigumo/krli#569 - Timelapse is missing a sound effect. /sunnydaler
+- fixes cigumo/krli#574 - Drider should not breed from heroes. /sunnydaler
+- fixes cigumo/krli#575 - Eldritch Blade should have a chance of slaying. /sunnydaler
+- fixes cigumo/krli#576 - when Kingsguard's lifetime is up, they are auto-killed. /sunnydaler
+- fixes cigumo/krli#570 - Arcane Sentinel is missing a sound effect. / sunnydaler
+- fixes cigumo/krli#605 - Magic Shackles for Screecher Bats /sunnydaler
+- fixes cigumo/krli#579 - Greenlings are immune to Drider's poison, while Bravbark isn't. /sunnydaler
+- fixes cigumo/krli#578 - Poisoned units should not spawn Drider unless killed. /sunnydaler
+- fixes cigumo/krli#580 - Harasser should not shadow-jump and dodge Branchball. /sunnydaler
+- fixes cigumo/krli#587 - soldier_rag is immune to poison on steam
+- fixes cigumo/krli#588 - Son of Mactans' poison attack pattern /sunndaler
+- fixes cigumo/krli#577 - Missing animations in Bravebark's attacks /sunnydaler
+- fixes cigumo/krli#583 - Faustus Liquid Fire cooldown too slow on steam / sunnydaler
+- fixes cigumo/krli#599 - Liquid fire flame animation is not shown on Baj'Nimen /sunnydaler
+- fixes cigumo/krli#600 - Baj'Nimen's health regen / sunnydaler
+- fixes cigumo/krli#591 - Curse of Despair does not reduce some bosses' damage. /sunnydaler
+- fixes cigumo/krli#603 - Curse of Despair has no effect on Bandersnatch / sunnydaler
+- fixes cigumo/krli#589 - Lynn casts Weakening Curse on enemies without any resistance. /sunnydaler
+- kr3: fixes mod_drider_poison offset / sunnydaler
+- kr3: fixes lynn's fate sealed explosion not shown when the mod is hidden
+- fixes cigumo/krli#604 - fire and poison are displayed on Lynn's feet /sunnydaler
+- kr3: updates info portratis for R2 enemies
+- fixes cigumo/krli#593 - Fate Sealed animation is missing on certain enemies. / sunnydaler
+- fixes cigumo/krli#594 - Hex Fury should deal extra damage to cursed enemies / sunnydaler
+- fixes last service and fate sealed explosion position for flying enemies
+- fixes cigumo/krli#571 - Thunderbolt's slowdown factor reversed / sunnydaler
+
 ## kr3-desktop-1.2.6 (2018-12-20)
 - fixes cigumo/krli#560 - raggified face-hugging Stalker leaves soldier frozen / sunnydaler
 - fixes cigumo/krli#542 - changes mod_timelapse and mod_teleport stun moment in time and perython_carrier detects them
