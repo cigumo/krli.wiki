@@ -5,6 +5,7 @@ New features:
 - adds Bittering Rancor stages
 - adds new heroes: Bruce and Lynn
 
+Fixes and improvements: 
 - fixes cigumo/krli#564 - Conflagration does not damage Cloud Stalkers. /sunnydaler
 - fixes cigumo/krli#625 - Evoker's healing /sunnydaler
 - fixes cigumo/krli#621 - Hermetic Insight description needs to be changed. /sunnydaler
