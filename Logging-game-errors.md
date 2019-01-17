@@ -11,7 +11,7 @@ On Steam, do this:
 ## Once the game crashes with a blue screen do this: 
 - take a snapshot of the blue screen
 - take a snapshot of the black console text
-- send them both to us [via email]((mailto:support@ironhidegames.com)
+- send them both to us [via email](mailto:support@ironhidegames.com)
 
 # Enabling an error log
 We might ask you for an error log, which will show us more details preceding the crash. 
