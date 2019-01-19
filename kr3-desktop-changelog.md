@@ -1,5 +1,14 @@
 # Kingdom Rush Origins | PC/Mac/Linux
 
+## kr3-desktop-1.3.2 (2019-01-18)
+- kr3-desktop fixes cigumo/krli#628 - Weakening Curse freezes Golem briefly. /sunnydaler
+- fixes cigumo/krli#629 - Forest Keepers' ranged attacks often miss flying enemies. /sunnydaler
+- fixes cigumo/krli#630 - Eerie Gardner is triggered on blocked enemies (also stunned) /sunnydaler
+- kr3: fixes soldier_blade blade dance to repeat attacks in the same target
+- fixes cigumo/krli#631 - Bladesingers don't Blade-Dance Cloud Stalkers. /sunnydaler
+- fixes cigumo/krli#632 - No "crit" chance on Golden Longbows' short-range shot /sunnydaler
+- fixes keyboard shortcut for durax deleted from settings.file
+
 ## kr3-desktop-1.3.1 (2019-01-16)
 New features: 
 - adds Bittering Rancor stages
