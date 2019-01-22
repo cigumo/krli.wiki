@@ -1,5 +1,11 @@
 # Kingdom Rush Origins | PC/Mac/Linux
 
+## kr3-desktop-1.3.3 (2019-01-21)
+- kr3-desktop origin/kr3-desktop kr3/hero_lynn: fixes normal melee attacks dealing extra damage when cursed
+- fixes cigumo/krli#637 - Bleeding mark offset on running Blood Servant and Hyena /sunnydaler
+- fixes cigumo/krli#531 again - Bonus barracks' rally point at the start of Royal Gardens campaign /sunnydaler
+- fixes cigumo/krli#530 - Heretic freezes for unknown reason. /sunnydaler
+
 ## kr3-desktop-1.3.2 (2019-01-18)
 - kr3-desktop fixes cigumo/krli#628 - Weakening Curse freezes Golem briefly. /sunnydaler
 - fixes cigumo/krli#629 - Forest Keepers' ranged attacks often miss flying enemies. /sunnydaler
