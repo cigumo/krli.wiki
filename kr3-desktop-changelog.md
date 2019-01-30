@@ -7,7 +7,7 @@
 - fixes cigumo/krli#530 - Heretic freezes for unknown reason. /sunnydaler
 
 ## kr3-desktop-1.3.2 (2019-01-18)
-- kr3-desktop fixes cigumo/krli#628 - Weakening Curse freezes Golem briefly. /sunnydaler
+- fixes cigumo/krli#628 - Weakening Curse freezes Golem briefly. /sunnydaler
 - fixes cigumo/krli#629 - Forest Keepers' ranged attacks often miss flying enemies. /sunnydaler
 - fixes cigumo/krli#630 - Eerie Gardner is triggered on blocked enemies (also stunned) /sunnydaler
 - kr3: fixes soldier_blade blade dance to repeat attacks in the same target
