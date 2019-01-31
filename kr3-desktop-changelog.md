@@ -1,5 +1,9 @@
 # Kingdom Rush Origins | PC/Mac/Linux
 
+## kr3-desktop-1.3.4 (2019-01-31)
+- fixes emeies not attacking while melee fighting Forest Keepers and other soldiers
+- kr3: fixes random crash with Bajnimen
+
 ## kr3-desktop-1.3.3 (2019-01-21)
 - kr3/hero_lynn: fixes normal melee attacks dealing extra damage when cursed
 - fixes cigumo/krli#637 - Bleeding mark offset on running Blood Servant and Hyena /sunnydaler
