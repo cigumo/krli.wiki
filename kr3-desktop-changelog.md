@@ -1,5 +1,8 @@
 # Kingdom Rush Origins | PC/Mac/Linux
 
+## kr3-desktop-1.3.5 (2019-02-04)
+- kr3: fixes eb_bajnimen infinite loop in rare cases with dead melee soldiers
+
 ## kr3-desktop-1.3.4 (2019-01-31)
 - fixes emeies not attacking while melee fighting Forest Keepers and other soldiers
 - kr3: fixes random crash with Bajnimen
