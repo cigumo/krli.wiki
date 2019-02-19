@@ -1,5 +1,88 @@
 # Kingdom Rush Origins | PC/Mac/Linux
 
+## kr3-desktop-1.4.3 (2019-02-18)
+- kr3: adds impossible diff changes from gerson 2019-02-18-08:51
+- fixes cigumo/krli#686 - Bladesingers should be able to parry fireball. /sunnydaler
+- fixes cigumo/krli#685 - Gnoll Burner and Dark Spitter don't range Arivan when he has stones. /sunnydaler
+- mitigtes cigumo/krli#585 - Bandersnatch now hits flying heroes
+- fixes cigumo/krli#683 - Shadowspawn and Dark spitters pics are switched in the New enemy popup. /VirtualTT
+- fixes cigumo/krli #562 - Malik's Earthquake sometimes does not stun enemies. /sunnydaler
+- fixes cigumo/krli#532 - mobile Arivan's freeze stops Ettin and Ogre Magi from regenerating. /sunnydaler
+- fixes cigumo/krli#636 - Scourger's whiplash attack /sunnydaler
+- fixes cigumo/krli#640 - Harassers arrow volley is missing initial cooldown. / sunnydaler
+- fixes cigumo/krli#682 - stage 21 wave flags 2 and 3 interchanged
+
+## kr3-desktop-1.4.2 (2019-02-15)
+New features: 
+- adds Forgotten Treasures stages
+- adds new heroes: Wilbur and Phoenix
+- adds new Impossible difficulty level
+- adds Supreme Defender achievement
+
+Fixes and improvements:
+- kr3: adds impossible diff changes from gerson 2019-02-14-16:20
+- kr3: adds impossible diff changes from gerson 2019-02-13-14:53
+- kr3: removes religious connotations in Japanese translation of Peerless Defender
+- kr3: updates Peerless Defender translations for ja (Aix) and ko (Sunnydaler)
+- kr3: adds impossible diff changes from gerson 2019-02-13-09:27
+- kr3: adds impossible diff changes from gerson 2019-02-12-09:03
+- kr3: Peerless Defender achievement description and icon
+- enables HARD_MODE achievement for the desktop (Supreme Defender)
+- fixes cigumo/krli#642 - Kamihare hits flying enemies.
+- fixes cigumo/krli#680 - razz mod offset / sunnydaler
+- fixes cigumo/krli#681 - catha tale spawns facehug offset (also bruce) / sunnydaler
+- fixes cigumo/krli#643 - Arcane Sentinel - hit effect offset /sunnydaler
+- fixes cigumo/krli#646 - Forest Keepers - Circle of Life healing amount
+- fixes cigumo/krli#647 - Timelapse interaction with razorboar rage / sunnydaler
+- fixes cigumo/krli#670 - Enemy's bleeding effect is shown on flying heroes.
+- fixes cigumo/krli#672 - ultimate phoenix egg should hit flying enemies / sunnydaler
+- fixes cigumo/krli#674 - fix letterboxing for aspects less than 4:3
+- fixes cigumo/krli#675 - malicia and fire mod
+- fixes cigumo/krli#644 - Catha summons pixies when placed near the throne where Malicia is sitting on. /sunnydaler
+- fixes cigumo/krli#677 - Shadowspawn and spitters pics are wrong in the encyclopedia / sunnydaler
+- animation_db: fixes old bug that could lead to random crashes or animations disappearing
+- prevents double removes in same tick (fixes cigumo/krli#407 and others)
+- fixes cigumo/krli#641 - Burst Arrows - hit offset
+- mitigates cigumo/krli#657 - blood pact / mounted avenger and instakills / explosions
+- kr3: changes regson ultimate (vindicator) to not show explosion fx
+- kr3: changes sentence instakill to not show explosion effect
+- fixes cigumo/krli#658 - review wilbur rockets / sunnydaler
+- fixes cigumo/krli#661 - changes catapult rock damage type to physical
+- kr3: changes bandersnatch damage type to physical
+- kr3: changes hero_rag hammertime damage to physical.
+- kr3: adds DAMAGE_FX_NOT_EXPLODE for arivan seal_of_fire no explosion fx
+- kr3: changes eb_balrog damage type to phyisical (allowing blade soldiers to parry)
+- fixes cigumo/krli#648 - bravebark's ultimate spikes are more distributed over the area.
+- fixes cigumo/krli#659 - Lynn charm of misfortune and dark spitter / sunnydaler
+- kr3: fixes mod_drider and mod_dark_spitters removed while changing soldiers rally point
+- kr3: reduces shadow champion hit offset to 40
+- fixes cigumo/krli#650 - soldier_elves_denas_guard do not use reinforcements constructor
+- kr3: fixes dark spitters spit sound and not affecting wilbur,faustus
+- kr3: fixes gnoll_burner torch not hitting hero_wilbur
+- kr3: changes hero_wilbur drones target to give priority to nearby enemies
+- kr3: increases hero_wilbur drones flight height
+- kr3: fixes hero_phoenix flaming circle triggering (min enemies count, max towers count, priority nearest)
+- kr3: configures hero_phoenix hit fx without offset
+- kr3: adds bullet.hit_fx_ignore_hit_offset to ray_simple and missile
+- kr3: fixes hero_phoenix ranged attack cooldown and shoot time
+- kr3: fixes hero_phoenix crash on death when inmolate is level 0
+- kr3: removes hero_wilbur shots min range
+- kr3: improves hero_wilbur missiles initial target selection
+- kr3: changes mod_spider_web to remove mod_dark_spitters
+- kr3: fixes mod_dark_spitters damage
+- kr3: changes shadow champion attack damage to physical
+- kr3: fixes darkspitter ranged attack cooldown
+- kr3: removes low armor text from shadowspawn info card
+- kr3: adds missing encyclopedia icons for R4 enemies
+- kr3: removes mod_dark_spitters and aura_bullet_balrog on boss death
+- kr3: fixes lava_fireball_controller to not being interrupted by next wave and inactive in boss fight
+- kr3: removes regeneration from Dark Spitter and Shadow Champion info cards
+- kr3: adds angle tracking to arivan fireball particles
+- kr3: adds orange blood fx to forgotten treasure enemies
+- kr3: removes regeneration from Dark Spitter and Shadow Champion descriptions
+- kr3: fixes mod_gnoll_boss not being applied properly
+- fixes cigumo/krli#586 - Heavy Load upgrade makes victims not to explode when killed by druids. /sunnydaler
+
 ## kr3-desktop-1.3.5 (2019-02-04)
 - kr3: fixes eb_bajnimen infinite loop in rare cases with dead melee soldiers
 
