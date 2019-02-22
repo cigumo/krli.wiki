@@ -1,5 +1,13 @@
 # Kingdom Rush Origins | PC/Mac/Linux
 
+## kr3-desktop-1.4.4 (2019-02-22)
+- kr3: fixes the impossible difficulty button enabled always
+- kr3: changes supreme defender achievement to be given along with peerless
+- fixes cigumo/krli#688 - Godieth's spitting priority
+- fixes cigumo/krli#687 - Blood Pact is not cancelled when Shadow Champion explodes.
+- fixes cigumo/krli#690 - Burning effect offset on veznan
+- fixes cigumo/krli#692 - Shadowspwn spawned from a corpse gives gold
+
 ## kr3-desktop-1.4.3 (2019-02-18)
 - kr3: adds impossible diff changes from gerson 2019-02-18-08:51
 - fixes cigumo/krli#686 - Bladesingers should be able to parry fireball. /sunnydaler
