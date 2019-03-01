@@ -3,9 +3,11 @@
 ## kr3-desktop-1.4.6 (2019-03-01)
 - kr3: adds impossible diff changes from gerson 2019-03-01-12:12
 - kr3: adds impossible diff changes from gerson 2019-02-28-18:06
-- kr3: adds impossible diff changes from gerson 2019-02-25-08:48
 - fixes cigumo/krli#703 - games_script#L10943 ogre magi shield
+
+## kr3-desktop-1.4.5 (2019-02-27)
 - fixes cigumo/krli#697 - Bloodsydian - teleport's safe node from the exit  / sunnydaler
+- kr3: adds impossible diff changes from gerson 2019-02-25-08:48
 
 ## kr3-desktop-1.4.4 (2019-02-22)
 - kr3: fixes the impossible difficulty button enabled always
