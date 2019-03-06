@@ -1,5 +1,8 @@
 # Kingdom Rush Origins | PC/Mac/Linux
 
+## kr3-desktop-1.4.8 (2019-03-06)
+- fixes crash with achievements comparison when playing veteran/impossible
+
 ## kr3-desktop-1.4.7 (2019-03-04)
 - fixes cigumo/krli#704 - revive + spit death while rally change hides soldier /sunnydaler
 - fixes cigumo/krli#706 - Wilbur's boom box, Rags' boom bunnies, and cloud stalkers /sunnydaler
