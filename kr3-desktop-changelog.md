@@ -1,5 +1,13 @@
 # Kingdom Rush Origins | PC/Mac/Linux
 
+## kr3-desktop-1.4.7 (2019-03-04)
+- fixes cigumo/krli#704 - revive + spit death while rally change hides soldier /sunnydaler
+- fixes cigumo/krli#706 - Wilbur's boom box, Rags' boom bunnies, and cloud stalkers /sunnydaler
+- fixes cigumo/krli#709 - Immolation fail
+- fixes cigumo/krli#708 - Phoenix should not put Ring of Fire on barracks /sunnydaler
+- fixes cigumo/krli#710 - Ring of Fire on special towers. /sunnydaler
+- fixes cigumo/krli#705 - dark spitters should hold advance while ranging
+
 ## kr3-desktop-1.4.6 (2019-03-01)
 - kr3: adds impossible diff changes from gerson 2019-03-01-12:12
 - kr3: adds impossible diff changes from gerson 2019-02-28-18:06
