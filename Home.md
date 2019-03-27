@@ -3,6 +3,8 @@ Some versions of Kingdom Rush were ported to the Love2D engine:
 - Kingdom Rush Frontiers
   - PC/Mac/Linux (kr2-desktop)
   - Android (kr2-phone)
+- Kingdom Rush Origins
+  - PC/Mac/Linux (kr3-desktop)
 
 This wiki is a central knowledgebase about the project issues and support questions. 
 
