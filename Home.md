@@ -15,6 +15,7 @@ This wiki is a central knowledgebase about the project issues and support questi
 - [Troubleshooting Guide](Troubleshooting)
 - Changelogs
   - [kr3-desktop (KRO Win/Mac/Linux)](kr3-desktop-changelog)
+  - [kr3-phone (KRO Android)](kr3-phone-changelog)
 - [Logging game errors](Logging-game-errors)
 - [Manually configuring key bindings](Configuring-key-bindings)
 - [Choosing a beta branch in Steam](Selecting-a-branch-in-Steam)
