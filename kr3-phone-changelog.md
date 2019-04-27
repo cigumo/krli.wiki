@@ -1,5 +1,14 @@
 # Changelog - Kingdom Rush Origins | Android
 
+## kr3-phone kr3-phone-4.0.09 (2019-04-26)
+- fixes cigumo/krli#813 - Units belly hugged by mantaray /sunnydaler
+- fixes cigumo/krli#814 - facebook and twitter links are interchanged /sunnydaler
+- mitigates cigumo/krli#809 - young ashbite can't target mantarays properly /sunnydaler
+- all-phone: changes default language to the one reported by the android device
+- all-phone: updates NotoSansCJK fonts to include Yen and Won symbols
+- kr2-phone: adds offerall for players that bought them at some point
+- kr3-phone: adds offerall to offerall4 for player that bought them at some point
+
 ## kr3-phone kr3-phone-4.0.07 (2019-04-20)
 - image_db: implements parallel image file loading and image/canvas creation
 - image_db: adds garbage collection between canvas loads to clean up images faster
