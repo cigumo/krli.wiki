@@ -1,5 +1,9 @@
 # Changelog - Kingdom Rush Origins | Android
 
+## kr3-phone kr3-phone-4.0.10 (2019-05-01)
+- fixes crash after upgrade a saved game with Wilbur selected
+- fixes cigumo/krli#818 - paths too short in phone
+
 ## kr3-phone kr3-phone-4.0.09 (2019-04-26)
 - fixes cigumo/krli#813 - Units belly hugged by mantaray /sunnydaler
 - fixes cigumo/krli#814 - facebook and twitter links are interchanged /sunnydaler
