@@ -1,10 +1,15 @@
-# Changelog - Kingdom Rush Origins | Android
+*** kr3-phone-4.0.13
+- kr3-phone huawei: filters offers depending on AppGallery active/inactive status
+- adds beta tester credits
 
-## kr3-phone kr3-phone-4.0.10 (2019-05-01)
+*** kr3-phone-4.0.11
+- all-phone: adds firebase analytic for offer shown and product purchase
+
+*** kr3-phone-4.0.10 (2019-05-01)
 - fixes crash after upgrade a saved game with Wilbur selected
 - fixes cigumo/krli#818 - paths too short in phone
 
-## kr3-phone kr3-phone-4.0.09 (2019-04-26)
+*** kr3-phone-4.0.09 (2019-04-26)
 - fixes cigumo/krli#813 - Units belly hugged by mantaray /sunnydaler
 - fixes cigumo/krli#814 - facebook and twitter links are interchanged /sunnydaler
 - mitigates cigumo/krli#809 - young ashbite can't target mantarays properly /sunnydaler
@@ -13,7 +18,7 @@
 - kr2-phone: adds offerall for players that bought them at some point
 - kr3-phone: adds offerall to offerall4 for player that bought them at some point
 
-## kr3-phone kr3-phone-4.0.07 (2019-04-20)
+*** kr3-phone-4.0.07 (2019-04-20)
 - image_db: implements parallel image file loading and image/canvas creation
 - image_db: adds garbage collection between canvas loads to clean up images faster
 - fixes cigumo/krli#804 - hero room: default skill cannot be trained before clicking it / reaperz
@@ -23,12 +28,12 @@
 - fixes cigumo/krli#802 - can't see the full waves name if you are zoomed out / reaperz
 - storage_mappings: adds missing seen kr3 bosses import keys
 
-## kr3-phone-4.0.06 (2019-04-19)
+*** kr3-phone-4.0.06 (2019-04-19)
 - fixes cigumo/krli#800 - stage 15 boss fight pan/zoom does not work
 - image_db: uses canvas instead of images to store textures (IMPORTANT CHANGE)
 - kr3-phone: flops arrow and decal_arrow
 
-## kr3-phone-4.0.05 (2019-04-18)
+*** kr3-phone-4.0.05 (2019-04-18)
 - kr3-phone: fixes restore of saved endless scores
 - kr3-phone: fixes hero restore from saved inapps
 - mitigates cigumo/krli#790 - achievements not kept when upgrading /sunnydaler
@@ -50,13 +55,13 @@
 - fixes cigumo/krli#786 - catapults never appears in endless / sunnydaler
 - fixes cigumo/krli#792 - cannot upgrade forest keepers / Echo
 
-## kr3-phone-4.0.04
+*** kr3-phone-4.0.04
 - build-android.sh: allows building 32 and 64 bit bytecompiled apk/obb sets
 - kr3-phone: bumps to 4.0.03
 - all-phone: prevents crash when hero skill from slot is unknown
 - kr3-phone: fixes storage_mapping for heroes.status.hero_elves_archer.skills.multishoot
 
-## kr3-phone-4.0.01 
+*** kr3-phone-4.0.01 
 - updates dist documentation and scripts
 - fixes cigumo/kr-love#745 - exclamation mark doesn't go away /sunnydaler
 - kr3-phone: adds power button block
@@ -89,5 +94,6 @@
 - kr3-phone: fixes build and texture packer
 - kr3-phone: adds iphonehd_etc1 textures
 
-## kr3-phone-4.0.0-alpha 
+*** kr3-phone-4.0.0-alpha 
 - first phone alpha release
+
