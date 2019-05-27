@@ -1,9 +1,7 @@
-# Kingdom Rush Origins | PC/Mac/Linux
-
-## kr3-desktop-1.4.8 (2019-03-06)
+** kr3-desktop-1.4.8 (2019-03-06)
 - fixes crash with achievements comparison when playing veteran/impossible
 
-## kr3-desktop-1.4.7 (2019-03-04)
+** kr3-desktop-1.4.7 (2019-03-04)
 - fixes cigumo/krli#704 - revive + spit death while rally change hides soldier /sunnydaler
 - fixes cigumo/krli#706 - Wilbur's boom box, Rags' boom bunnies, and cloud stalkers /sunnydaler
 - fixes cigumo/krli#709 - Immolation fail
@@ -11,16 +9,16 @@
 - fixes cigumo/krli#710 - Ring of Fire on special towers. /sunnydaler
 - fixes cigumo/krli#705 - dark spitters should hold advance while ranging
 
-## kr3-desktop-1.4.6 (2019-03-01)
+*** kr3-desktop-1.4.6 (2019-03-01)
 - kr3: adds impossible diff changes from gerson 2019-03-01-12:12
 - kr3: adds impossible diff changes from gerson 2019-02-28-18:06
 - fixes cigumo/krli#703 - games_script#L10943 ogre magi shield
 
-## kr3-desktop-1.4.5 (2019-02-27)
+*** kr3-desktop-1.4.5 (2019-02-27)
 - fixes cigumo/krli#697 - Bloodsydian - teleport's safe node from the exit  / sunnydaler
 - kr3: adds impossible diff changes from gerson 2019-02-25-08:48
 
-## kr3-desktop-1.4.4 (2019-02-22)
+*** kr3-desktop-1.4.4 (2019-02-22)
 - kr3: fixes the impossible difficulty button enabled always
 - kr3: changes supreme defender achievement to be given along with peerless
 - fixes cigumo/krli#688 - Godieth's spitting priority
@@ -28,7 +26,7 @@
 - fixes cigumo/krli#690 - Burning effect offset on veznan
 - fixes cigumo/krli#692 - Shadowspwn spawned from a corpse gives gold
 
-## kr3-desktop-1.4.3 (2019-02-18)
+*** kr3-desktop-1.4.3 (2019-02-18)
 - kr3: adds impossible diff changes from gerson 2019-02-18-08:51
 - fixes cigumo/krli#686 - Bladesingers should be able to parry fireball. /sunnydaler
 - fixes cigumo/krli#685 - Gnoll Burner and Dark Spitter don't range Arivan when he has stones. /sunnydaler
@@ -40,7 +38,7 @@
 - fixes cigumo/krli#640 - Harassers arrow volley is missing initial cooldown. / sunnydaler
 - fixes cigumo/krli#682 - stage 21 wave flags 2 and 3 interchanged
 
-## kr3-desktop-1.4.2 (2019-02-15)
+*** kr3-desktop-1.4.2 (2019-02-15)
 New features: 
 - adds Forgotten Treasures stages
 - adds new heroes: Wilbur and Phoenix
@@ -111,22 +109,22 @@ Fixes and improvements:
 - kr3: fixes mod_gnoll_boss not being applied properly
 - fixes cigumo/krli#586 - Heavy Load upgrade makes victims not to explode when killed by druids. /sunnydaler
 
-## kr3-desktop-1.3.5 (2019-02-04)
+*** kr3-desktop-1.3.5 (2019-02-04)
 - kr3: fixes eb_bajnimen infinite loop in rare cases with dead melee soldiers
 
-## kr3-desktop-1.3.4 (2019-01-31)
+*** kr3-desktop-1.3.4 (2019-01-31)
 - fixes emeies not attacking while melee fighting Forest Keepers and other soldiers
 - kr3: fixes random crash with Bajnimen
 - sets Bajnimen gold to 0
 
-## kr3-desktop-1.3.3 (2019-01-21)
-- kr3/hero_lynn: fixes normal melee attacks dealing extra damage when cursed
+*** kr3-desktop-1.3.3 (2019-01-21)
+- kr3-desktop origin/kr3-desktop kr3/hero_lynn: fixes normal melee attacks dealing extra damage when cursed
 - fixes cigumo/krli#637 - Bleeding mark offset on running Blood Servant and Hyena /sunnydaler
 - fixes cigumo/krli#531 again - Bonus barracks' rally point at the start of Royal Gardens campaign /sunnydaler
 - fixes cigumo/krli#530 - Heretic freezes for unknown reason. /sunnydaler
 
-## kr3-desktop-1.3.2 (2019-01-18)
-- fixes cigumo/krli#628 - Weakening Curse freezes Golem briefly. /sunnydaler
+*** kr3-desktop-1.3.2 (2019-01-18)
+- kr3-desktop fixes cigumo/krli#628 - Weakening Curse freezes Golem briefly. /sunnydaler
 - fixes cigumo/krli#629 - Forest Keepers' ranged attacks often miss flying enemies. /sunnydaler
 - fixes cigumo/krli#630 - Eerie Gardner is triggered on blocked enemies (also stunned) /sunnydaler
 - kr3: fixes soldier_blade blade dance to repeat attacks in the same target
@@ -134,7 +132,7 @@ Fixes and improvements:
 - fixes cigumo/krli#632 - No "crit" chance on Golden Longbows' short-range shot /sunnydaler
 - fixes keyboard shortcut for durax deleted from settings.file
 
-## kr3-desktop-1.3.1 (2019-01-16)
+*** kr3-desktop-1.3.1 (2019-01-16)
 New features: 
 - adds Bittering Rancor stages
 - adds new heroes: Bruce and Lynn
@@ -196,11 +194,11 @@ Fixes and improvements:
 - fixes last service and fate sealed explosion position for flying enemies
 - fixes cigumo/krli#571 - Thunderbolt's slowdown factor reversed / sunnydaler
 
-## kr3-desktop-1.2.6 (2018-12-20)
+*** kr3-desktop-1.2.6 (2018-12-20)
 - fixes cigumo/krli#560 - raggified face-hugging Stalker leaves soldier frozen / sunnydaler
 - fixes cigumo/krli#542 - changes mod_timelapse and mod_teleport stun moment in time and perython_carrier detects them
 
-## kr3-desktop-1.2.5 (2018-12-19)
+*** kr3-desktop-1.2.5 (2018-12-19)
 - fixes cigumo/krli#523 - regson ultimate should stun bosses
 - modifies cigumo/krli#489 - changes avenger to drop to unshielded when stunned
 - fixes cigumo/krli#556 - charge sfx is still played when silenced Razorboars face soldiers / sunnydaler
@@ -226,16 +224,16 @@ Fixes and improvements:
 - fixes cigumo/krli#548 - HEM sometimes shoots less than 3 bolts. / sunnydaler
 - fixed cigumo/krli#549 - Instakill and Freeze interactions / sunnydaler
 
-## kr3-desktop-1.2.4 (2018-12-08)
+*** kr3-desktop-1.2.4 (2018-12-08)
 - kr3: removes COMING SOON text in heroroom plates per Mac AppStore rejection (missing ipad textures)
 
-## kr3-desktop-1.2.3 (2018-12-08)
+*** kr3-desktop-1.2.3 (2018-12-08)
 - kr3: changes mac binary SDL.framework per Mac AppStore rejection (Accessibility request in Mojave)
 - kr3: removes COMING SOON text in heroroom plates per Mac AppStore rejection
 - fixes cigumo/krli#534 - Arivan with stone dance and Gnoll Burner issues / sunnydaler
 - kr3: nerfing Lilith's infernal wheel per Sunnydaler request
 
-## kr3-desktop-1.2.1 (2018-12-06)
+*** kr3-desktop-1.2.1
 - kr3/stage13: trims grid to minimize heroes standing on air
 - fixes cigumo/krli#518 - implements sprite.hidden_count
 - fixes cigumo/krli#521 - Bravebark stuck in Bram's stair / sunnydaler
@@ -252,7 +250,7 @@ Fixes and improvements:
 - fixes cigumo/krli#515, fixes cigumo/krli#511 - changes how hero_rag raggify filters enemies and prevents non walkable areas
 - fixes cigumo/krli#507 - rock appearing while the perython was in timelapse / SealDarklight
 
-## kr3-desktop-1.2.0
+*** kr3-desktop-1.2.0
 New features: 
 - adds Hulking Rage stages
 - adds new heroes: Razz & Rags, Lilith and Durax.
@@ -354,7 +352,7 @@ Fixes and improvements:
 - adds custom key shortcut processing for hero_durax clones
 - screen_settings: adds localization
 
-## kr3-desktop-1.0.5 (2018-10-22)
+*** kr3-desktop-1.0.5 (2018-10-22)
 - mitigates cigumo/krli#408 - reduces initial flash in thunder to a 0.5 sec ramp
 - improves cigumo/krli#385 - ads configurable key bindings by manually editing settings.lua
 - mitigates cigumo/krli#408 - screen flashing is very unpleasant to people with sensitivity and epileptics / Killcreek2
@@ -366,19 +364,19 @@ Fixes and improvements:
 - mitigates cigumo/krli#402 - Almost tripled Spider Goddess' attack speed compared to mobile / Void Dream
 - changes shaders p_drop_shadow.c and p_bands.c to be OpenGL ES 2.0 compatible
 
-## kr3-desktop-1.0.3
+*** kr3-desktop-1.0.3
 - fixes cigumo/krli#401 - Reinforcement shout when summoned needs to be toned down or eliminated / Tman
 - fixes cigumo/krli#394 - Faerie Dragon attack sounds missing
 - fixes cigumo/krli#397 - Forest Keeper taunts play only one sound / Rindotokishi
 - fixes cigumo/krli#383 - timelapsed Bandersnatch stays on the level forever / Corobo
 - fixes cigumo/krli#395 - Regson path skill is not considered when leveling up / Rindotokishi
 
-## kr3-desktop-1.0.2
+*** kr3-desktop-1.0.2
 - fixes cigumo/krli#378 - Catapult bug when killed in stage five / Szynka013
 - fixes cigumo/krli#377 - removes option to have fullscreen + highdpi
 - fixes -log_file
 
-## kr3-desktop-1.0.1
+*** kr3-desktop-1.0.1
 - kr3-desktop-1.0.1 fixes Kartridge shutdown crash
 - all-desktop/screen_settings: hide retina display if not macOS
 - fixes unload of hero textures
@@ -386,7 +384,7 @@ Fixes and improvements:
 - fixes cigumo/krli#342 - Background map music does not play after winning the main campaign / PitNata
 - kr3-desktop: updates credits
 
-## kr3-desktop-1.0.0
+*** kr3-desktop-1.0.0
 - kr3-desktop: updates credits
 - fixes cigumo/krli#338 - Encyclopedia Tower damage text seems to be small. / AerisDraco
 - fixes cigumo/krli#337 cigumo/krli#333 - vindicator graphic in wrong position / sunnydaler, Oamlair
@@ -406,7 +404,7 @@ Fixes and improvements:
 - fixes cigumo/krli#336 - Edritch Doom does not kill Gloomies and Perythons / sunnydaler
 - fixes cigumo/krli#334 - Bleeding Malicia leaves the blood sprites behind her. / sunnydaler
 
-## kr3-desktop-0.9.6
+*** kr3-desktop-0.9.6
 - kr3-desktop origin/kr3-desktop kr3: allows a stun to interrupt enemy_satyr_hoplite spawner
 - all: allows a stun to interrupt an enemy melee or ranged attack
 - fixes cigumo/krli#319 - Prince Denas receives a lethal strike while eating will still die / DarkSide
@@ -428,12 +426,12 @@ Fixes and improvements:
 - fixes cigumo/krli#307 - stage 11 iron gnome decos missing / TomikPlay
 - fixes #243 - Sorcerer Stone freeze has the look of a Faery Dragon crystallize. / AerisDraco
 
-## kr3-desktop-0.9.5
+*** kr3-desktop-0.9.5
 - updates achievements and export for gamecenter
 - kr3: fixes missing text for faerie dragon harder crystal 2 upgrade
 - fixes cigumo/krli#294 - simon game too fast and keeps lit the shroom on failure / sunnydaler
 
-## kr3-desktop-0.9.4
+*** kr3-desktop-0.9.4
 - fixes cigumo/krli#186 - Bladesingers' Edge Mastery cooldown and Perfect Parry chance and sound / sunnydaler
 - fixes cigumo/krli#177 - Golden Longbows long range fire rate
 - fixes cigumo/krli#176 - Slumber Arrows' reloading time is reduced by 5 seconds on Steam. / sunnydaler
