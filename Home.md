@@ -14,6 +14,7 @@ This wiki is a central knowledgebase about the project issues and support questi
 - [Hardware and software requirements](Requirements)
 - [Troubleshooting Guide](Troubleshooting)
 - Changelogs
+  - [kr2-phone (KRF Android)](kr2-phone-changelog)
   - [kr3-desktop (KRO Win/Mac/Linux)](kr3-desktop-changelog)
   - [kr3-phone (KRO Android)](kr3-phone-changelog)
 - [Logging game errors](Logging-game-errors)
