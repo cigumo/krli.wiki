@@ -7,7 +7,7 @@ This wiki is a central knowledgebase about the project issues and support questi
 |------------------------|----|-----|-------|---------|-----|
 | Kingdom Rush           |    |     |       |         |     |
 | Kingdom Rush Frontiers | X  | X   |   X   |    X    |     |
-| Kingdom Rush Origins   | X  | X   |   X   | (soon)  |     |
+| Kingdom Rush Origins   | X  | X   |   X   |    X    |     |
 
 ## Index 
 - Known issues [here](https://github.com/cigumo/krli/issues)
