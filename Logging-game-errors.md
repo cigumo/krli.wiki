@@ -19,7 +19,7 @@ We might ask you for an error log, which will show us more details preceding the
 On Steam, do this: 
 - Right click on the game name on Steam and select "Properties".
 - Click "SET LAUNCH OPTIONS..."
-- Enter this text: --console -log_level 4 -log_file ./kro_log.txt
+- Enter this text: --console -log_level 4 -log_file ./kr_log.txt
 - Click "OK"
 - Now play the game as always. 
 
@@ -27,13 +27,13 @@ On Steam, do this:
 - take a snapshot of the blue game window
 - take a snapshot of the black console text
 - *close the game window*
-- *after closing the game window* copy the kro_log.txt file from your save games dir.
+- *after closing the game window* copy the kr_log.txt file from your save games dir.
 - send the snapshots and the file to us [via email](mailto:support@ironhidegames.com). 
 
 ## B. If an error occurs that does not produce a crash (eg. a soldier freezes) do this
 - pause the game immediately (if possible).
 - **close the game window**
-- **after** closing the game window copy the kro_log.txt file from your save games dir.
+- **after** closing the game window copy the kr_log.txt file from your save games dir.
 - send us the file [via email](mailto:support@ironhidegames.com).
 
 # Save game directory locations
