@@ -6,7 +6,7 @@ On Steam, do this:
 - Click "SET LAUNCH OPTIONS..."
 - Enter this text: --console
 - Click "OK"
-- Now play the game as always. 
+- Now play the game in windowed mode (fullscreen will cover the console window).
 
 ## Once the game crashes with a blue screen do this: 
 - take a snapshot of the blue screen
