@@ -1,4 +1,7 @@
-*** kr3-phone-4.1.04 (2019-09-11)
+*** kr3-phone-4.1.05 (2019-09-11)
+- fixes #314 - add missing mostpopular textures in gems store
+- fixes #317 - update news with refreshId and send ih_localtime
+- offers: adds future compatibility when adding new offer conditions
 - all-phone: allows achievements to be visible when hud is hidden except for endings
 - all-phone: adds missing full width yen symbol to NotoSansCJKjp-Bold.otf and NotoSansCJKkr-Bold.otf
 - fixes cigumo/krli#850 - kr3 explosion fx is wrong in multiple enemies
