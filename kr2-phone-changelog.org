@@ -1,4 +1,7 @@
-*** kr2-phone-3.1.03 (2019-09-11)
+*** kr2-phone-3.1.04 (2019-09-11)
+- fixes #314 - add missing mostpopular textures in gems store
+- fixes #317 - update news with refreshId and send ih_localtime
+- offers: adds future compatibility when adding new offer conditions
 - all-phone: allows achievements to be visible when hud is hidden except for endings
 - fixes cigumo/krli#865 - Shrine of Regnos auto-fires pre-selected area /sunnydaler
 - fixes cigumo/krli#839 - No death cry from Mirage in love mobile /sunnydaler
