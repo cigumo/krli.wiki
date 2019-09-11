@@ -1,3 +1,25 @@
+*** kr2-phone-3.1.03 (2019-09-11)
+- all-phone: allows achievements to be visible when hud is hidden except for endings
+- fixes cigumo/krli#865 - Shrine of Regnos auto-fires pre-selected area /sunnydaler
+- fixes cigumo/krli#839 - No death cry from Mirage in love mobile /sunnydaler
+- fixes cigumo/krli#860 - Cannot select and move Dante when he is dead. / sunnydaler
+- fixes cigumo/krli#868 - Kahz's Blood Axe chance description /sunnydaler
+- fixes cigumo/krli#869 - missing reaper lord name in infobar
+- fixes cigumo/krli#870 - KR2 endless level counting error / sunnydaler
+- fixes cigumo/krli#867 - Gunboat missile is missing the launching sfx. /sunnydaler
+- fixes cigumo/krli#838 - kr1/kr2 barracks melee attack cd is lower in love
+- fixes cigumo/krli#742 - Dark Forge Lightning Strike damage not increased for bounces /sunnydaler
+- fixes cigumo/krli#742 - Dark Forge Lightning Strike description /sunnydaler
+- fixes cigumo/krli#276 - Assassins' Sneak Attack damage is physical / sunnydaler
+- fixes cigumo/krli#737 - Flesh Golem Frankie should gain full health upon upgrades / sunnydaler
+- adds missing full width yen symbol to NotoSansCJKjp-Bold.otf and NotoSansCJKkr-Bold.otf
+- adds one time offer persistent icons on the map
+
+*** kr2-phone-3.1.02 (2019-06-17)
+- exchanges news button position with more games button
+- adds news popup message
+- all-phone: adds missing full width yen symbol
+
 *** kr2-phone-3.1.00 (2019-05-27)
 - fixes cigumo/krli#801 - Heartbox and boss escaping leaves game in undefined state /sunnydaler
 - fixes cigumo/krli#796 - sand warrior name missing
