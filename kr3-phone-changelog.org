@@ -1,3 +1,7 @@
+*** kr3-phone-4.1.06 (2019-09-13)
+- fixes cigumo/krli#878 - No sound when Gem is added after purchase
+- fixes cigumo/krli#875 - Bram blocks and dies but stays on screen with horn of heroism /sunnydaler
+
 *** kr3-phone-4.1.05 (2019-09-11)
 - fixes #314 - add missing mostpopular textures in gems store
 - fixes #317 - update news with refreshId and send ih_localtime
