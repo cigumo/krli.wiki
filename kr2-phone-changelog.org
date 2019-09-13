@@ -1,3 +1,10 @@
+*** kr2-phone-3.1.05 (2019-09-13)
+- fixes cigumo/krli#757 - Bruxa casts the Voodoo Doll spell only when there are exactly 5 /sunnydaler
+- fixes cigumo/krli#270 - Dante meele-attack speed is 1.53s, while iOS Dante's is 1.0s / sunnydaler
+- kr2: removes hero taunt at start of level (consistent with kr3)
+- fixes cigumo/krli#877 - Hero respawn sound missing /sunnydaler
+- fixes cigumo/krli#878 - No sound when Gem is added after purchase
+
 *** kr2-phone-3.1.04 (2019-09-11)
 - fixes #314 - add missing mostpopular textures in gems store
 - fixes #317 - update news with refreshId and send ih_localtime
