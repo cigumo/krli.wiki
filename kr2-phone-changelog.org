@@ -1,3 +1,11 @@
+*** kr2-phone-3.1.06 (2019-09-24)
+- fixes cigumo/krli#881 - Blood is displayed behind the body. /sunnydaler
+- fixes cigumo/krli#666 - Cronan's Deep Lashes damage OP
+- fixes cigumo/krli#864 - Fat Boy deals 3000 dmg to all enemies /sunnydaler
+- fixes cigumo/krli#757 - Bruxa casts the Voodoo Doll spell only when...
+- fixes cigumo/krli#883 - dark forge ray has too many jumps / sunnydaler
+- kr2-phone: fixes star position in victory view for heroic and iron / sunnydaler
+
 *** kr2-phone-3.1.05 (2019-09-13)
 - fixes cigumo/krli#757 - Bruxa casts the Voodoo Doll spell only when there are exactly 5 /sunnydaler
 - fixes cigumo/krli#270 - Dante meele-attack speed is 1.53s, while iOS Dante's is 1.0s / sunnydaler
