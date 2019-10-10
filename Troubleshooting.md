@@ -81,10 +81,16 @@ Solution options:
   - Find the game executable (from Steam, in the game properties, LOCAL FILES tab, click on BROWSE LOCAL FILES...)
   - Right click on the exe file
   - Click on Compatibility tab
-  - Check the "Disable display scaling on high DPI settings" as shown in the image below
-  - Click OK and launch the game as always.
+  - Before Windows 1703:
+    - Check the "Disable display scaling on high DPI settings" as shown in the image below
+    - Click OK and launch the game as always.
 ![](i/windows10-highdpi-disable.png)
-  
+  - Windows 1703 and later: 
+    - Click the "Change high DPI settings" button
+    - Check the "Override high DPI scaling behavior, scaling performed by:" and select "Application" from the list.
+![](i/windows10-1703-highdpi-disable-1.png)
+![](i/windows10-1703-highdpi-disable-2.png)
+
 - B. Set the display scaling to 100% in Settings > Display 
 ![](i/win10-settings-display.png)
 
