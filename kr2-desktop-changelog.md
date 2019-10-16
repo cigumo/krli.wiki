@@ -1,0 +1,30 @@
+*** kr2-desktop-3.1.10 (2019-10-14)
+- fixes cigumo/krli#667 - Death Rider counts as skeleton for Necro tower /sunnydaler
+- fixes cigumo/krli#696 - Desert Archer's ranged attack cd /sunnydaler
+- fixes cigumo/krli#701 - Increases Karkinos's Burrow speed in level 3 /sunnydaler
+- fixes cigumo/krli#729 - Sand Wraith ranged attack cd /sunnydaler
+- fixes cigumo/krli#733 - Boatswain attack cooldown /sunnydaler
+- fixes cigumo/krli#739 - Poukai Rider ranged attack cd
+- fixes cigumo/krli#759 - Improves Plague Carrier damage /sunnydaler
+- fixes cigumo/krli#760 - Grawl's Stomp requires 2 targets /sunnydaler
+- fixed cigumo/krli#901 - sound effect missing when enemies enter and exit the water. /sunnydaler
+- fixes cigumo/krli#857 - ranged enemies should abort ranging Dierdre if she teleports.
+- fixes cigumo/krli#858 - Disintegration does not remove face huggers instantly.
+- fixes cigumo/krli#374 - animation_db.ERROR fn() - animation bleeding_small not found
+- fixed cigumo/krli#762 - Kahz basic attack cd
+- fixes cigumo/krli#764 - Diredre ranged attack cd
+- fixes cigumo/krli#812 - Headless knight makes death sound
+- fixes cigumo/krli#862 - Deathcoils do not explode when killed by explosive attacks
+- fixes cigumo/krli#890 - Korean localization of Hammerhold /sunnydaler
+- fixes cigumo/krli#822 - Forge ray does jump through Frankie or enemies /sunnydaler
+- fixes cigumo/krli#884 - Remove secondary hero taunt at start of level /sunnydaler
+- fixes cigumo/krli#893 - Dante holy grenade sfx
+- mitigates cigumo/krli#894 - Armor buff aura and Dante's Relics of Power
+- fixes cigumo/krli#897 - Tirador on Assassins Guild card /sunnydaler
+- kr2/stage14: prevents dwaarp towers in top row triggering with enemies in cave
+- fixes cigumo/krli#376 - Saitam does not cross waters flying
+- fixes cigumo/krli#842 - Nivus bolt prediction on Saurian Darters /sunnydaler
+- fixes cigumo/krli#779 - JackO does not damage dragons /sunnydaler
+- fixes cigumo/krli#898 - Frankenstein tower ray glitch
+- fixes cigumo/krli#885 - Localization unfinished on a tip card /sunnydaler
+- rebased project to Android version, so changelog continues kr2-phone-3.1.06
