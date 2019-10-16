@@ -27,4 +27,4 @@
 - fixes cigumo/krli#779 - JackO does not damage dragons /sunnydaler
 - fixes cigumo/krli#898 - Frankenstein tower ray glitch
 - fixes cigumo/krli#885 - Localization unfinished on a tip card /sunnydaler
-- rebased project to Android version, so changelog continues kr2-phone-3.1.06
+- rebased project to Android version, so changelog continues [[kr2-phone-changelog#kr2-phone-3106-2019-09-24][kr2-phone-3106-2019-09-24]]
