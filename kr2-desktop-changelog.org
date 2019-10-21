@@ -1,3 +1,34 @@
+*** kr2-desktop-3.2.00 (2019-10-21)
+- fixes cigumo/krli#731 - allows twister to pickup flying enemies
+- fixes cigumo/krli#856 - Nivus doesnt disintegrate flying enemies. /sunnydaler
+- fixes cigumo/krli#694 - Moon effect specials for Phantom warrior and Werewolf
+- fixes cigumo/krli#843 - kr2-phone: adds missing sounds for Karkinos and Dracolich
+- fixes cigumo/krli#660 - changes gunboat bomb damage type to physical
+- fixes cigumo/krli#849 - Jungle Spiders spawn spiderlings while blocked
+- fixes cigumo/krli#699 - Cronan's Stampede is weaker in love. /sunnydaler
+- fixes cigumo/krli#668 - Dante's beacon of light does not affect secondary heroes. /sunnydaler
+- fixes cigumo/krli#663 - Shrine of Regnos's explosive effect is shown behind the enemy's body.
+- fixes cigumo/krli#375 - kr2-desktop notification icon text in zh-Hant too big
+- fixes cigumo/krli#331 - translation error in Saitam ability portuguese
+- fixes cigumo/krli#900 - Korean translation of "Life" in Encyclopedia /sunnydaler
+- fixes cigumo/krli#902 - Level 2 mage description in Korean /sunnydaler
+- fixes cigumo/krli#693 - adds gold to spawned razorwings, remove gold from jack o' spawns /sunnydaler
+- fixes cigumo/krli#656 - Alric's Spiked Armor factors and source damage /sunnydaler
+- fixes cigumo/krli#914 - flying heroes immune to enemy_bolt and enemy_ray /sunnydaler
+- fixes cigumo/krli#664 - Blood Trickster's ranged attack CD /sunnydaler
+- fixes cigumo/krli#916 - Alric's Flurry sfx sounds overlapping /sunnydaler
+- fixes cigumo/krli#915 - darters dont keep pos reference when blinking /sunnydaler
+- fixes cigumo/krli#907 - Bastion bonus damage does not increase while Grawl is in melee /sunnydaler
+- fixes cigumo/krli#911 - KR2 tip cards about armor not matching actual enemies appearing /sunnydaler
+- fixes cigumo/krli#913 - Blood Trickster raises zombies from instakilled or exploded corpses. /sunnydaler
+- fixes cigumo/krli#912 - Ashbite and carcass / sunnydaler
+- fixes cigumo/krli#734 - Hide the number of leftover stars on Upgrades menu.
+- fixes cigumo/krli#905 - hide respawn value for skeletons and other units that do not respawn
+- kr2-desktop: adds missing pirate camp hover texture, centers tower menu
+- kr2-desktop: prevents TIP_UPGRADES to show every time
+- all: fixes screen_credits keypressed handler missing
+- kr2: fixes lucrezia initial animation
+
 *** kr2-desktop-3.1.10 (2019-10-14)
 - fixes cigumo/krli#667 - Death Rider counts as skeleton for Necro tower /sunnydaler
 - fixes cigumo/krli#696 - Desert Archer's ranged attack cd /sunnydaler
