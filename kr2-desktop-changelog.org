@@ -1,3 +1,18 @@
+*** kr2-desktop-3.2.01 (2019-10-24)
+- all/i18n: adds space after , for zh-Hans and zh-Hant hero skill descriptions
+- desktop: fixes level select paragraphs overlapping to battle button in DE
+- desktop: fixes tower menu tooltip description wrapping and size calculation
+- fixes cigumo/krli#917 - Death Rider plays two overlapped taunts when bought /sunnydaler
+- fixes cigumo/krli#919 - Hero Wizard ray missing fliying enemies /sunnydaler
+- fixes cigumo/krli#920 - Hunters shooting Diedre while teleporting /sunnydaler
+- kr2: changes Jack O'Lantern name to be consistent with KR4 (de,en,es)
+- kr2: changes bruxa damage icon to magic
+- kr2: fixes Saitam cloud drop sound sync /sunnydaler
+- kr2: fixes hero_dragon feast instakill bug introduced in last fx fix
+- kr2: fixes typo in tip 9 in korean
+- kr2: removes enemy_bouncer from slot template seen enemies
+- kr2: removes lives cost for Jack O'lantern
+
 *** kr2-desktop-3.2.00 (2019-10-21)
 - fixes cigumo/krli#731 - allows twister to pickup flying enemies
 - fixes cigumo/krli#856 - Nivus doesnt disintegrate flying enemies. /sunnydaler
