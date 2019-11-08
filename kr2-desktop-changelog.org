@@ -1,4 +1,5 @@
 *** kr2-desktop-3.2.05 (2019-11-08)
+- fixes cigumo/krli#330 - Kahz crashing with bullrush and savage bird rider drop dead decal
 - fixes cigumo/krli#529 - kr2 dwarven bastion keg sound
 - fixes cigumo/krli#922 - Vampiresa lifesteal does not honor moon /sunnydaler
 - fixes cigumo/krli#924 - Cpt Blackthorne's Looting /sunnydaler
