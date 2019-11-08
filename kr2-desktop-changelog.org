@@ -1,3 +1,27 @@
+*** kr2-desktop-3.2.05 (2019-11-08)
+- fixes cigumo/krli#529 - kr2 dwarven bastion keg sound
+- fixes cigumo/krli#922 - Vampiresa lifesteal does not honor moon /sunnydaler
+- fixes cigumo/krli#924 - Cpt Blackthorne's Looting /sunnydaler
+- fixes cigumo/krli#925 - Nivus Chain Spell fails on jumping to flying enemies. /sunnydaler
+- fixes cigumo/krli#927 - prevents mod_dracolich_disease to explode on DAMAGE_EAT (twister, plants, etc.)
+- fixes cigumo/krli#928 - Let It Bleed doesn't count the kills from Deep Lashes (Cronan) /sunnydaler
+- fixes cigumo/krli#929 - kr2 sfx problems. /sunnydaler
+- fixes cigumo/krli#930 - Brilliance description in Korean /sunnydaler
+- fixes cigumo/krli#931 - Mirage should be invulnerable while she backstabs. /sunnydaler
+- fixes cigumo/krli#933 - Poison mod and Saitam change rally point /sunnydaler
+- fixes cigumo/krli#935 - Barrage cd /sunnydaler
+- fixes cigumo/krli#936 - Furnace Blast damage /sunnydaler
+- fixes cigumo/krli#937 - Relic of Power and Holy Grenade /sunnydaler
+- fixes cigumo/krli#938 - immune typo bloodshell
+- fixes cigumo/krli#939 - victory screen not pausing the game
+- fixes cigumo/krli#940 - Critical Mass explosion is not centered on bolt hit. /sunnydaler
+- kr2: changes abomination to always show the death explosion with damage animation
+- kr2: fixes Kahz teleporting Umbra pieces and preventing game victory
+- kr2: prevents abomination death explosion with instakill attacks
+- mitigates cigumo/krli#330 - prevents Kahz from rushing to an invalid terrain
+- storage: adds should_sync and signal to save_settings
+- storage: moves cache/commint/throtling to specific storage_io modules
+
 *** kr2-desktop-3.2.01 (2019-10-24)
 - all/i18n: adds space after , for zh-Hans and zh-Hant hero skill descriptions
 - desktop: fixes level select paragraphs overlapping to battle button in DE
