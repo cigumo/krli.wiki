@@ -1,3 +1,6 @@
+*** kr2-desktop-3.2.06 (2019-11-10)
+- fixes cigumo/krli#942 - fixes instakill letting lycan transform and gold given twice
+
 *** kr2-desktop-3.2.05 (2019-11-08)
 - fixes cigumo/krli#330 - Kahz crashing with bullrush and savage bird rider drop dead decal
 - fixes cigumo/krli#529 - kr2 dwarven bastion keg sound
