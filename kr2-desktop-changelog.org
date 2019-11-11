@@ -1,3 +1,13 @@
+*** kr2-desktop-3.2.07 (2019-11-11)
+- fixes cigumo/krli#699 - cronan stampede cooldown to long /sunnydaler
+- fixes cigumo/krli#949 - Disease Nova description in Korean /sunnydaler
+- fixes cigumo/krli#946 - Abomination's Death Explosion missing sfx when instakilled. /sunnydaler
+- fixes cigumo/krli#947 - human-lycan doesnt have a proper portrait. /sunnydaler
+- fixes cigumo/krli#944 - Lycan (human) missing death sound /sunnydaler
+- fixes cigumo/krli#945 - Bull Rush triggering and then immediately interrupted /sunnydaler
+- fixes cigumo/krli#943 - hero_wizard ray missing fast enemies /sunnydaler
+- fixes cigumo/krli#948 - Hero skill's overlaid texts don't change on upgades. /sunnydaler
+
 *** kr2-desktop-3.2.06 (2019-11-10)
 - fixes cigumo/krli#942 - fixes instakill letting lycan transform and gold given twice
 
