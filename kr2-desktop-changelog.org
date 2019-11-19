@@ -1,3 +1,32 @@
+*** kr2-desktop-3.2.09 (2019-11-19)
+- fixes cigumo/krli#979 - adds Supreme Defender achievement to kr2 steam
+- fixes cigumo/krli#958 - Nivus ray visual improvements /sunnydaler
+- fixes cigumo/krli#976 - arkinos invulnerable to instakills. /sunnydaler
+- fixes cigumo/krli#977 - Review the offsets of Karkinos's waterball and Grswl's boulder. /sunnydaler
+- fixes cigumo/krli#974 - Dante's akimbo miss in water fx / sunnydaler
+- fixes cigumo/krli#972 - hide Kutsao's health bar on leopard and crane attacks /sunnydaler
+- fixes cigumo/krli#962 - prevent Kahz's teleport near exits /sunnydaler
+- fixes cigumo/krli#952 - Kahz teleporting enemies to volcano path /sunnydaler
+- fixes cigumo/krli#974 - archer barrage missing in water fx /sunnydaler
+- fixes cigumo/krli#974 - mecha missiles without target and water / sunnydaler
+- fixes cigumo/krli#953 - Gunboat mods /sunnydaler /sunnydaler
+- fixes cigumo/krli#954 - Grawl boulder double shoot sound and water hit fx /sunnydaler
+- fixes cigumo/krli#955 - Ali Baba counts other units gold /sunnydaler
+- fixes cigumo/krli#956 - adds courage to Cronan's Boars and Dwarf soldiers /sunnydaler
+- fixes cigumo/krli#957 - Hero Pirate looting fx offset and disable while dead /sunnydaler
+- fixes cigumo/krli#959 - Plague Carrier, Blazing Breath, Wildfire Barrage should damage invisible Nightscale /sunnydaler
+- fixes cigumo/krli#960 - Interrupt Alric Flurry on dead enemy /sunnydaler
+- fixes cigumo/krli#961 - priest revival after disintegration leaves soldier hidden /sunnydaler
+- fixes cigumo/krli#963 - Dierdre typo written as Deirdre /sunnydaler
+- fixes cigumo/krli#965 - No sound on secondary hero respawn /sunnydaler
+- fixes cigumo/krli#971 - KR2 Hero spawn animation /sunnydaler
+- fixes cigumo/krli#950 - Kutsao Snake Style and enemy bosses /sunnydaler
+- fixes cigumo/krli#330 again - Kahz crashing with bullrush and savage bird rider drop dead decal
+- all: cleanup log.error
+- kr2-desktop: updates credits
+- kr2: fixes credits screen music
+- kr2: prevents scorpion from spawning skeletons /sunnydaler
+
 *** kr2-desktop-3.2.07 (2019-11-11)
 - fixes cigumo/krli#699 - cronan stampede cooldown to long /sunnydaler
 - fixes cigumo/krli#949 - Disease Nova description in Korean /sunnydaler
