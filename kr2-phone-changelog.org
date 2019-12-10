@@ -1,3 +1,5 @@
+*Continues in [[KR2 Changelog]]*
+
 *** kr2-phone-3.1.07 (2019-10-17) - detached
 - fixes cigumo/krli#822 - Forge ray does jump through Frankie or enemies /sunnydaler
 - fixes cigumo/krli#898 - Frankenstein tower ray glitch
