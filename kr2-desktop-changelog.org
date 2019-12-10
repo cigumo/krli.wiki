@@ -1,5 +1,4 @@
-
-* Continues in [[KR2 Changelog]]
+*Continues in [[KR2 Changelog]]*
 
 *** kr2-desktop-3.2.13 (2019-12-03)
 - fixes cigumo/krli#1023 - Review spawns in Bonesburg Heroic wave 6. /sunnydaler
