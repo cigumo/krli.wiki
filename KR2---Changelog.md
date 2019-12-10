@@ -1,0 +1,13 @@
+** kr2-desktop-3.2.14 (2019-12-10) - Steam PC/Mac/Linux
+- fixes cigumo/krli#1038 - dashed line missing on the worldmap / DancheZI
+- fixes cigumo/krli#1046 - animation enemy_hunter_water_idle not found /sunnydaler
+- fixes cigumo/krli#1050 - Mirage and Redspine: missed shots are shown as arrows. /sunnydaler
+- fixes cigumo/krli#1049 - Poukai Rider the wrong end of the spear /sunnydaler
+- fixes cigumo/krli#1016 - crash with umbra / Abook
+- fixes cigumo/krli#1056 - range and rally ovals have slits. /sunnydaler
+- fixes cigumo/krli#880 - Chill Wand does not affect blacksurge /sunnydaler
+- fixes cigumo/krli#967 - Tower-disabling also makes it unable to tap anything. /sunnydaler
+- fixes cigumo/krli#1054 - Maq'wa Urqu Volcano fireball damage /sunnydaler
+- fixes cigumo/krli#1053 - Ma'qwa Urqu iron does not reach victory condition
+- utils: fixes dist_factor_inside_ellipse() calculation when using min_radius
+- all-phone: adds firebase dynamic links support
