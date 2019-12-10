@@ -11,3 +11,23 @@
 - fixes cigumo/krli#1053 - Ma'qwa Urqu iron does not reach victory condition
 - utils: fixes dist_factor_inside_ellipse() calculation when using min_radius
 - all-phone: adds firebase dynamic links support
+
+** kr2-desktop-3.2.13 (2019-12-03) - Steam PC/Mac/Linux
+- fixes cigumo/krli#1023 - Review spawns in Bonesburg Heroic wave 6. /sunnydaler
+
+** kr2-desktop-3.2.12 (2019-11-28) - Steam PC/Mac/Linux
+- mitigates cigumo/krli#1020 - Sha'tra's drone damage is different from the description. /sunnydaler
+- fixes cigumo/krli#984 - changes how particles are interpolated (they were beign drawn skipping a whole step)
+- fixes cigumo/krli#912 - Ashbite and carcass for spiders / sunnydaler
+- fixes cigumo/krli#991 - Great Defender description /sunnydaler
+- fixes cigumo/krli#992 - bug with KAHZ and teleport in stage 15 /sunnydaler
+- fixes cigumo/krli#996 - A blank frame in Poukai Rider's death animation. /sunnydaler
+- fixes cigumo/krli#1022 - Captain Blackthorne pistol shot has wrong damage /sunnydaler
+- fixes cigumo/krli#999 - Sha'tra and Captain Blackthorne don't shoot while in melee. /sunnydaler
+- fixes cigumo/krli#1001 - Saitam's Spinning Pole damage /sunnydaler
+- fixes cigumo/krli#1002 - Immortal, Poukai Rider - sfx on death /sunnydaler
+- fixes cigumo/krli#1003 - The crown is missing in Temple of Saqra Heroric/Iron /sunnydaler
+- fixes cigumo/krli#1005 - sfx missing when the totems vanish /sunnydaler
+- fixes cigumo/krli#1007 - Lesser Efreeti and Shred of Darkness - death animation /sunnydaler
+- fixes cigumo/krli#1008 - Mummy At The Gates typo /sunnydaler
+- fixes cigumo/krli#1009 - Necropolis achievement counts skeletons incorrectly /sunnydaler
