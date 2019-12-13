@@ -1,3 +1,35 @@
+** kr2-desktop-3.2.16 (2019-12-12) - Steam PC/Mac/Linux 
+- fixes cigumo/krli#1004 - Mercenary / SCUMM Bar descriptions in info bar /sunnydaler
+- fixes cigumo/krli#776 - Mirage's Death Strike damage values description /sunnydaler
+- fixes cigumo/krli#903 - "Great" armor rating in Korean /sunnydaler
+- fixes cigumo/krli#926 - Release the Kraken and Chill Wand /sunnydaler
+- fixes cigumo/krli#921 - Gunboat moves and shoots while frozen /sunnydaler
+- fixes cigumo/krli#986 - Diedre's Holy Light trigger condition /sunnydaler
+- fixes cigumo/krli#985 - Savage cannibalizes a soldier that was eaten by carnivore plant. /sunnydaler
+- fixes cigumo/krli#983 - Kahz and Dierdre buff the Barrage damage /sunnydaler
+- fixes cigumo/krli#981 - Dante buff active after being instakilled /sunnydaler
+- fixes cigumo/krli#980 - gunboat and saitam angry god mod /sunnydaler
+- fixes cigumo/krli#988 - Poison offset and dodge /sunnydaler
+- fixes cigumo/krli#990 - Kutsao Leopard-Styles Dune Terrors. /sunnydaler
+- fixes cigumo/krli#994 - kutsao hp bar remains when dying while doing crane style /sunnydaler
+- fixes cigumo/krli#1000 - Cronan Falcon - 1 sec on the info bar /sunnydaler
+- fixes cigumo/krli#1007 - Shred of Darkness - death animation /sunnydaler
+- fixes cigumo/krli#1018 - Change Kutsao's Crane Style to be cancelled on move command /sunnydaler
+- fixes cigumo/krli#1019 - too many spawns in Bonesburg campaign wave 6 /sunnydaler
+- fixes cigumo/krli#1021 - Review HP limits of Abduction and Disintegration. /sunnydaler
+- fixes cigumo/krli#1027 - Sha'tra abducts Deviltide in water. /sunnydaler
+- fixes cigumo/krli#1041 - Karkinos "Iron Pincer" description in kr2-phone /sunnydaler
+- fixes cigumo/krli#1045 - Archer's taunt is heard at the intro of The Dark Descent campaign & heroic. /sunnydaler
+- fixes cigumo/krli#1047 - Red blood is shown when undead/elemental units are shot by arrow or dart
+- fixes cigumo/krli#1051 - gunshot hit has no blood effect /sunnydaler
+- fixes cigumo/krli#1052 - Pirate Watchtower's gunshot missing water effect on a missed shot. /sunnydaler
+- fixes cigumo/krli#1039 - Executioner image for notification balloon is cut at the top / DancheZI
+- fixes cigumo/krli#1058 - Maq'wa Urqu volcano shoots at moving units. /sunnydaler
+- kr2/level10: fixes victory delay after winning iron mode
+
+** kr2-desktop-3.2.15 (2019-12-10) - Steam PC/Mac/Linux (beta)
+- kr2-desktop: fixes crash in credits
+
 ** kr2-desktop-3.2.14 (2019-12-10) - Steam PC/Mac/Linux
 - fixes cigumo/krli#1038 - dashed line missing on the worldmap / DancheZI
 - fixes cigumo/krli#1046 - animation enemy_hunter_water_idle not found /sunnydaler
