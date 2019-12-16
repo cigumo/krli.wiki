@@ -1,3 +1,9 @@
+** kr2-desktop-3.2.18 (2019-12-16) - Steam PC/Mac/Linux 
+- fixes cigumo/krli#1060 - Pestilence damages dune terrors underground. /sunnydaler
+- fixes cigumo/krli#1059 - Freezing should stop enemy's regeneration. /sunnydaler
+- fixes cigumo/krli#1048 - Bonehart textures for phone version are smaller /sunnydaler
+- fixes cigumo/krli#1062 - saurian snipers don't hit flying heroes /sunnydaler
+
 ** kr2-phone-3.2.17 (2019-12-13) - Android Google Play
 - kr2: fixes Umbra damage value (two rays = twice the damage) /sunnydaler
 - all-phone: adds firebase dynamic links support
