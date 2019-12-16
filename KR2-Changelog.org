@@ -1,3 +1,5 @@
+** kr2-phone-3.2.18 (2019-12-16) - Android Google Play
+
 ** kr2-desktop-3.2.18 (2019-12-16) - Steam PC/Mac/Linux 
 - fixes cigumo/krli#1060 - Pestilence damages dune terrors underground. /sunnydaler
 - fixes cigumo/krli#1059 - Freezing should stop enemy's regeneration. /sunnydaler
