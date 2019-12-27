@@ -1,3 +1,9 @@
+** kr2-phone-3.2.19 (2019-12-27) - Android Google Play
+
+** kr2-desktop-3.2.19 (2019-12-27) - Steam PC/Mac/Linux 
+- kr2: fixes eb_dracula damage aura distance factor and hero damage reduction
+- kr2: fixes missing spawns at the end of stage 21, when Vasile appears
+
 ** kr2-phone-3.2.18 (2019-12-16) - Android Google Play
 
 ** kr2-desktop-3.2.18 (2019-12-16) - Steam PC/Mac/Linux 
