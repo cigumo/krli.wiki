@@ -1,6 +1,9 @@
-** kr2-phone-3.2.19 (2019-12-27) - Android Google Play
+** kr2-desktop-3.2.20 (2020-01-08) - Steam PC/Mac/Linux
+- fixes cigumo/krli#1074 - Spear Maiden Hut inf bar description
 
-** kr2-desktop-3.2.19 (2019-12-27) - Steam PC/Mac/Linux 
+** kr2-phone-3.2.19 (2019-12-27) - Android Google Play (beta)
+
+** kr2-desktop-3.2.19 (2019-12-27) - Steam PC/Mac/Linux (beta)
 - kr2: fixes eb_dracula damage aura distance factor and hero damage reduction
 - kr2: fixes missing spawns at the end of stage 21, when Vasile appears
 
