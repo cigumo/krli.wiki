@@ -1,4 +1,3 @@
-* Changelog - Kingdom Rush
 ** kr1-desktop-4.0.03 (2020-01-31 Fri) - Steam PC (alpha)
 - kr1: adjusts hit_offset for all heroes and sets default value for the base template
 - kr1-desktop: fixes basic towers infobar portraits
