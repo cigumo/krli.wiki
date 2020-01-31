@@ -1,0 +1,48 @@
+* Changelog - Kingdom Rush
+** kr1-desktop-4.0.03 (2020-01-31 Fri) - Steam PC (alpha)
+- kr1: adjusts hit_offset for all heroes and sets default value for the base template
+- kr1-desktop: fixes basic towers infobar portraits
+- kr1: adds musketeer sniper and shrapnel to range upgrades
+- kr1: fixes hero_thor hammer doing 1hp extra damage to unarmored enemies
+- kr1: updates all ogg files with new ogg compression parameters (cigumo/krli#1085)
+- kr1: adds enemy_lava_elemental spawn sound in stage 11 (cigumo/krli#1085)
+- kr1: fixes enemy_necromancer bullet rotation (cigumo/krli#1085)
+- kr1-desktop: adds missing i18n strings
+- kr1: changes enemy_pillager area attack description  (cigumo/krli#1085)
+- kr1: fixes ENEMY_BOSS_BLACKBURN_DESCRIPTION text (cigumo/krli#1085)
+- kr1: moves mod_sorcerer_curse_armor sort_y_offset above mod_elora_bolt_freeze (cigumo/krli#1085)
+- kr1: adjusts pop_crit and pop_headshot offset (cigumo/krli#1085)
+- kr1: adjusts hacksaw and oni and pop_splat offsets (cigumo/krli#1085)
+- kr1: changes bolt_sorcerer tail to be made of particles (cigumo/krli#1085)
+- kr1: fixes hero_ingvar bear heal aura timing and hit_offset (cigumo/krli#1085)
+- kr1: buffs tower_bfg missile cooldown to 7s only flying, 10.5s flying + ground
+- kr1: adds punch sound to eb_juggernaut (cigumo/krli#1085)
+- kr1: removes yellow outline in halloween stages for some tower terrains (cigumo/krli#1085)
+- kr1: prevents spawns on mod_ray_arcane_disintegrate (cigumo/krli#1085)
+- kr1: fixes enemy_werewolf_raise animation frames (cigumo/krli#1085)
+- kr1: disables werewolves_regen_aura while frozen, thorn (cigumo/krli#1085)
+- kr1: increases tesla ray bounce radius to compensate for cocos ignoring aspect (cigumo/krli#1085)
+- kr1: improves tower_arcane_wizard teleport targeting, aura anchor and interruption (cigumo/krli#1085)
+- kr1: fixes archer upgrades to affect aura_ranger_thorn (cigumo/krli#1085)
+- kr1: adds desintegrate fx animation and offset for flying enemies (cigumo/krli#1085)
+- kr1: makes TIP_HEROES appear when stage 4 starts (cigumo/krli#1085)
+- kr1: changes enemy_gargoyle damage to 0 (cigumo/krli#1085)
+- kr1: changes enemy_lava_elemental death sound to rock crumble, as in Unity (cigumo/krli#1085)
+- kr1: fixes soldier_alleria_wildcat hp and spiked armor with upgrades (cigumo/krli#1085)
+- kr1: tweaks mod_teleport_arcane timing for fade out/in (cigumo/krli#1085)
+- kr1: fixes tower_ranger thorn upgrade skipped while paused with the A debug key (cigumo/krli#1085)
+- kr1: missing hero_elora repsawn sfx (cigumo/krli#1085)
+- kr1: fixes achievements icons (cigumo/krli#1085)
+- kr1: fixes armor damage by shatter restored after curse wears out (cigumo/krli#1085)
+- all: changes LU.has_alive_enemies() to wait for graveyards,swamps tests (cigumo/krli#1085)
+- kr1: changes LU.has_alive_enemies to take excluded_templates list
+- kr1: refactors graveyards and swamps (cigumo/krli#1085)
+- kr1: prevents enemy_demon_legion clones from giving gold (cigumo/krli#1085)
+- kr1: fixes bfg damage value and upgrade rounding (cigumo/krli#1085)
+- kr1: fixes engineer upgrades rounding errors (cigumo/krli#1085)
+- all-desktop: fixes tower hover not shown (cigumo/krli#1085)
+- kr1: fixes enemy_demon_cerberus disappearing in last wave when using next wave dev shortcut (cigumo/krli#1085)
+- kr1-desktop: fixes encyclopedia images low quality (cigumo/krli#1085)
+- all: adds parameter to LU.kill_all_enemies() to keep spawners when pressing the next wave debug key (cigumo/krli#1087)
+- kr1: removes graveyard_controller and swamp_controller at game end
+- kr1: adds Sunray Tower localization (closes cigumo/krli#1084)
