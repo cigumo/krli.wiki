@@ -1,3 +1,26 @@
+** kr1-desktop-4.0.06 [2020-02-06 Thu] - Steam PC (beta 1)
+- updates mac version to comply with latest notarization issues
+- systems: clamp phase in particle_system  (fixes cigumo/krli#1093)
+- kr1: fixes sound sync in hero_bolin mine shot
+- kr1: fixes infinite loop in hero_bolin
+- fixes cigumo/krli#1101 - kr1: Adds 'Until Ragnarok!' taunt to Ingvar /sunnydaler
+- fixes cigumo/krli#1105 - kr1: Add Death Ray disintegrate animations for some enemies /sunnydaler
+- fixes cigumo/krli#1106 - kr1: arcane teleport failing in two situations /sunnydaler
+- fixes cigumo/krli#1107 - kr1: Arcane Wizard Death Ray hindered by Teleport /sunnydaler
+- fixes cigumo/krli#1100 - kr1: magnus teleport sfx is missing. /sunnydaler
+- fixes cigumo/krli#1098 - kr1: Necromancer animation /sunnydaler
+- fixes cigumo/krli#1102 - kr1: hero's starting position in the castle blackburn /sunnydaler
+- fixes cigumo/krli#1104 - kr1: Elora freezes Cerberus /sunnydaler
+- fixes cigumo/krli#1103 - kr1: Tesla ray should interrupt when no enemies in range /sunnydaler
+- fixes cigumo/krli#1108 - kr1: Sniper Shot, Crit and Headshot /sunnydaler
+- fixes cigumo/krli#1109 - kr1: CRIT is not displayed on Rangers Hideout's arrow /sunnydaler
+- fixes cigumo/krli#1097 - kr1: sapper and orc champion pictures are swapped in encyclopedia /sunnydaler
+- fixes cigumo/krli#1099 - kr1: Watermill is missing on the world map /sunnydaler
+- fixes cigumo/krli#1092 - kr1 map covers missing
+- kr1-desktop: improves Young-Mage-01d.ogg
+- kr1-desktop: adds missing strings and adjusts hero room texts
+- forces stunned enemies to look towards their walking destination (cigumo/krli#1085)
+
 ** kr1-desktop-4.0.03 (2020-01-31 Fri) - Steam PC (alpha 2)
 - kr1: adjusts hit_offset for all heroes and sets default value for the base template
 - kr1-desktop: fixes basic towers infobar portraits
