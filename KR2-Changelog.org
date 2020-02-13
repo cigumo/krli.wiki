@@ -1,4 +1,4 @@
-** kr2-console-3.2.21 (2020-02-13) - Switch
+** kr2-console-3.2.21 (2020-02-13) - Switch (Patch 2)
 - kr2: removes return true from eb_saurian king at death
 - screen_credits: fixes error loading missing texture
 - all: fixes scripts.mod_armor_buff invalid target
