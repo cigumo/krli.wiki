@@ -84,3 +84,230 @@
 - fixes cigumo/krli#1007 - Lesser Efreeti and Shred of Darkness - death animation /sunnydaler
 - fixes cigumo/krli#1008 - Mummy At The Gates typo /sunnydaler
 - fixes cigumo/krli#1009 - Necropolis achievement counts skeletons incorrectly /sunnydaler
+
+** kr2-desktop-3.2.11 (2019-11-27) - beta
+- dist: updates mac love2 binary with sdl fix for macOS catalina fullscreen
+- fixes cigumo/krli#1011 - blocked holder missing in Beresad's Lair Campaign /sunnydaler
+- fixes cigumo/krli#1010 - Hawkeye achievement counting the source tower /sunnydaler
+- fixes cigumo/krli#1012 - Bonus Militia missing in Storm Atoll Iron /sunnydaler
+- fixes cigumo/krli#1013 - palm tree missing in all 3 maps of Storm Atoll /sunnydaler
+- fixes cigumo/krli#1014 - dead skeleton's bones remain too long on the screen. /sunnydaler
+- fixes cigumo/krli#1017 - Volcano in Maq'wa Urqu Iron /sunnydaler
+- kr2: improves power fireball decal texture
+
+** kr2-desktop-3.2.10 (2019-11-19)
+- fixes cigumo/krli#958 - Nivus ray visual improvements (fx not tracking) /sunnydaler
+- fixes cigumo/krli#979 - adds Supreme Defender achievement to kr2 steam
+- fixes cigumo/krli#958 - Nivus ray visual improvements /sunnydaler
+- fixes cigumo/krli#976 - arkinos invulnerable to instakills. /sunnydaler
+- fixes cigumo/krli#977 - Review the offsets of Karkinos's waterball and Grswl's boulder. /sunnydaler
+- fixes cigumo/krli#974 - Dante's akimbo miss in water fx / sunnydaler
+- fixes cigumo/krli#972 - hide Kutsao's health bar on leopard and crane attacks /sunnydaler
+- fixes cigumo/krli#962 - prevent Kahz's teleport near exits /sunnydaler
+- fixes cigumo/krli#952 - Kahz teleporting enemies to volcano path /sunnydaler
+- fixes cigumo/krli#974 - archer barrage missing in water fx /sunnydaler
+- fixes cigumo/krli#974 - mecha missiles without target and water / sunnydaler
+- fixes cigumo/krli#953 - Gunboat mods /sunnydaler /sunnydaler
+- fixes cigumo/krli#954 - Grawl boulder double shoot sound and water hit fx /sunnydaler
+- fixes cigumo/krli#955 - Ali Baba counts other units gold /sunnydaler
+- fixes cigumo/krli#956 - adds courage to Cronan's Boars and Dwarf soldiers /sunnydaler
+- fixes cigumo/krli#957 - Hero Pirate looting fx offset and disable while dead /sunnydaler
+- fixes cigumo/krli#959 - Plague Carrier, Blazing Breath, Wildfire Barrage should damage invisible Nightscale /sunnydaler
+- fixes cigumo/krli#960 - Interrupt Alric Flurry on dead enemy /sunnydaler
+- fixes cigumo/krli#961 - priest revival after disintegration leaves soldier hidden /sunnydaler
+- fixes cigumo/krli#963 - Dierdre typo written as Deirdre /sunnydaler
+- fixes cigumo/krli#965 - No sound on secondary hero respawn /sunnydaler
+- fixes cigumo/krli#971 - KR2 Hero spawn animation /sunnydaler
+- fixes cigumo/krli#950 - Kutsao Snake Style and enemy bosses /sunnydaler
+- fixes cigumo/krli#330 again - Kahz crashing with bullrush and savage bird rider drop dead decal
+- all: cleanup log.error
+- kr2-desktop: updates credits
+- kr2: fixes credits screen music
+- kr2: prevents scorpion from spawning skeletons /sunnydaler
+
+** kr2-desktop-3.2.07 (2019-11-11)
+- fixes cigumo/krli#699 - cronan stampede cooldown to long /sunnydaler
+- fixes cigumo/krli#949 - Disease Nova description in Korean /sunnydaler
+- fixes cigumo/krli#946 - Abomination's Death Explosion missing sfx when instakilled. /sunnydaler
+- fixes cigumo/krli#947 - human-lycan doesnt have a proper portrait. /sunnydaler
+- fixes cigumo/krli#944 - Lycan (human) missing death sound /sunnydaler
+- fixes cigumo/krli#945 - Bull Rush triggering and then immediately interrupted /sunnydaler
+- fixes cigumo/krli#943 - hero_wizard ray missing fast enemies /sunnydaler
+- fixes cigumo/krli#948 - Hero skill's overlaid texts don't change on upgades. /sunnydaler
+
+** kr2-desktop-3.2.06 (2019-11-10)
+- fixes cigumo/krli#942 - fixes instakill letting lycan transform and gold given twice
+
+** kr2-desktop-3.2.05 (2019-11-08)
+- fixes cigumo/krli#330 - Kahz crashing with bullrush and savage bird rider drop dead decal
+- fixes cigumo/krli#529 - kr2 dwarven bastion keg sound
+- fixes cigumo/krli#922 - Vampiresa lifesteal does not honor moon /sunnydaler
+- fixes cigumo/krli#924 - Cpt Blackthorne's Looting /sunnydaler
+- fixes cigumo/krli#925 - Nivus Chain Spell fails on jumping to flying enemies. /sunnydaler
+- fixes cigumo/krli#927 - prevents mod_dracolich_disease to explode on DAMAGE_EAT (twister, plants, etc.)
+- fixes cigumo/krli#928 - Let It Bleed doesn't count the kills from Deep Lashes (Cronan) /sunnydaler
+- fixes cigumo/krli#929 - kr2 sfx problems. /sunnydaler
+- fixes cigumo/krli#930 - Brilliance description in Korean /sunnydaler
+- fixes cigumo/krli#931 - Mirage should be invulnerable while she backstabs. /sunnydaler
+- fixes cigumo/krli#933 - Poison mod and Saitam change rally point /sunnydaler
+- fixes cigumo/krli#935 - Barrage cd /sunnydaler
+- fixes cigumo/krli#936 - Furnace Blast damage /sunnydaler
+- fixes cigumo/krli#937 - Relic of Power and Holy Grenade /sunnydaler
+- fixes cigumo/krli#938 - immune typo bloodshell
+- fixes cigumo/krli#939 - victory screen not pausing the game
+- fixes cigumo/krli#940 - Critical Mass explosion is not centered on bolt hit. /sunnydaler
+- kr2: changes abomination to always show the death explosion with damage animation
+- kr2: fixes Kahz teleporting Umbra pieces and preventing game victory
+- kr2: prevents abomination death explosion with instakill attacks
+- mitigates cigumo/krli#330 - prevents Kahz from rushing to an invalid terrain
+- storage: adds should_sync and signal to save_settings
+- storage: moves cache/commint/throtling to specific storage_io modules
+
+** kr2-desktop-3.2.01 (2019-10-24)
+- all/i18n: adds space after , for zh-Hans and zh-Hant hero skill descriptions
+- desktop: fixes level select paragraphs overlapping to battle button in DE
+- desktop: fixes tower menu tooltip description wrapping and size calculation
+- fixes cigumo/krli#917 - Death Rider plays two overlapped taunts when bought /sunnydaler
+- fixes cigumo/krli#919 - Hero Wizard ray missing fliying enemies /sunnydaler
+- fixes cigumo/krli#920 - Hunters shooting Diedre while teleporting /sunnydaler
+- kr2: changes Jack O'Lantern name to be consistent with KR4 (de,en,es)
+- kr2: changes bruxa damage icon to magic
+- kr2: fixes Saitam cloud drop sound sync /sunnydaler
+- kr2: fixes hero_dragon feast instakill bug introduced in last fx fix
+- kr2: fixes typo in tip 9 in korean
+- kr2: removes enemy_bouncer from slot template seen enemies
+- kr2: removes lives cost for Jack O'lantern
+
+** kr2-desktop-3.2.00 (2019-10-21)
+- fixes cigumo/krli#731 - allows twister to pickup flying enemies
+- fixes cigumo/krli#856 - Nivus doesnt disintegrate flying enemies. /sunnydaler
+- fixes cigumo/krli#694 - Moon effect specials for Phantom warrior and Werewolf
+- fixes cigumo/krli#843 - kr2-phone: adds missing sounds for Karkinos and Dracolich
+- fixes cigumo/krli#660 - changes gunboat bomb damage type to physical
+- fixes cigumo/krli#849 - Jungle Spiders spawn spiderlings while blocked
+- fixes cigumo/krli#699 - Cronan's Stampede is weaker in love. /sunnydaler
+- fixes cigumo/krli#668 - Dante's beacon of light does not affect secondary heroes. /sunnydaler
+- fixes cigumo/krli#663 - Shrine of Regnos's explosive effect is shown behind the enemy's body.
+- fixes cigumo/krli#375 - kr2-desktop notification icon text in zh-Hant too big
+- fixes cigumo/krli#331 - translation error in Saitam ability portuguese
+- fixes cigumo/krli#900 - Korean translation of "Life" in Encyclopedia /sunnydaler
+- fixes cigumo/krli#902 - Level 2 mage description in Korean /sunnydaler
+- fixes cigumo/krli#693 - adds gold to spawned razorwings, remove gold from jack o' spawns /sunnydaler
+- fixes cigumo/krli#656 - Alric's Spiked Armor factors and source damage /sunnydaler
+- fixes cigumo/krli#914 - flying heroes immune to enemy_bolt and enemy_ray /sunnydaler
+- fixes cigumo/krli#664 - Blood Trickster's ranged attack CD /sunnydaler
+- fixes cigumo/krli#916 - Alric's Flurry sfx sounds overlapping /sunnydaler
+- fixes cigumo/krli#915 - darters dont keep pos reference when blinking /sunnydaler
+- fixes cigumo/krli#907 - Bastion bonus damage does not increase while Grawl is in melee /sunnydaler
+- fixes cigumo/krli#911 - KR2 tip cards about armor not matching actual enemies appearing /sunnydaler
+- fixes cigumo/krli#913 - Blood Trickster raises zombies from instakilled or exploded corpses. /sunnydaler
+- fixes cigumo/krli#912 - Ashbite and carcass / sunnydaler
+- fixes cigumo/krli#734 - Hide the number of leftover stars on Upgrades menu.
+- fixes cigumo/krli#905 - hide respawn value for skeletons and other units that do not respawn
+- kr2-desktop: adds missing pirate camp hover texture, centers tower menu
+- kr2-desktop: prevents TIP_UPGRADES to show every time
+- all: fixes screen_credits keypressed handler missing
+- kr2: fixes lucrezia initial animation
+
+** kr2-phone-3.1.07 (2019-10-17) - detached
+- fixes cigumo/krli#822 - Forge ray does jump through Frankie or enemies /sunnydaler
+- fixes cigumo/krli#898 - Frankenstein tower ray glitch
+
+** kr2-desktop-3.1.10 (2019-10-14)
+- fixes cigumo/krli#667 - Death Rider counts as skeleton for Necro tower /sunnydaler
+- fixes cigumo/krli#696 - Desert Archer's ranged attack cd /sunnydaler
+- fixes cigumo/krli#701 - Increases Karkinos's Burrow speed in level 3 /sunnydaler
+- fixes cigumo/krli#729 - Sand Wraith ranged attack cd /sunnydaler
+- fixes cigumo/krli#733 - Boatswain attack cooldown /sunnydaler
+- fixes cigumo/krli#739 - Poukai Rider ranged attack cd
+- fixes cigumo/krli#759 - Improves Plague Carrier damage /sunnydaler
+- fixes cigumo/krli#760 - Grawl's Stomp requires 2 targets /sunnydaler
+- fixed cigumo/krli#901 - sound effect missing when enemies enter and exit the water. /sunnydaler
+- fixes cigumo/krli#857 - ranged enemies should abort ranging Dierdre if she teleports.
+- fixes cigumo/krli#858 - Disintegration does not remove face huggers instantly.
+- fixes cigumo/krli#374 - animation_db.ERROR fn() - animation bleeding_small not found
+- fixed cigumo/krli#762 - Kahz basic attack cd
+- fixes cigumo/krli#764 - Diredre ranged attack cd
+- fixes cigumo/krli#812 - Headless knight makes death sound
+- fixes cigumo/krli#862 - Deathcoils do not explode when killed by explosive attacks
+- fixes cigumo/krli#890 - Korean localization of Hammerhold /sunnydaler
+- fixes cigumo/krli#822 - Forge ray does jump through Frankie or enemies /sunnydaler
+- fixes cigumo/krli#884 - Remove secondary hero taunt at start of level /sunnydaler
+- fixes cigumo/krli#893 - Dante holy grenade sfx
+- mitigates cigumo/krli#894 - Armor buff aura and Dante's Relics of Power
+- fixes cigumo/krli#897 - Tirador on Assassins Guild card /sunnydaler
+- kr2/stage14: prevents dwaarp towers in top row triggering with enemies in cave
+- fixes cigumo/krli#376 - Saitam does not cross waters flying
+- fixes cigumo/krli#842 - Nivus bolt prediction on Saurian Darters /sunnydaler
+- fixes cigumo/krli#779 - JackO does not damage dragons /sunnydaler
+- fixes cigumo/krli#898 - Frankenstein tower ray glitch
+- fixes cigumo/krli#885 - Localization unfinished on a tip card /sunnydaler
+- rebased project to Android version, so changelog continues [[kr2-phone-changelog#kr2-phone-3106-2019-09-24][kr2-phone-3106-2019-09-24]]
+
+** kr2-phone-3.1.06 (2019-09-24)
+- fixes cigumo/krli#881 - Blood is displayed behind the body. /sunnydaler
+- fixes cigumo/krli#666 - Cronan's Deep Lashes damage OP
+- fixes cigumo/krli#864 - Fat Boy deals 3000 dmg to all enemies /sunnydaler
+- fixes cigumo/krli#757 - Bruxa casts the Voodoo Doll spell only when...
+- fixes cigumo/krli#883 - dark forge ray has too many jumps / sunnydaler
+- kr2-phone: fixes star position in victory view for heroic and iron / sunnydaler
+
+** kr2-phone-3.1.05 (2019-09-13)
+- fixes cigumo/krli#757 - Bruxa casts the Voodoo Doll spell only when there are exactly 5 /sunnydaler
+- fixes cigumo/krli#270 - Dante meele-attack speed is 1.53s, while iOS Dante's is 1.0s / sunnydaler
+- kr2: removes hero taunt at start of level (consistent with kr3)
+- fixes cigumo/krli#877 - Hero respawn sound missing /sunnydaler
+- fixes cigumo/krli#878 - No sound when Gem is added after purchase
+
+** kr2-phone-3.1.04 (2019-09-11)
+- fixes #314 - add missing mostpopular textures in gems store
+- fixes #317 - update news with refreshId and send ih_localtime
+- offers: adds future compatibility when adding new offer conditions
+- all-phone: allows achievements to be visible when hud is hidden except for endings
+- fixes cigumo/krli#865 - Shrine of Regnos auto-fires pre-selected area /sunnydaler
+- fixes cigumo/krli#839 - No death cry from Mirage in love mobile /sunnydaler
+- fixes cigumo/krli#860 - Cannot select and move Dante when he is dead. / sunnydaler
+- fixes cigumo/krli#868 - Kahz's Blood Axe chance description /sunnydaler
+- fixes cigumo/krli#869 - missing reaper lord name in infobar
+- fixes cigumo/krli#870 - KR2 endless level counting error / sunnydaler
+- fixes cigumo/krli#867 - Gunboat missile is missing the launching sfx. /sunnydaler
+- fixes cigumo/krli#838 - kr1/kr2 barracks melee attack cd is lower in love
+- fixes cigumo/krli#742 - Dark Forge Lightning Strike damage not increased for bounces /sunnydaler
+- fixes cigumo/krli#742 - Dark Forge Lightning Strike description /sunnydaler
+- fixes cigumo/krli#276 - Assassins' Sneak Attack damage is physical / sunnydaler
+- fixes cigumo/krli#737 - Flesh Golem Frankie should gain full health upon upgrades / sunnydaler
+- adds missing full width yen symbol to NotoSansCJKjp-Bold.otf and NotoSansCJKkr-Bold.otf
+- adds one time offer persistent icons on the map
+
+** kr2-phone-3.1.02 (2019-06-17)
+- exchanges news button position with more games button
+- adds news popup message
+- all-phone: adds missing full width yen symbol
+
+** kr2-phone-3.1.00 (2019-05-27)
+- fixes cigumo/krli#801 - Heartbox and boss escaping leaves game in undefined state /sunnydaler
+- fixes cigumo/krli#796 - sand warrior name missing
+- fixes cigumo/krli#678 - terminator and specialist achievements not synchronizing to google play
+- fixes cigumo/krli#435 - Facebook icon opens Twitter and viceversa
+- fixes cigumo/krli#732 - Savage Warrior eats Death Rider /sunnydaler
+- fixes cigumo/krli#665 - Gnomish Tinkering doesn't affect some. /sunnydaler
+- fixes cigumo/krli#771 - Battle Mecha build sfx doesn't sync with animation. /sunnydaler
+- fixes cigumo/krli#811 - Mecha walk sound fx keeps playing when sold while moving  /sunnydaler
+- fixes cigumo/krli#726 - kr2 level 5 reinforcements ranged attack cooldown /sunnydaler
+- broadens exception catching for GPIAB and GPS
+- updates chartboost to 7.3.1
+- upgrades adcolony to 3.3.10
+- updates com.google.android.gms and firebase to 12.0.1
+- adds hack to AndroidManifest.xml to prevent strings from being casted to float
+- changes GStrings in manifestPlaceholders to strings (single quotes)
+- fixes srv_gpiab missing method
+- separating android SDKs in multiple modules
+- fixes crash in android 4.x for language methods
+- adds supports-gl-texture with etc1 to application manifiest
+- adds more logging to cloud snapshot delete
+- sets minSdkVersion according to abi (17 or 21)
+- updates libluajit builds: enables GC32 in x86_64, smaller builds
+- physfs: patch for arm64 to build with proper byte order
+- KRActivity: adds temp workaround to prevent double launch of game after download finishes
+- updates to LuaJIT-2.1.0-beta3 (with binaries for armv7, arm64, x86, x86_64)
+- adds arm64 and x86_64 builds
