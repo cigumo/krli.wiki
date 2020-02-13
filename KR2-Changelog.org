@@ -1,3 +1,41 @@
+** kr2-console-3.2.21 (2020-02-13) - Switch
+- kr2: removes return true from eb_saurian king at death
+- screen_credits: fixes error loading missing texture
+- all: fixes scripts.mod_armor_buff invalid target
+- kr2: adds F_BLOOD to enemy_headless_horseman
+- kr2/stage21: fixes boss escaping with extra lives resulting in level not reaching end condition (2)
+- all: prevents mod_blood from being applied to enemies with F_BLOOD vis.bans
+- kr2: adds missing VeznanHoldCast sound in stage15
+- screen_kr2/3_end: prevents queueing the MusicBattlePrep_15 before the ending
+- kr2/stage21: fixes boss escaping with extra lives resulting in level not reaching end condition
+- kr2: moves assassinHero_taunt_death to manually included files
+- sound_db: fixes unload_group crashing with missing file
+- kr2: removes unused moon_test_4 sound
+- all: fixes crash in y_soldier_revive() calling U.block_enemy() with nil enemy
+- all: fixes crash in mod_dps.update
+- kr2/stage13: fixes crash in level coroutine in last black dragon wave
+- sound_db: fixes missing unloading of level sounds
+- kr2: adds some missing inapp sounds to avoid showing errors
+- kr2: brings back original Assassin tower insertion sound from flash
+- all: removes Sound_SoldiersFighting from common group of all games
+- kr2: updates sounds and groups with new dumpsounds2.lua version
+- sound_db: adds sound file reference counting (fixes cigumo/krli#1026)
+- kr1/stage18: fixes boss escaping with extra lives resulting in level not reaching end condition
+- kr1/stage06: fixes boss escaping with extra lives resulting in level not reaching end condition
+- kr2-console: updates cancel/back string in korean ingame help
+- kr2-console: updates korean ingame help strings
+- kr2-console: updates strings
+- kr1-nx: adds patch 1 reference, updates version
+- kr2-nx: adds rating for GRAC (Korea)
+- updates test_lj_hash_rechain.lua again
+- removes dos line ending to test_lj_hash_rechain
+- updates test_lj_hash_rechain
+- adds test for lj hash rechain bug
+- director/unload_item: fixes list of groups to unload not properly assembled IMPORTANT (fixes cigumo/krli#1086)
+- image_db: logs number of frames in db_atlas in get_short_stats()
+- all: improves image_db logging and filters kept messages to error level
+- klua/log: keeps history of logged erros and dumps them on crash
+
 ** kr2-desktop-3.2.20 (2020-01-08) - Steam PC/Mac/Linux
 - fixes cigumo/krli#1074 - Spear Maiden Hut inf bar description
 
