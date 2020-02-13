@@ -35,6 +35,7 @@
 - image_db: logs number of frames in db_atlas in get_short_stats()
 - all: improves image_db logging and filters kept messages to error level
 - klua/log: keeps history of logged erros and dumps them on crash
+- LuaJIT: backport of lj_tab_get patch for resurrected string keys (in love-megasource-nx)
 
 ** kr2-console-3.2.20 (2020-01-13) - Switch (Patch 1)
 - kr1-console: updates ratings for new IARC and CERO
