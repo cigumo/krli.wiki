@@ -1,3 +1,77 @@
+** kr1-desktop-4.0.07 [2020-02-24 Mon] - Steam PC (beta 2)
+- all: fixes cigumo/krli#1141 - disable hero keys on death
+- kr1: adds missing enemy_halloween_zombie to encyclopedia
+- kr1: fixes enemy werewolf and lycan encyclopedia descriptions
+- fixes cigumo/krli#1151 - Missing KR1 Sound effects
+- kr1: fixes witch polymorphing soldiers while changing rally point
+- kr1: updates sound files with new export scripts
+- kr1: fixes hero_alleria multishot arrows not considering hit offset
+- kr1: flops hero_alleria arrow direction
+- kr1: fixes freeze frame in evlves shoot animation
+- improves cigumo/krli#1114 - Ranged soldiers don't fall back in formation after melee fight
+- kr1: fixes soldier_barbarian not preserving double sword sprite after respawn
+- fixes cigumo/krli#1177 - Review the chance of Ignus Flaming Frenzy
+- kr1: fixes details in enemy_troll_brute
+- kr1: fixes mod_ray_hero_thor to round damage values to 40 (cigumo/krli#1168)
+- kr1: adds first_damage to mod_ray_arcane and increases damage_every to avoid low framerate issues (cigumo/krli#1168)
+- kr1: adds first_damage to mod_ray_tesla to reach the total damage (cigumo/krli#1168)
+- all/mod_dps: fixes random error adding extra cycle, adds first_damage (cigumo/krli#1168)
+- fixes cigumo/krli#1147 - troll boss shield allows sorcerer/poison/electricity/blood mod
+- fixes cigumo/krli#1120 - show ingvar bear form damage values on infobar
+- fixes cigumo/krli#1126 - Juggernaut's missile rotation
+- fixes cigumo/krli#1169 - Tesla doesn't predict incoming enemies.
+- fixes cigumo/krli#1171 - missile explosion striking ground targets #1171 (kr1 and kr2)
+- fixes cigumo/krli#1150 - denas looking direction when ordering barrage
+- fixes cigumo/krli#1167 - enemy regeneration auras for trolls when stunned
+- fixes cigumo/krli#1167 - enemy regeneration while stunned
+- fixes cigumo/krli#1154 - goblin zapper bomb destination
+- fixes cigumo/krli#1176 - Fallen Knight death spawn sfx delay
+- fixes cigumo/krli#1173 - end game comic text layouts
+- fixes cigumo/krli#1174 - wave flags in stages 4,5 and 24
+- fixes cigumo/krli#1175 - Rangers Hideout - Poison Arrow targeting
+- kr1: changes mod_ray_arcane to apply a fixed number of cycles (cigumo/krli#1168)
+- fixes cigumo/krli#1170 - enemy health_bar for abomination, sarelgaz an venan demon
+- fixes cigumo/krli#1164 - info and noti cards for black hag, gargoyle, demon spawn, noxious creeper, worg rider
+- fixes cigumo/krli#1157 - mage shoters sprites offset
+- fixes cigumo/krli#1156 - Outskirts heroic and iron allow heroes. / ExulantAmruth_2
+- fixes cigumo/krli#1155 - low level Archer's sprites are krf's. / ExulantAmruth_2
+- fixes cigumo/krli#1172 - Gul'Thak turns its back
+- kr1: fixes Lord Blackburn to spawn up to 15 skeleton knights from soldiers killed arround him (cigumo/krli#1153)
+- all: adds F_SKELETON to hero.vis.bans (fixes cigumo/krli#1153)
+- fixes cigumo/krli#1119 - legion clone not interrupted on death
+- fixes cigumo/krli#1149 - don't stop music when some bosses die (Jugger, Kingpin, Ulguk, Moloch, Blackburn)
+- kr1-desktop: changes music to ogg to prevent errors when looping some files (fixes cigumo/krli#1144)
+- fixes cigumo/krli#1148 - Level 4 stages allow all the specialized towers /ExulantAmruth_2
+- fixes cigumo/krli#1117 - Map blemishes /sunnydaler
+- fixes cigumo/krli#1118 - Sunray fx not following the target /sunnydaler
+- fixes cigumo/krli#1122 - freeze-frame in rangers attack animation /sunnydaler
+- kr1/stage07: fixes default rally points for multiple holders
+- level_utils: sort levels on save according to game_editor.mode too
+- fixes cigumo/krli#1111 - Husks spawn from expired reinforcements /sunnydaler
+- kr1/balance: lowers hero_gerald dodge chance by 1/3 when fighting bosses or area attacks
+- all: shows enemy notifications for creep_aux (fixes cigumo/krli#1145)
+- fixes cigumo/krli#1146 - level 2 & 3 artillery towers' projectiles / TheGreenDigi
+- fixes cigumo/krli#1133 - Arcane Wizard should abort its ray instantly.
+- kr1: fixes mod sorcerer size, offsets and hiding for all bosses (cigumo/krli#1129)
+- fixes cigumo/krli#1128 - myconid death spawns delay and missing sound
+- fixes cigumo/krli#1142 - power upgrades reset cooldown for musketeer, arcane and sorcerer
+- fixes cigumo/krli#1125 - Sasquatch achievement and tower menu icon disabled
+- fixes cigumo/krli#1143 - Polymorph speed transfer
+- fixes cigumo/krli#1139 - Raider's ranged attack damage type
+- fixes cigumo/krli#1138 - Shield of Retribution damage type
+- kr1: makes cerberus invulnerable to stun, teleport, polymorph, thorn, disintegration and slow down
+- fixes cigumo/krli#1132 - Magma Elemental - enemy card is missing.
+- kr1-desktop: updates i18n strings (fixes cigumo/krli#1130)
+- fixes cigumo/krli#1137 - Adjust the portrait position in the infobar
+- kr1-desktop: reverts orc champion portrait to the same version used in Unity
+- fixes cigumo/krli#1127 - kr1 hero room view does not center properly in aspects narrower than fullhd
+- kr1-desktop: fixes Supreme Defender achievement not working (cigumo/krli#1131)
+- kr1-desktop: shortens path joining levels 11 and 12 in map (#1131)
+- all-desktop/map: generalizes debug keys for flag unlocking preview
+- all-desktop/map: fixes level unlocking sequence for non-consecutive numbers (#1131)
+- fixes cigumo/krli#1112 - changes pop offsets to use hit offset when ranged
+- kr1: adds missing ray polymorph pop
+
 ** kr1-desktop-4.0.06 [2020-02-06 Thu] - Steam PC (beta 1)
 - updates mac version to comply with latest notarization issues
 - systems: clamp phase in particle_system  (fixes cigumo/krli#1093)
