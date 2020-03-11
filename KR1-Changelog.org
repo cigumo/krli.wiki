@@ -1,3 +1,57 @@
+** kr1-desktop-4.0.08 [2020-03-11 Wed] - Steam PC (beta 3)
+- kr1: adds missing i18n strings
+- implements cigumo/krli#1221 - fine tune hero xp gain factors for alleria and malik
+- fixes cigumo/krli#1231 - KR1 German localization
+- fixes cigumo/krli#1189 - KR1 Korean localization
+- fixes cigumo/krli#1188 - Credits - Korean
+- fixes cigumo/krli#1190 - Armored enemy tip card and other missing translations
+- fixes cigumo/krli#1191 - kr1 level-4 mage tower names
+- fixes cigumo/krli#1200 - Chinese localization
+- fixes cigumo/krli#1230 - ranged attack min range using radius or diameter
+- kr1: fixes soldier_barbarian axe min attack range
+- fixes cigumo/krli#1197 - barbarians don't throw axes while blocking an enemy
+- fixes cigumo/krli#1186 - kr1 missing sound effects
+- fixes cigumo/krli#1185 - upgrades and towers' damage
+- kr1: fixes interaction between teleport and ray_tesla
+- fixes cigumo/krli#1195 - tesla distance limit creating prediction erros
+- fixes cigumo/krli#1214 - Remove the dots between "Dark Tower" and "Rift of Cinder"
+- fixes cigumo/krli#1229 - eb_blackburn hit offset is too low
+- fixes cigumo/krli#1180 - Cerberus can be instakilled but not slowed
+- fixes cigumo/krli#1184 - reverts enemy_bandit melee hit time
+- fixes cigumo/krli#1199 - ignus flames remain over the tombstone
+- fixes cigumo/krli#1179 - refactored fix for spectral knight being attacked before raise animation finishes
+- fixes cigumo/krli#1209 - swamp spawns should not give gold
+- fixes cigumo/krli#1211 - first map stage flagpole animation hidden by difficulty selection view (console and desktop)
+- fixes cigumo/krli#1224 - review Elora skills (spikes spread)
+- all-desktop/screen_map: moves scroll hotspots under the level select flags
+- fixes cigumo/krli#1215 - clickbox is too big for Nightfang Swale flag in map
+- fixes cigumo/krli#1225 - rotwick iron mission page wrong restrictions
+- fixes cigumo/krli#1229 eb_blackburn hit offset is too low
+- fixes cigumo/krli#1187 simultaneous arcane_rays not working correctly
+- fixes cigumo/krli#1224 - elora skills min range bigger than cocos
+- fixes cigumo/krli#1224 - elora chill skill doesn't look good
+- fixes cigumo/krli#1184 - gerald's shield of retribution can be dodged
+- fixes cigumo/krli#1182 - blackburn stuns soldiers that are on the move
+- fixes cigumo/krli#488 - Next wave auto sent on desktop
+- fixes cigumo/krli#1223 - enemy_swamp_thing ranged min range
+- fixes cigumo/krli#1222 - level 20 burning fissures
+- fixes cigumo/krli#1184 - geralds dodge
+- kr1: fixes enemy_fat_orc & enemy_orc_armored attack animations
+- fixes cigumo/krli#1181 level 21 wave 15 flags swapped
+- fixes cigumo/krli#1180 - cerberus can't be instakilled
+- fixes cigumo/krli#1091 - remove tesla elecrtricity effects for spectral knight
+- fixes cigumo/krli#1204 enemy spawns are vulnerable while spawning
+- fixes cigumo/krli#1179 - fallen knight's death spawn
+- fixes cigumo/krli#1205 - elemental spawn animation has misplaced sprites
+- fixes cigumo/krli#1208 - flareon's fireball damage
+- fixes cigumo/krli#1210 - human-lycan resists disintegration
+- fixes cigumo/krli#1203 - Demon mage shielding not interrupted on death
+- fixes cigumo/krli#1209 - missing enemy bounties
+- fixes cigumo/krli#1183 - delay after  mod jt
+- fixes cigumo/krli#1201 - Ignus rolling in fireball not interrupted on death
+- fixes cigumo/krli#1202 - Ignus freezes
+- fixes cigumo/krli#1199 - HP bar remains on screen after hero's death
+
 ** kr1-desktop-4.0.07 [2020-02-24 Mon] - Steam PC (beta 2)
 - all: fixes cigumo/krli#1141 - disable hero keys on death
 - kr1: adds missing enemy_halloween_zombie to encyclopedia
