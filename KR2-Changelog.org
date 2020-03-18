@@ -1,4 +1,12 @@
-** kr2-console-3.2.21 (2020-02-13) - Switch (Patch 2)
+** kr2-console-3.2.23 (2020-03-12) - Switch (Patch 3)
+- fixes cigumo/krli#488 - next wave auto sent on console
+- all-console/game_gui: fixes not hovering back on tower build/upgrade after hero rally change or power use
+- fixes cigumo/krli#1207 - kr2 save game loses progress on Switch
+
+** kr2-console-3.2.22 (2020-02-13) - Switch (Patch 2 Submit 01)
+- director: prevents double calling done_callback  (IMPORTANT! NX LOTCHECK ISSUE)
+
+** kr2-console-3.2.21 (2020-02-13) - Switch (Patch 2 Submit 00)
 - kr2: removes return true from eb_saurian king at death
 - screen_credits: fixes error loading missing texture
 - all: fixes scripts.mod_armor_buff invalid target
