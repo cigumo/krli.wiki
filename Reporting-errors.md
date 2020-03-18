@@ -14,7 +14,7 @@ If the error crashes the game and shows a blue screen, please include:
 If the error is related to gameplay, please include:
 - Description of what you did, what happened and what should have happened. 
 - Video or screenshots, if possible.
-- A procedure to reproduce the issue, if possible.
+- A procedure to reproduce the error, if possible.
 
 If the error is related to video or display, please include:
 - Device manufacturer: (eg. Acer)
