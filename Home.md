@@ -23,3 +23,4 @@ X: released
 - [Logging game errors](Logging-game-errors)
 - [Manually configuring key bindings](Configuring-key-bindings)
 - [Choosing a beta branch in Steam](Selecting-a-branch-in-Steam)
+- [KR Localization Suggestions](https://docs.google.com/spreadsheets/d/1ufiHrcGPfb7fgkUV8bTlRrSWY41EHCQKM9LbIKLQx7I/edit#gid=956821293)
