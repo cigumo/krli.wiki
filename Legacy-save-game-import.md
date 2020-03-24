@@ -13,7 +13,8 @@ If for some reason you want to import the legacy save games again please follow 
 1. Launch the new (Love) version. 
 1. The 3 slots will be imported from the legacy (Unity) version.
 
-## New version (Love) save game directory locations
+## Save game directory locations
+### New version (Love) save game directory locations
 OS | Path
 ---|------
 Windows XP | C:\\Documents and Settings\\**username**\\Application Data\\**game**
@@ -21,7 +22,7 @@ Windows 7/8/10 | C:\\Users\\**username**\\AppData\Roaming\\**game**
 Mac | /Users/**username**/Library/Application Support/**game**
 Linux | ~/.local/share/**game**
 
-## Old version (Unity) save game directory locations
+### Old version (Unity) save game directory locations
 OS | Path
 ---|------
 Any | **Steam install dir**/SteamApps/common/Kingdom Rush
