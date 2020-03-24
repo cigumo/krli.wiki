@@ -1,4 +1,4 @@
-The legacy (Unity) and the new (Love) version use different save game files.
+The legacy (Unity) and the new (Love) versions of KR use different save game files.
  
 To make the transition as easy as possible, the first time the new version is run it will import the legacy save games. This is only done once, so the progress you make in the beta version will not be reflected back in the legacy version and vice versa. 
 
