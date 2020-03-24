@@ -1,3 +1,30 @@
+** kr1-desktop-4.0.10 [2020-03-24 Tue] - Steam PC (beta 5)
+- kr1-desktop: fixes hero room bio/skills layout (cigumo/krli#1254)
+- all-desktop: fixes hud wave label layout issues in spanish (cigumo/krli#1254)
+- kr1: adds click feedback to jt tower freeze
+- kr1-desktop: fixes JT texture missing in fullhd resoltion
+
+** kr1-desktop-4.0.09 [2020-03-23 Mon] - Steam PC (beta 4)
+- kr1: fixes broken re_legionnaire_ranged animation
+- kr1: updates achievements comments
+- kr1: updates credits (cigumo/krli#1090)
+- kr1: updates ko i18n strings
+- kr1: adds missing difficulty hardcore description i18n string
+- kr1: updates i18n string with Muffet suggestions
+- fixes cigumo/krli#1234 - Far Shots (level 4 marksman upgrade) - ko description is wrong
+- fixes cigumo/krli#1244 - Myconid's spore damage
+- fixes cigumo/krli#1250 - Hero room barmeter icons
+- fixes cigumo/krli#1243 - magnus looks away when casting
+- fixes cigumo/krli#1232 - shadow archers overshoot magnus after teleport
+- fixes cigumo/krli#1235 level 8 iron mode missing path
+- fixes cigumo/krli#1240 - wave flag hit_rect overlaps
+- fixes cigumo/krli#1239 - tower bfg cluster bomb initial cooldown
+- fixes cigumo/krli#1236 - sasquatch tower cost and build sfx
+- fixes cigumo/krli#1237 - wrong legionnaires attack animation
+- fixes cigumo/krli#1238 - wrath of the forest last 1 second more
+- fixes cigumo/krli#1241 - thorn sprites flips
+- fixes cigumo/krli#1242 - missplaced bandit's lair level wave flags
+
 ** kr1-desktop-4.0.08 [2020-03-11 Wed] - Steam PC (beta 3)
 - kr1: adds missing i18n strings
 - implements cigumo/krli#1221 - fine tune hero xp gain factors for alleria and malik
