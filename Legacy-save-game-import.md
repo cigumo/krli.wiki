@@ -4,7 +4,7 @@ To make the transition as easy as possible, the first time the new version is ru
 
 If for some reason you want to import the legacy save games again please follow the instructions below. 
 
-**IMPORTANT: this will overwrite all new version save game files and you will loose any progress you made there.**
+**WARNING: this will overwrite all new version save game files and you will loose any progress you made there. Make backups!**
 
 1. Open the folder with the new (Love) version save game, [explained here](https://github.com/cigumo/krli/wiki/Logging-game-errors#save-game-directory-locations)
 1. Delete the global.lua file
