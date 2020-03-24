@@ -46,4 +46,4 @@ Linux | ~/.local/share/**game**
 
 Notes: 
 - **username**: the name of the user you're using to login in the computer
-- **game**: kingdom_rush_origins or kingdom_rush_frontiers
+- **game**: kingdom_rush, kingdom_rush_origins or kingdom_rush_frontiers
