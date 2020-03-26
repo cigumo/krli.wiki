@@ -1,3 +1,24 @@
+** kr1-desktop-4.0.11 [2020-03-26 Thu] - Steam PC (beta 6)
+- fixes cigumo/krli#1257 - kr1 Unity save game import issues (IMPORTANT)
+- fixes cigumo/krli#1267 - Icewind Pass tunnel
+- kr1-desktop/screen_map: fixes hero taunt on map open
+- fixes cigumo/krli#1255 - Magnus rains Arcane Storm onto defeated bosses
+- fixes cigumo/krli#1256 - Enemies dodge Hacksaw's drill
+- fixes cigumo/krli#1262 - Sarelgaz and Gulthak can explode
+- fixes cigumo/krli#1260 - hero room: selecting hero already clicked does not show check mark
+- fixes cigumo/krli#1261 - achievements view: issues with page buttons
+- kr1: changes stage12 fight music to VeznanCastle (cigumo/krli#1263)
+- fixes cigumo/krli/#1264 - tower bfg uses get_template causing side effects
+- fixes cigumo/krli/#1264 - tower arcane uses get_template causing side effects
+- kr1: adds missing MusicBossFight to stage21
+- kr1-phone: fixes boss_veznan textures name
+- kr1-desktop: fixes Boss_JT_hitground_* textures name
+- all: fixes screen_credits music (cigumo/krli/#1259)
+- all/systems: mitigates crash in particle_system interpolation with nil argument
+- kr1: removes unused requied textures in stages10, 11 and 12
+- kr1: removes sound VeznanHoldHum not used in cocos
+- all-desktop/game_gui: removes error log
+
 ** kr1-desktop-4.0.10 [2020-03-24 Tue] - Steam PC (beta 5)
 - kr1-desktop: fixes hero room bio/skills layout (cigumo/krli#1254)
 - all-desktop: fixes hud wave label layout issues in spanish (cigumo/krli#1254)
