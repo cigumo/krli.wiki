@@ -1,3 +1,39 @@
+* Changelog - Kingdom Rush
+** kr1-desktop-4.0.13 [2020-04-06 Mon] - Steam PC (beta 7)
+
+** kr1-phone-4.0.13 [2020-04-06 Mon] - Android (alpha)
+- kr1-desktop: adds missing strings
+- kr1-phone: fixes position of labels in tutorials 2 and 3
+- kr1-phone: adds missing strings
+
+** kr1-phone-4.0.12 [2020-04-06 Mon] - Android (alpha)
+- fixes cigumo/krli#1253 - fixes polymorphed speed for enemy_troll_skater
+- fixes cigumo/krli#1253 - fixes polymorphed speed for enemy_demon_gulaemon
+- all: fixes bug in sys.mod_lifecycle with bans_types
+- fixes cigumo/krli#1196 - tesla not firing near exit edge
+- fixes cigumo/krli#1284 - kr1 texture overlaps
+- fixes cigumo/krli#1273 - Denas' aura texture overlaps enemies
+- fixes cigumo/krli#1276 - disable sunray tower button while recharging
+- fixes cigumo/krli#1278 - Enemy spawn continues after Blackburn is defeated.
+- fixes cigumo/krli#1279 - Vez'nan goes "postal" before the last enemy is killed.
+- fixes cigumo/krli#1238 - Wrath of the Forest damage
+- fixes cigumo/krli#1255 - heroes still attack defeated bosses
+- fixes cigumo/krli#1271 - hero is restricted in Forsaken Valley Iron.
+- fixes cigumo/krli#1275 - kr1-phone big sale corner image not shown
+- fixes cigumo/krli#1280 - Legion was teleported while spawning, then became un-targetable.
+- fixes cigumo/krli#1281 - changes blood color of elemental, myconid and rotshroom
+- kr1-phone: adds missing TIP_ELITE kui template
+- fixes cigumo/krli#1274 - kr1-phone tap to select shown multiple times when switching heroes
+- fixes cigumo/krli#1274 - kr1-phone hero and upgrades balloon interchanged
+- fixes cigumo/krli#1272 - Treants continue to spawn from random spots after Greenmuck's death
+- kr1: adds fade out to bosses that don't stop the level when killed
+- fixes cigumo/krli#1277 - Lumberjack, Arachnophobia and Orcs Must Die achievements granted when boss is killed
+- fixes cigumo/krli#1277 - Army of One achievement was not granted
+- fixes cigumo/krli#1277 - achievement starry giving supermario on steam
+- all-phone/screen_map: fixes offer icons show/hide, broken offer prices
+- kr1-phone: adds SUN_BURNER achievement google id
+- kr1-phone: changes stage12 fight music to VeznanCastle (cigumo/krli#1263)
+
 ** kr1-desktop-4.0.11 [2020-03-26 Thu] - Steam PC (beta 6)
 - fixes cigumo/krli#1257 - kr1 Unity save game import issues (IMPORTANT)
 - fixes cigumo/krli#1267 - Icewind Pass tunnel
