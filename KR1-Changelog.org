@@ -1,5 +1,5 @@
 * Changelog - Kingdom Rush
-** kr1-desktop-4.0.13 [2020-04-06 Mon] - Steam PC (beta 7)
+** kr1-desktop-4.0.13 [2020-04-06 Mon] - Steam PC (beta)
 
 ** kr1-phone-4.0.13 [2020-04-06 Mon] - Android (alpha)
 - kr1-desktop: adds missing strings
