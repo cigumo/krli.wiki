@@ -1,4 +1,28 @@
 * Changelog - Kingdom Rush
+** kr1-phone-4.0.14 [2020-04-09 Thu] - Android (alpha)
+- kr1-phone: fixes missing enemy_necromancer info portrait
+- fixes cigumo/krli#1296 - review object covers offset
+- kr1-phone: fixes barrack infobar layout
+- kr1: removes sasquash and sylvan elves description from infobar
+- fixes cigumo/krli#1301 - kr1-phone reinforcement portraits are wrong
+- fixes cigumo/krli#1298 - kr1-phone: game gui layout issues
+- fixes cigumo/krli#1297 - kr1-phone: crash tapping in sasquash cave
+- fixes cigumo/krli#1300 - kr1-phone crashes when tapped on Magnus' Shadows or Ingvar's Ancestors
+- fixes cigumo/krli#1290 - sanitizes missing stars in plist kr1-phone save game import
+- kr1-phone: adds missing save game import seen items
+- all-phone/screen_map: fixes path unlocking for expaions paths (blackburn)
+- kr1-phone: adds missing transitions between for slots and credits
+- kr1-phone: adds missing AssassinGold sound
+- fixes cigumo/krli#1293 - kr1 endless miniboss is vulnerable to sniper shot
+- fixes cigumo/krli#1295 - kr1 barbarian animation errors when throwing axes
+- fixes cigumo/krli#1294 - improves graveyards in stages 10 and 12 (stones, fireballs, spawn pos)
+- fixes cigumo/krli#1291 - kr1-phone upgrades icons are wrong
+- fixes cigumo/krli#1292 - kr1-phone tower_sasquash ice cannot be destroyed
+- kr1-phone: updates storage mappings for purchased heroes
+- kr1-phone: fix strategy guide URL
+- kr1-phone: fixes invalid hero portrait for hero_oni
+- kr1-phone/screen_map: fixes endless balloon position
+
 ** kr1-desktop-4.0.13 [2020-04-06 Mon] - Steam PC (beta)
 
 ** kr1-phone-4.0.13 [2020-04-06 Mon] - Android (alpha)
