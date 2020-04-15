@@ -105,6 +105,9 @@ Workaround:
   - Close the properies
   - Launch the game
 
+Solution:
+- Work in progress: [in this issue](https://github.com/cigumo/krli/issues/1285)
+
 # Android Issues
 
 ## Error code 19 
