@@ -93,6 +93,17 @@ Solution options:
 - B. Set the display scaling to 100% in Settings > Display 
 ![](i/win10-settings-display.png)
 
+## The game Steam version crashes immediately after launching with Retina Display enabled on macOS Catalina
+
+Causes: 
+- There is an incompatibility between macOS catalina Retina Dislplay setting and the Steam overlay
+
+Workaround:
+- Disable the Steam overlay for this game:
+  - Right click in the game, select Properties...
+  - In the General tab uncheck "Enable the Steam Overlay while in-game"
+  - Close the properies
+  - Launch the game
 
 # Android Issues
 
