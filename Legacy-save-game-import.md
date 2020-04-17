@@ -4,9 +4,9 @@ The legacy (Unity) and the new (Love) versions of KR1 use different save game fi
  
 To make the transition as easy as possible, the first time the new version is run it will import the legacy save games. This is only done once, so the progress you make in the beta version will not be reflected back in the legacy version and vice versa. 
 
-**WARNING: The import process only works for games saved with the latest version of the legacy game (v2.2). You can switch to the legacy steam branch and run the legacy game to update them. Then follow the procedure below.**
+If for some reason you need to import the legacy save games again please follow the instructions below. 
 
-If for some reason you want to import the legacy save games again please follow the instructions below. 
+**WARNING: The import process only works for games saved with the latest version of the legacy game (v2.2). You can switch to the legacy steam branch and run the legacy game to update them. Then follow the procedure below.**
 
 **WARNING: this will overwrite all new version save game files and you will loose any progress you made there. Make backups!**
 
