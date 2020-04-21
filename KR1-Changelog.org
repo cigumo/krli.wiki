@@ -1,4 +1,18 @@
 * Changelog - Kingdom Rush
+** kr1-desktop-4.0.15 [2020-04-21 Tue] - Steam PC
+- mitigates cigumo/krli#1322 - Ignus surge of flame (reduces node_margin form 20 to 8)
+- kr1-desktop: fixes Steam overlay not working on macOS 
+- kr1-desktop: changes vo sounds to 44.1kHz
+- fixes cigumo/krli#1321 - TIP_HEROES display condition
+- fixes cigumo/krli#1320 - kr1-phone korean typos
+- fixes cigumo/krli#1309 - Thor's electricity fx is missing on primary target
+- fixes cigumo/krli#1315 - kr1 barbarian nets?
+- fixes cigumo/krli#1318 - Sunray can target dead enemies / Muffet
+- fixes cigumo/krli#1314 - tesla prediction failing, not bouncing
+- fixes cigumo/krli#1306 - Tesla doesn't attack Kingpin
+- fixes cigumo/krli#1303 : fixes sylvan elves and sasquash respawn time, removes repair from sylvan elves holder
+- kr1: fixes sasquash soldier click rect
+
 ** kr1-phone-4.0.14 [2020-04-09 Thu] - Android (alpha)
 - kr1-phone: fixes missing enemy_necromancer info portrait
 - fixes cigumo/krli#1296 - review object covers offset
@@ -23,7 +37,7 @@
 - kr1-phone: fixes invalid hero portrait for hero_oni
 - kr1-phone/screen_map: fixes endless balloon position
 
-** kr1-desktop-4.0.13 [2020-04-06 Mon] - Steam PC (beta)
+** kr1-desktop-4.0.13 [2020-04-06 Mon] - Steam PC (release)
 
 ** kr1-phone-4.0.13 [2020-04-06 Mon] - Android (alpha)
 - kr1-desktop: adds missing strings
