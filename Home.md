@@ -16,10 +16,7 @@ X: released
 - Known issues [here](https://github.com/cigumo/krli/issues)
 - [Hardware and software requirements](Requirements)
 - [Troubleshooting Guide](Troubleshooting)
-- Changelogs
-  - [KR](KR1-Changelog)
-  - [KR Frontiers](KR2-Changelog)
-  - [KR Orignis](KR3-Changelog)
+- [Changelog for KR, Frontiers and Origins](Changelog)
 - [Logging game errors](Logging-game-errors)
 - [Manually configuring key bindings](Configuring-key-bindings)
 - [Choosing a beta branch in Steam](Selecting-a-branch-in-Steam)
