@@ -1,5 +1,5 @@
 * Changelog - Kingdom Rush
-** kr1-phone-4.2.01 [2020-04-28 Tue] - Android (beta)
+** kr1-phone-4.2.01 [2020-04-28 Tue] - Android (public beta)
 - fixes cigumo/krli#1338 - Fadeout missing on death of Sarelgaz and Gul'Thak
 - fixes cigumo/krli#1307 - Lycan portrait
 - fixes cigumo/krli#1184 - Gerald's dodge chance for bosses should be lower
