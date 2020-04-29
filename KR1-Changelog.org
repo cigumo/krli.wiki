@@ -1,4 +1,13 @@
 * Changelog - Kingdom Rush
+** kr1-phone-4.2.01 [2020-04-28 Tue] - Android (beta)
+- fixes cigumo/krli#1338 - Fadeout missing on death of Sarelgaz and Gul'Thak
+- fixes cigumo/krli#1307 - Lycan portrait
+- fixes cigumo/krli#1184 - Gerald's dodge chance for bosses should be lower
+- fixes cigumo/krli#1335 - hero room speed barmeter values
+- fixes cigumo/krli#1327 - Oni does not attack minibosses with Death Strike
+- all-phone/screen_map: fixes crash opening store before refresh
+- all-phone: removes error logging
+
 ** kr1-desktop-4.0.15 [2020-04-21 Tue] - Steam PC
 - mitigates cigumo/krli#1322 - Ignus surge of flame (reduces node_margin form 20 to 8)
 - kr1-desktop: fixes Steam overlay not working on macOS 
