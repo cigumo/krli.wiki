@@ -1,4 +1,24 @@
 * Changelog - KR1/KR2/KR3
+** kr1-phone-4.2.06 [2020-05-04 Mon] - Android (beta)
+- fixes cigumo/krli#1362 - missing cerberus notification
+- kr1: updates i18n strings (fixes cigumo/krli#1362)
+- fixes cigumo/krli#1355 - review ignus damage too high
+- fixes cigumo/krli#1360 -  Vez'nan's firebreath damage
+- fixes cigumo/krli#1361 - kr1-phone: wrong Barbarians barracks icon
+- fixes cigumo/krli#1346 - review bfg prediction shooting in front of the enemy
+- fixes cigumo/krli#1276 - disable sunray tower button while recharging (refactored)
+- fixes cigumo/krli#1348 - tower upgrade description is not shown if gold is insufficient for upgrades
+- fixes cigumo/krli#1359 - veznan death rays misplaced
+- fixes cigumo/krli#1357 - tesla damage behaviour different from cocos
+- fixes cigumo/krli#1354 - adds F_MINIBOSS flag to cerberus and hobgoblin
+- changes atomic bomb damage type explosion
+- fixes cigumo/krli#1354 - fat boy does not remove mod_demon_shield
+- fixed cigumo/krli#1352 - wrong star count in map
+- fixes cigumo/krli#1349 -  Golem Head encyclopedia entry not imported from cocos
+- fixes cigumo/krli#1350 - all-phoe wave information box overlay below wave flags
+- fixes cigumo/krli#1351 - Toughness Training and Endurance Training upgrades
+- fixes cigumo/krli#1347 - kr1 reinforcements not affected by spiked armor upgrade
+
 ** kr1-desktop-4.2.02 [2020-04-29 Wed] - Steam PC
 - fixes cigumo/krli#1343 - eb_kingpin waits animation to end before dying
 - kr1: adds death fade to eb_kingpin, eb_ulgukhai and eb_myconid
