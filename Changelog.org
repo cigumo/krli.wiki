@@ -1,4 +1,14 @@
 * Changelog - KR1/KR2/KR3
+** kr1-desktop-4.2.09 [2020-05-06 Wed] - Steam PC
+
+** kr1-phone-4.2.09 [2020-05-06 Wed] - Android
+- mitigates cigumo/krli#1363 - bfg missile cooldown should only consider ground targets in bomb range
+- fixes tesla range check crash
+- mitigates cigumo/krli#1363 - Review Big Bertha damage
+- mitigates cigumo/krli#1364 - review tesla prediction issues
+- fixes cigumo/krli#833 - Mactans stay son top of the screen when jumping web / Echo
+- fixes cigumo/krli#1323 - crash on restart between victory happens and popup appears / Muffet
+
 ** kr1-phone-4.2.06 [2020-05-04 Mon] - Android (beta)
 - fixes cigumo/krli#1362 - missing cerberus notification
 - kr1: updates i18n strings (fixes cigumo/krli#1362)
