@@ -1,4 +1,48 @@
 * Changelog - KR1/KR2/KR3
+** kr3-desktop-4.2.10 [2020-05-08 Fri] - Steam PC (beta)
+- all: fixes crash in ray_simple with aura payloads
+- kr3: fixes error when lilith applies soul eater to enemy without melee attack
+- kr3: removes unused sound kre_sfx_arivan_normal_ray
+- kr3: removes unused sound kro_sfx_durax_movement[loop_op2]
+- kr3: removes unused decal_s09_crystal_serpent
+- kr3: adds missing alleria cat attack sound
+- kr3: removes missing sound from tower_pixie
+- kr3: adds missing alleria cat attack sound
+- kr3: fixes missing faustus_hero_proy_particle files
+- kr3: prevents evoker from healing timelapsed enemies
+- fixes cigumo/krli#1066 - kr3: timelapse now disables ogre magi lifelink and gnawer damage aura
+- fixes cigumo/krli#1065 - kr3: Gnoll endless level sfx missing
+- fixes cigumo/krli#1034 - fixes bajnimen mod offset
+- fixes cigumo/krli#895 - kr3: wrong offset for cloudstakers facehugging Durax and clones
+- fixes cigumo/krli#825 - eerie gardener vines initial animation
+- fixes cigumo/krli#1067 - kr3-phone: Wrong fx for evoker's disabling
+- fixes cigumo/krli#621 - kr3: Hermetic Insight description typo
+- fixes cigumo/krli#888 - kr3-phone: Barracks on the Golden Longbows card
+- kr3-desktop|kr3-phone: i18n string fixes
+- fixes cigumo/krli#1033 - kr3: korean localization fixes by Sunnydaler
+- kr3-phone: updates sound assets
+- kr3-desktop: updates sound assets
+- fixes cigumo/krli#756 - kr3: Arcane Sentinel should wait if the tower is blocked
+- fixes cigumo/krli#798 - kr3: Webspitter Spider is unblocked if Bladesinger parries
+- kr1: fixes enemy_goblin not doing any damage /Growing Shiba
+- fixes cigumo/krli#827 - kr3:Phoenix doesn't infuse Arch-Druid Henge with Ring of Fire
+- fixes cigumo/krli#1028 - kr3: adds missing bajnimen attack sound
+- fixes cigumo/krli#1055 - kr3: Awok Hut soldier respawn time should not be shown
+- fixes cigumo/krli#1061 - kr3: Blessing of Elynie (cheat_death upg)  doesn't apply to level 4 barracks
+- fixes cigumo/krli#1370 - kr1-phone|kr2-phone: russian tips text outside bounds
+- fixes cigumo/krli#1304 - kr3: Enemy stats change in endless when turns back ragdoll
+- fixes cigumo/krli#876 - kr3: Sfx missing when Ragdoll turns back
+- fixes cigumo/krli#882 - kr3: Dead Ragdoll gives 0 gold.
+- fixes cigumo/krli#1068 - kr3: Awok soldiers' projectile miss decal is an arrow
+- fixes cigumo/krli#1080 - kr3: eldritch doom does not retarget on death/teleport
+- fixes cigumo/krli#1080 - kr3: eldritch doom ray not tracking target
+- fixes cigumo/krli#1265 - kr3-phone: Wrath of Elynie deals 3000 damage multiple times to boss
+- fixes cigumo/krli#1029 - kr3-phone: Banshee displays 0 gold when cursing a tower with hand of midas active
+- fixes cigumo/krli#1160 - all: adds GU function to show None when damage is 0
+- fixes cigumo/krli#1160 - kr3: gloomy clones give gold
+- fixes cigumo/krli#1178 - kr3-phone: Phoenix damage icon
+- fixes cigumo/krli#1248 - kr3-phone: Level 3 reinforcements portraits
+
 ** kr1-desktop-4.2.09 [2020-05-06 Wed] - Steam PC
 
 ** kr1-phone-4.2.09 [2020-05-06 Wed] - Android
