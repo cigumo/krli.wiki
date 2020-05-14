@@ -1,4 +1,10 @@
 * Changelog - KR1/KR2/KR3
+** kr1-desktop-4.2.13 [2020-05-14 Thu] - Steam PC (beta)
+- fixes cigumo/krli#1379 - kr1-phone: missing endless stage music
+- kr3: changes stage13 iron/heroic decals to be included in nav_mesh
+- all: fixes ggbutton getting smaller when clicking it with two buttons at the same time
+- fixes cigumo/krli#1266 - kr1: Hero stats dots max out when hero room takes some time to appear
+
 ** kr3-phone-4.2.11 [2020-05-11 Mon] - Android (beta)
 ** kr3-desktop-4.2.10 [2020-05-08 Fri] - Steam PC
 - all: fixes crash in ray_simple with aura payloads
