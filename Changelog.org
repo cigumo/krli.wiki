@@ -1,6 +1,6 @@
 * Changelog - KR1/KR2/KR3
 ** kr3-phone-4.2.11 [2020-05-11 Mon] - Android (beta)
-** kr3-desktop-4.2.10 [2020-05-08 Fri] - Steam PC (beta)
+** kr3-desktop-4.2.10 [2020-05-08 Fri] - Steam PC
 - all: fixes crash in ray_simple with aura payloads
 - kr3: fixes error when lilith applies soul eater to enemy without melee attack
 - kr3: removes unused sound kre_sfx_arivan_normal_ray
