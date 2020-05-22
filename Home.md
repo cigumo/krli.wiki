@@ -5,7 +5,7 @@ This wiki is a central knowledgebase about the project issues and support questi
 
 | game                   | PC | Mac | Linux | Android | iOS | Switch |
 |------------------------|----|-----|-------|---------|-----|--------|
-| Kingdom Rush           | X  | X   |   X   |    B    |     |        |
+| Kingdom Rush           | X  | X   |   X   |    X    |     |        |
 | Kingdom Rush Frontiers | X  | X   |   X   |    X    |     |   X    |
 | Kingdom Rush Origins   | X  | X   |   X   |    X    |     |        |
 
