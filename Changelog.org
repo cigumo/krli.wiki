@@ -1,5 +1,19 @@
 * Changelog - KR1/KR2/KR3
-** kr1-desktop-4.2.13 [2020-05-14 Thu] - Steam PC (beta)
+Public link: http://ironhi.de/b/2SA4YFQ
+** kr1-desktop-4.2.16 [2020-05-21 Thu] - Bemobi
+- all-phone/screen_map: fixes update_hero_data not being called for non iap builds
+
+** kr1-desktop-4.2.15 [2020-05-21 Thu] - Standalone
+** kr1-desktop-4.2.15 [2020-05-21 Thu] - Kartridge
+** kr1-desktop-4.2.15 [2020-05-21 Thu] - Mac AppStore
+- fixes cigumo/krli#1390 - kr1: wave icon errors in Fungal Forest and Ancient Necropolis
+
+** kr3-desktop-4.2.14 [2020-05-21 Thu] - Standalone
+** kr3-desktop-4.2.14 [2020-05-21 Thu] - Kartridge
+** kr3-desktop-4.2.14 [2020-05-21 Thu] - Mac AppStore
+- kr2-phone|kr3-phone: fixes infobar text too small and not wrapping
+
+** kr1-desktop-4.2.13 [2020-05-14 Thu] - Steam PC
 - fixes cigumo/krli#1379 - kr1-phone: missing endless stage music
 - kr3: changes stage13 iron/heroic decals to be included in nav_mesh
 - all: fixes ggbutton getting smaller when clicking it with two buttons at the same time
