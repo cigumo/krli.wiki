@@ -110,6 +110,13 @@ Solution:
 
 # Android Issues
 
+## Error codes 10 to 14
+These errors happen when there is a problem retrieving or storing the game save data in Google Play Services. 
+They could be temporary, but if they happen continuously please try the following procedures: 
+- Make sure the icon on the bottom left corner of the main menu has a blue ribbon on it, meaning you're properly logged in to Google Play Services. 
+- Check you have proper Internet connectivity (wifi or wireless). 
+- Log out and log back in to Google Play Services by tapping the blue ribbon in the main menu and logging out from the menu of the Google Play Services screen that it shows. 
+
 ## Error code 19 
 Error code 19 means that Google Play Services crashed because it found the Saved Games feature disabled.
 
