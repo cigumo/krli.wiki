@@ -1,5 +1,23 @@
 * Changelog - KR1/KR2/KR3
 Public link: http://ironhi.de/b/2SA4YFQ
+
+** kr1-desktop-4.2.22 [2020-06-16 Tue] - Steam PC (beta)
+- fixes cigumo/krli#1372 - kr1: timing changes to level 25 iron to make it beatable
+- fixes cigumo/krli#1413 - base archer towers should pick another target before aborting the shot
+- all-console|all-desktop: fixes credits screen stopping before full scroll
+- all-console|all-desktop: fixes custom mouse pointer handling code
+- fixes cigumo/krli#1415 - kr1: Sasquatch german localization
+- fixes cigumo/krli#1414 - kr1: Alleria not burning
+- fixes cigumo/krli#1374 - kr1: tower_arcane_wizard ray effect persists when hitting dead enemies
+- fixes cigumo/krli#1396 - flipped houses in Rotwick
+- fixes cigumo/krli#1405 - kr1: exit has 4 flags in Nightflang Swale
+- fixes cigumo/krli#1403 - kr1: trees missing in stage 1
+- fixes cigumo/krli#836 - render_utils.lua:46: attempt to perform arithmetic on field 'y'
+- fixes cigumo/krli#1371 - kr3-desktop: prince denas and lynn skill icon backgrounds missing
+- fixes cigumo/krli#1395 - kr1-phone: wrong encyclopedia images for sapper, orc champion and worg rider
+- fixes cigumo/krli#1394 - kr3: Wilbur damage icon
+- fixes cigumo/krli#1391 - kr3-phone: reg'son skill icon backgrounds have no color
+
 ** kr1-desktop-4.2.16 [2020-05-21 Thu] - Bemobi
 - all-phone/screen_map: fixes update_hero_data not being called for non iap builds
 
