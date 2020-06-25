@@ -1,6 +1,26 @@
 * Changelog - KR1/KR2/KR3
 Public link: http://ironhi.de/b/2SA4YFQ
 
+** kr3-phone-4.2.25 [2020-06-25 Thu] - Android
+** kr2-phone-4.2.25 [2020-06-25 Thu] - Android
+** kr1-phone-4.2.25 [2020-06-25 Thu] - Android
+- kr2-console: fixes credits screen music
+- kr2-desktop: fixes credits screen music
+- kr2: adds missing endles levels sounds
+- kr2-phone: updates sounds, replaces mp3 with ogg, fixes credits music (IMPORTANT CHANGE)
+- kr2: merges screen_kr2_end for all platforms
+- fixes cigumo/krli#1251 - kr2: Diedre crash when trying to teleport without the skill trained
+- fixes cigumo/krli#1330 - kr2: Umbra leaves decals behind
+- fixes cigumo/krli#1081 - kr2: Sha'tra Energy Glaive damage type should be true
+- fixes cigumo/krli#1288 - kr2: Redspine description, remove 'heavy armor'
+- fixes cigumo/krli#1410 - kr2: Karkinos shoulder cannon damage type
+- fixes cigumo/krli#480 - kr2: Dwaarp lava ready texture offset on iphonehd only
+- fixes cigumo/krli#1412 - kr2: dwaarp beacon unhidden after efretti block
+
+** kr1-phone-4.2.23 [2020-06-19 Fri] - Android
+- fixes cigumo/krli#1399 - all-phone: Credit roll ends prematurely
+- all-phone: fixes deliver_purchase() when gems appear in the slots screen
+
 ** kr1-desktop-4.2.22 [2020-06-16 Tue] - Steam PC (beta)
 - fixes cigumo/krli#1372 - kr1: timing changes to level 25 iron to make it beatable
 - fixes cigumo/krli#1413 - base archer towers should pick another target before aborting the shot
