@@ -129,3 +129,14 @@ According to Google, the cache refreshes at least once every 24 hours, so the er
 - Tap *Storage* > *Clear Cache*.
 - Then, tap *Manage Space* > *Clear all data*
 - Launch the game 
+
+## Endless loop in "Updating game saves..." 
+When START is pressed in the main menu, the game shows a message that says "Updating game saves..." and stays there forever. 
+
+This should clear up by itself in about 24hs. Too speed things up or if it's still happening after a day you can clean Google Play services cache and data manually following these instructions: 
+- On your android phone or tablet, open your Settings app, then go to *Applications* or *Apps*
+- At the top of the screen, tap More (three vertical dots) and then *Show system* or *Show system process*
+- Scroll down and tap *Google Play services*
+- Tap *Storage* > *Clear Cache*.
+- Then, tap *Manage Space* > *Clear all data*
+- Launch the game 
