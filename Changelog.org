@@ -21,6 +21,10 @@ Public link: http://ironhi.de/b/2SA4YFQ
 - fixes cigumo/krli#1399 - all-phone: Credit roll ends prematurely
 - all-phone: fixes deliver_purchase() when gems appear in the slots screen
 
+** kr1-console-4.2.22 
+- kr1-console-nx: increases ratings for USK to 12, Russia to 16
+- kr1-console: adds missing tree texture in stage01
+
 ** kr1-desktop-4.2.22 [2020-06-16 Tue] - Steam PC (beta)
 - fixes cigumo/krli#1372 - kr1: timing changes to level 25 iron to make it beatable
 - fixes cigumo/krli#1413 - base archer towers should pick another target before aborting the shot
