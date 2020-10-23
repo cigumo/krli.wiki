@@ -1,5 +1,18 @@
 * Changelog - KR1/KR2/KR3
 Public link: http://ironhi.de/b/2SA4YFQ
+** kr1-desktop-4.2.30 [2020-10-23 Fri] - Steam 
+- fixes cigumo/krli#1441 - kr1: Barbarians unlocked on Coldstep Mines Iron
+- fixes cigumo/krli#1440 - kr1: Moloch freezes and the game doesn't end if horn attack gets dodged
+
+** kr2-desktop-4.2.29 [2020-10-23 Fri] - Steam
+- fixes cigumo/krli#1198 - DWAARP lava not triggering with non-drillable enemies
+
+** kr1-phone-4.2.27 [2020-07-27 Mon] Android
+- all-phone: adds admob 
+- released only for KR1
+
+** kr3-console-4.2.27 - Switch (Patch 1)
+- kr3-console-nx: updates version and age ratings
 
 ** kr3-phone-4.2.25 [2020-06-25 Thu] - Android
 ** kr2-phone-4.2.25 [2020-06-25 Thu] - Android
