@@ -1,5 +1,16 @@
 * Changelog - KR1/KR2/KR3
 Public link: http://ironhi.de/b/2SA4YFQ
+
+** kr1-desktop-4.2.31 [2020-10-26 Mon] - Steam 
+** kr2-desktop-4.2.31 [2020-10-26 Mon] - Steam 
+- fixes cigumo/krli#1455 - kr2: Fiery Mist slows allied units as well
+- kr2: updates a few i18n strings
+- fixes cigumo/krli#1436 - kr2: nivus range description
+- fixes cigumo/krli#1451 - kr2: Dark Forge description typos
+- fixes cigumo/krli#1448 - kr1: Rift of Cinders localization in KO
+- fixes cigumo/krli#144 - kr1: Musketeer description typo
+- fixes cigumo/krli#1456 - kr1: Wrong music is played in Ruins of Acaroth
+
 ** kr1-desktop-4.2.30 [2020-10-23 Fri] - Steam 
 - fixes cigumo/krli#1441 - kr1: Barbarians unlocked on Coldstep Mines Iron
 - fixes cigumo/krli#1440 - kr1: Moloch freezes and the game doesn't end if horn attack gets dodged
