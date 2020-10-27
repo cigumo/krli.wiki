@@ -1,7 +1,7 @@
 * Changelog - KR1/KR2/KR3
 Public link: http://ironhi.de/b/2SA4YFQ
 
-** kr2-phone-4.2.32 [2020-10-27 Tue] - Android
+** kr2-phone-4.2.32 [2020-10-27 Tue] - Android Google (beta)
 - fixes cigumo/krli#1425 - kr2: consecration does not affect Dark Forge
 - adds admob
 - migrates to api 29
