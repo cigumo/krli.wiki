@@ -1,6 +1,13 @@
 * Changelog - KR1/KR2/KR3
 Public link: http://ironhi.de/b/2SA4YFQ
 
+** kr2-phone-4.2.32 [2020-10-27 Tue] - Android
+- fixes cigumo/krli#1425 - kr2: consecration does not affect Dark Forge
+- adds admob
+- migrates to api 29
+- migrates to androidx
+- migrates to firebase crashlytics
+
 ** kr1-desktop-4.2.31 [2020-10-26 Mon] - Steam 
 ** kr2-desktop-4.2.31 [2020-10-26 Mon] - Steam 
 - fixes cigumo/krli#1455 - kr2: Fiery Mist slows allied units as well
