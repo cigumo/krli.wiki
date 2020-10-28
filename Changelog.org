@@ -5,7 +5,7 @@ Public link: http://ironhi.de/b/2SA4YFQ
 - fixes cigumo/krli#1425 - kr2: consecration does not affect Dark Forge
 - adds admob
 - migrates to api 29
-- migrates to androidx
+- migrates to androidx (first release)
 - migrates to firebase crashlytics
 
 ** kr1-desktop-4.2.31 [2020-10-26 Mon] - Steam 
