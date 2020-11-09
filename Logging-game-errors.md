@@ -13,7 +13,7 @@ On Steam, do this:
 - take a snapshot of the black console text
 - send them both to us [via email](mailto:support@ironhidegames.com)
 
-# Enabling an error log
+# Enabling the error log
 We might ask you for an error log, which will show us more details preceding the crash. 
 
 On Steam, do this: 
