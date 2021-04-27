@@ -1,5 +1,14 @@
 * Changelog - KR1/KR2/KR3
 Public link: http://ironhi.de/b/2SA4YFQ
+** kr1-phone-5.0.01.11 [2021-04-27 Tue] - iOS China
+- updated store descriptions
+
+** kr1-phone-5.0.00.9 [2021-01-15 Fri] - iOS China
+- first full-ads release for China market only.
+- kr2: fixes original game credits (soundfx, voices, comics)
+- fixes cigumo/krli#1487 - kr3: no Cloud Stalker (mantaray) enemy notification in Arcane Quarters wave 4
+- fixes cigumo/krli#1484 - druid tower shoot fx is overlapped with rock rise sound
+
 ** kr1-phone-4.2.33 [2021-01-07 Thu] - Android Google
 ** kr3-phone-4.2.33 [2021-01-07 Thu] - Android Google
 ** kr1-desktop-4.2.33 [2020-11-03 Tue] - Standalone / GOG
