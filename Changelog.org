@@ -1,5 +1,8 @@
 * Changelog - KR1/KR2/KR3
 Public link: http://ironhi.de/b/2SA4YFQ
+** kr3-phone-5.0.05 [2021-04-28 Wed] - Android Google
+- removes external storage reead/write access for Android 11+ compatibility
+
 ** kr1-phone-5.0.01.11 [2021-04-27 Tue] - iOS China
 - updated store descriptions
 
