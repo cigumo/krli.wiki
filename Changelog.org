@@ -1,5 +1,15 @@
 * Changelog - KR1/KR2/KR3
 Public link: http://ironhi.de/b/2SA4YFQ
+
+** kr2-phone-5.1.01 [2021-05-10 Mon] - Android Google
+- fixes cigumo/krli#1472 - move all links to remote config
+- phone: privacy policy consent gate
+- fixes cigumo/krli#1513 - Dierdre Consecrate and Healing Light are not interruptible / BBB
+- fixes cigumo/krli#1512 - Prevent Saitam from triggering Angry God while on melee / BBB
+- fixes cigumo/krli#1110 - Blazefangs stop upon seeing cloacked assassins and shoot them inflicting no damage.
+- fixes cigumo/krli#1511 - Make Sha'tra Abduction and Purification interruptible / Mmlh
+- fixes cigumo/krli#1510 - kr2: killing Vasile too close to the exit the first time forces defeat / Mmlh
+
 ** kr3-phone-5.0.05 [2021-04-28 Wed] - Android Google
 - removes external storage reead/write access for Android 11+ compatibility
 
