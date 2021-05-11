@@ -1,6 +1,9 @@
 * Changelog - KR1/KR2/KR3
 Public link: http://ironhi.de/b/2SA4YFQ
 
+** kr2-phone-5.1.03 [2021-05-11 Tue] - Android Google
+- gpiab: upgrades to google inapp billing library v3.0
+
 ** kr2-phone-5.1.01 [2021-05-10 Mon] - Android Google
 - fixes cigumo/krli#1472 - move all links to remote config
 - phone: privacy policy consent gate
