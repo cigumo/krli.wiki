@@ -1,7 +1,7 @@
 * Changelog - KR1/KR2/KR3
 Public link: http://ironhi.de/b/2SA4YFQ
 
-** kr1-phone-5.1.04 [2021-05-17 Mon] - Android Google
+** kr1-phone-5.1.05 [2021-05-17 Mon] - Android Google
 ** kr2-phone-5.1.04 [2021-05-17 Mon] - Android Google
 ** kr3-phone-5.1.04 [2021-05-17 Mon] - Android Google
 - multiple google and firebase libraries update
