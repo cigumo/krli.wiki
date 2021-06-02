@@ -1,7 +1,15 @@
 * Changelog - KR1/KR2/KR3
 Public link: http://ironhi.de/b/2SA4YFQ
 
-** kr1-phone-5.1.05 [2021-05-17 Mon] - Android Google
+** kr3-phone-5.2.00 [2021-06-01 Tue] - iOS China
+- fixes cigumo/krli#1517 - map/stars counter: wraps the line for some wide screen resolutions
+- kr-phone: enables privacy policy for fullads china
+- updates fullads remote config values 20210224
+- moves all assets to separate folder _assets for aab migration
+
+** kr1-phone-5.1.05 - [2021-05-17 Mon] - Android Google
+- kr1: reverts top_right_bar_view left hidden in screen_map
+
 ** kr2-phone-5.1.04 [2021-05-17 Mon] - Android Google
 ** kr3-phone-5.1.04 [2021-05-17 Mon] - Android Google
 - multiple google and firebase libraries update
