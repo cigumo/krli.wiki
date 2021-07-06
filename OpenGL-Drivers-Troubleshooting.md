@@ -40,9 +40,9 @@ As a way to determine if the problem is with the game or your system (hardware/s
 
 - WARNING: this require installing a third party software. Do it at your own risk.
 - Download and unzip the file from here
-  - Windows: https://bitbucket.org/rude/love/downloads/love-0.10.2-win32.zip
-  - Mac: https://bitbucket.org/rude/love/downloads/love-0.10.2-macosx-x64.zip
-  - Linux: Find the love_0.10.2ppa1 that works with your system in https://bitbucket.org/rude/love/downloads/
+  - Windows: https://github.com/love2d/love/releases/download/0.10.2/love-0.10.2-win32.zip
+  - Mac: https://github.com/love2d/love/releases/download/0.10.2/love-0.10.2-macosx-x64.zip
+  - Linux: https://github.com/love2d/love/releases/download/0.10.2/love_0.10.2ppa1_amd64.deb
 - Run love.exe
 - You should see an image like the one below. 
 - If love.exe does not launch or the screen is black or corrupted, the game will not run. 
