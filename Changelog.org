@@ -1,5 +1,59 @@
 * Changelog - KR1/KR2/KR3
 Public link: http://ironhi.de/b/2SA4YFQ
+** kr2-desktop-5.4.06 [2021-08-26 Thu] - Steam PC (alpha)
+- fixes cigumo/krli#1464 - KR2: Ghost Dante can only be moved by clicking on the hero
+- fixes cigumo/krli#1514 -  Dante behaves different from iOS / BBB
+- kr2-desktop: adds endless achievements (also published to steam)
+- desktop: fixes fitting endless level select score
+- kr2-desktop: fixes loading image for endless jungle level
+- fixes cigumo/krli#1538 - desktop: shop board image does not change
+
+** kr2-desktop-5.4.05 [2021-08-26 Thu] - Steam PC (alpha)
+- fixes cigumo/krli#1429 -  kr2: Xyzzy bleeds red
+- desktop: fixes map and in-game item counters too small to fit large numbers
+- desktop: fixes tower_neptune hover glow offset
+
+** kr2-desktop-5.4.02 [2021-08-19 Thu] - Steam PC (alpha)
+- mitigates cigumo/krli#1463 - kr3: Cursor Disappears When Victory Is Achieved While Hero Is Selected
+- fixes cigumo/krli#1473 - kr2: Shrine of Regnos and Pirate Watchtower offset duplicate when hovering over it/selecting it
+- phone: fixes crash in encyclopedia pager
+- fixes cigumo/krli/#1471 - Encyclopedia Boss Tag in Frontiers Mobile
+- fixes cigumo/krli/#1536 -  endless levels wave flags have no wings for waves with flying enemies
+- desktop: removes crack in stage 81 background
+- fixes cigumo/krli/#1064 - Enemies invulnerable under the cloaking spell of God King
+- desktop: fixes in-game hud waves and score alignment
+- desktop: adjusts endless defeat taunt position
+- kr2-desktop: fixes hero room reset button style
+- desktop: adds missing i18 keys for survival mode tip
+- desktop: fixes defeat popup gems value
+- desktop: adds shortcuts for bag items
+- desktop: fixes missing shop view help balloon
+- desktop: adds missing endless minibosess info portraits
+- tablet: adds tablet user interface
+- desktop: adds endless levels + gnome shop
+
+** kr1-phone-5.3.08 [2021-08-25 Wed] - Android Google Play
+- fixes boot.lua invalid bytecode crash
+- adds platform_services_glvl2 license verifcation for Google Play as essential service
+- fixes GGLabel long lines hack to include newline as separator
+- fixes Android 4.x joint apk mounting
+- uses relative paths to load remote_config_defaults.lua
+- PP: adds label to privacy policy button in screen_slots
+- GGLabel: allows fit_size and fit_lines to be satisfied simultaneously
+
+** kr1-phone-5.3.02 [2021-08-12 Thu] - Android Google Play
+- platform_services_http: makes date_to_time clamp dates in valid ange for 32bit architectures
+- fixes crash in privacy policy when selecting birth year earlier than 1901 in 32bit architectures
+
+** kr1-phone-5.3.01 [2021-07-30 Fri] - Android Google Play
+- pp: fixes crash bug when showing the ratings dialog
+
+** kr1-phone-5.3.00 [2021-07-28 Wed] - Android Google Play
+- adds age gate at launch
+- aab migration (asset bundles instead of expansion files)
+
+** kr2-phone-5.2.01 [2021-06-25 Fri] - iOS China
+- fixes KR1 and KR3 QA credits not showing
 
 ** kr3-phone-5.2.00 [2021-06-01 Tue] - iOS China
 - fixes cigumo/krli#1517 - map/stars counter: wraps the line for some wide screen resolutions
