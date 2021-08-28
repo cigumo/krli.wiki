@@ -1,5 +1,17 @@
 * Changelog - KR1/KR2/KR3
 Public link: http://ironhi.de/b/2SA4YFQ
+** kr2-desktop-5.4.07 [2021-08-28 Sat] - Steam PC (alpha)
+- kr2-tablet/in-game: fixes victory buttons text vertical alignment
+- kr2-tablet: fixes screen_kr2_end texture ref_res
+- kr2-tablet/in-game: fixes cinematic curtain and bottom bar too narrow for 16:9 aspect
+- tablet/shop_view: help balloon too small
+- tablet/screen_slots: fixes quit view overlay position
+- phone/screen_slots: fixes options popup overlay
+- tablet: fixes splash screen scaling
+- tablet/screen_slots: fixes background image scaling for highdpi screens
+- phone: lowered start menu cloud fallback check to 5 minutes
+- i18n: typos
+
 ** kr2-desktop-5.4.06 [2021-08-26 Thu] - Steam PC (alpha)
 - fixes cigumo/krli#1464 - KR2: Ghost Dante can only be moved by clicking on the hero
 - fixes cigumo/krli#1514 -  Dante behaves different from iOS / BBB
