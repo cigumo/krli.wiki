@@ -1,6 +1,6 @@
 ## Desktop version (Steam, macOS, linux)
 Save game files are named slot_N.lua, where the N corresponds to the save game slot number. 
-They can be backed up and restored like any normal file. 
+They can be backed up and restored, or copied to other computers like any normal file. 
 
 They are located in these directories: 
 
