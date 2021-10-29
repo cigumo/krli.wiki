@@ -44,6 +44,37 @@ Public link: http://ironhi.de/b/2SA4YFQ
 - tablet: adds tablet user interface
 - desktop: adds endless levels + gnome shop
 
+* kr3-phone-5.3.15 [2021-10-27] - Android Google Play
+* kr2-phone-5.3.15 [2021-10-27] - Android Google Play
+* kr1-phone-5.3.15 [2021-10-27] - Android Google Play
+- hides privacy policy link in encyclopedia for under age players
+- fixes persistent offers not shown in map of kr2/3
+
+* kr3-phone-5.3.13 [2021-09-24] - Android Google Play
+* kr2-phone-5.3.13 [2021-09-24] - Android Google Play
+* kr1-phone-5.3.13 [2021-09-24] - Android Google Play
+- changes apk generation to use apksigner instead of jarsigner to be compatible with Android 4.x
+- downgrades signature to apk task so it works with pre android 7
+
+* kr3-phone-5.3.13 [2021-09-24] - Humble Bundle
+* kr2-phone-5.3.13 [2021-09-24] - Humble Bundle
+* kr1-phone-5.3.13 [2021-09-24] - Humble Bundle
+- adds age gate to humble bundle builds
+
+** kr3-phone-5.3.11 [2021-09-03] - Android Google Play
+** kr2-phone-5.3.11 [2021-09-03] - Android Google Play
+** kr1-phone-5.3.11 [2021-09-03] - Android Google Play
+- phone: adds cloud save disable confirmation dialog
+- pp: changes age gate message as requested by Privo
+- aab: adds gc32/64.flag files to aab kr_assets for crash debug info
+- pp: adds cloud on/off button in slots for underage
+- pp: prevents double tapping confirm button
+- updates i18n cloud save on
+- i18n: adds cloudsave off message and updates font subset
+- android: adds 30 days grace period for offline license check
+- pp: send underage analytics each time screen_slots is shown
+- pp: avoids gps auto sign-in on first launch for underage players
+
 ** kr1-phone-5.3.08 [2021-08-25 Wed] - Android Google Play
 - fixes boot.lua invalid bytecode crash
 - adds platform_services_glvl2 license verifcation for Google Play as essential service
