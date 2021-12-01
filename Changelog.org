@@ -1,5 +1,46 @@
 * Changelog - KR1/KR2/KR3
 Public link: http://ironhi.de/b/2SA4YFQ
+
+** kr1-phone-5.5.10 [2021-11-30 Tue] - iOS Appstore + yodo1 mas
+- adds text to contest AdMob ban
+- updates yodo1mas sdk 4.4.0
+- updates firebase to 8.8.0
+
+** kr2-tablet-5.5.09 [2021-11-29 Mon] - iOS Appstore 
+** kr2-phone-5.5.09 [2021-11-29 Mon] - iOS Appstore 
+- first release that replaces the Cocos2d engine with the love engine.
+
+** kr3-tablet-5.5.09 - iOS Appstore 
+- kr3-tablet: fixes crash with missing Bastion tower infobar
+- kr2: fixes karkinos pincer attack level 1 max damage
+- kr2/migration: adds missing enemies and towers
+- fixes cigumo/krli#1548 - double unload of loading_common after ending sequence
+- kr2-tablet: adds offer_was_shown='any' to offerall default value
+- kr2-tablet: updates one time offer icon texture
+- kr3-phone: updates mounted avenger name
+- kr3-tablet: fixes consent screen keyboard textures
+- kr3-tablet: fixes consent screen background
+- kr3-tablet: fixes new challenge balloon position
+- all-tablet: fixes hero unlocked balloon in i18n
+- kr3-tablet: fixes regson skill icon backgrounds, adds missing skill border
+- kr1-phone: fixes missing frame  CanibalHunter_0107
+
+** kr3-tablet-5.5.07 - iOS Appstore 
+** kr3-phone-5.5.07 - iOS Appstore 
+- first release that replaces the Cocos2d engine with the love engine.
+
+** kr1-phone-5.4.34 - Yodo1 China
+- implements yodo1 mas in china
+
+** kr2-tablet-5.4.15 - Apple Arcade
+** kr2-phone-5.4.15 - Apple Arcade
+** kr2-desktop-5.4.15 - Apple Arcade
+- phone: adds cloud save disable confirmation dialog
+- kr2-phone-5.4.10 ios: bumps version
+- kr2-tablet: fixes wrong nivus name in hero room
+** kr2-desktop-5.4.08 [2021-08-30 Sat] - Steam PC - mac only
+- notarized version
+
 ** kr2-desktop-5.4.07 [2021-08-28 Sat] - Steam PC (alpha)
 - kr2-tablet/in-game: fixes victory buttons text vertical alignment
 - kr2-tablet: fixes screen_kr2_end texture ref_res
