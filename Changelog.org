@@ -40,6 +40,16 @@ Public link: http://ironhi.de/b/2SA4YFQ
 - fixes cigumo/krli#1532 - kr1: Wrath of the Forest has no usage cap
 - fixes cigumo/krli#1547 - hero description changes
 - fixes cigumo/krli#1503 - kr1: hero_samurai attack cd
+- fireballs: make shadow track the fireballs if from != to
+- kr1-10yr: slanted fireballs
+- kr1-desktop: updates stats for all heroes (closes cigumo/krli#1426)
+- kr1: reduces gulaemon min nodes to take off from 30 to 20
+- fixes cigumo/krli#1503 - kr1: hero_samurai attack cd
+- 10yr: Ten'Shi tunning by mmlh
+
+** kr1-tablet-5.6.05 
+** kr1-phone-5.6.05 
+- kr1-tablet: adds etc2 texture compression
 
 ** kr1-phone-5.5.11 [2021-12-07 Tue] - iOS Appstore + yodo1 mas
 - fullads: adds missing check player_played_levels_since_shown
