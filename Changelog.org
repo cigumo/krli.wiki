@@ -1,6 +1,59 @@
 * Changelog - KR1/KR2/KR3
 Public link: http://ironhi.de/b/2SA4YFQ
 
+** kr1-desktop-5.6.13 - [2021-12-15 Wed] - Gog Win/Mac/Linux
+- dist.lua: unifies names with game releases status spreadsheet
+
+** kr1-phone-5.6.12 - [2021-12-13 Mon] - Yodo1Mas iOS
+- kr1-10yr: adds missing zh-Hans hero name
+
+** kr1-phone-5.6.11 - [2021-12-10 Fri]
+- yodo1sdk: adds analytics implemntation
+- updates kr1-phone yodo1sdk override textures
+
+** kr1-console-5.6.10 - [2021-12-08 Wed] - Nintendo Switch Patch 1
+- adds console textures for Ten'Shí
+
+** kr1-tablet-5.6.10 - [2021-12-06 Mon] - iOS Appstore
+** kr1-phone-5.6.10 - [2021-12-06 Mon] - iOS Appstore
+- fixes cigumo/krli#1549 - kr ios: ingame drag/zoom issues (quick menu, alert flags, wave flags)
+
+** kr1-desktop-5.6.09 [2021-12-06 Mon] - Mac Appstore
+** kr1-desktop-5.6.09 [2021-12-06 Mon] - Steam
+- kr1: fixes Ignus fireball damage time checks
+- kr1-10yr: releases hero_10yr fireballs even when no more enemies in range
+- bumps iOS version to 11.0, to avoid 32bit cpus
+- dist: changes CFBundleVersion to use only the patch part of the version, without leading zeroes
+- kr1-desktop-5.6.08 dist: ads ITSAppUsesNonExemptEncryption to info.plist for mac builds
+- mac: adds missing krequest lib when packaging appstore builds
+- updates changelog
+- dist: updates certificates for mac appstore version
+
+** kr1-tablet-5.6.07 kr1-phone-5.6.07 kr1-desktop-5.6.07 
+- kr1: updates Ten'Shi korean name, fixes Bolin short description
+- all-tablet: fixes size of map flags click rect (kr1/2)
+- storage: sanitizes hero skill levels between valid ranges
+- fixes cigumo/krli#1549 -  kr ios: ingame drag/zoom issues
+- kr3-tablet: adds ipadhd go_* textues
+- kr3-tablet: fixes in-game bottom bar background not extending for wider tablets
+- kr2-tablet: adds ipadhd and ipadhd_etc2 textures
+
+** kr1-desktop-5.6.06 [2021-11-29 Mon] - Steam Debug
+- adds Ten'Shí hero! 
+- fixes cigumo/krli#1500 - kr1: Ulguk-Hai doesn't regen when unblocked.
+- fixes cigumo/krli#1491 - kr1: King Denas's skills are put on cooldown when interrupted
+- fixes cigumo/krli#1494 - kr1: Werewolf follows the Witch's path
+- fixes cigumo/krli#1438 - kr1: barrack's rally point cant be placed on ice in Glacial Heights
+- fixes cigumo/krli#1482 - kr1: Fungal Forest wrongly unlocks
+- fixes cigumo/krli#1519 - kr1: ignus fireball damage has no cooldown
+- fixes cigumo/krli#1532 - kr1: Wrath of the Forest has no usage cap
+- fixes cigumo/krli#1547 - hero description changes
+- fixes cigumo/krli#1503 - kr1: hero_samurai attack cd
+
+** kr1-phone-5.5.11 [2021-12-07 Tue] - iOS Appstore + yodo1 mas
+- fullads: adds missing check player_played_levels_since_shown
+- fullads: fixes crash wien hiring/buying hero
+
 ** kr1-phone-5.5.10 [2021-11-30 Tue] - iOS Appstore + yodo1 mas
 - adds text to contest AdMob ban
 - updates yodo1mas sdk 4.4.0
