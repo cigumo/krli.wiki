@@ -20,6 +20,7 @@ Public link: http://ironhi.de/b/2SA4YFQ
 
 ** kr1-desktop-5.6.09 [2021-12-06 Mon] - Mac Appstore
 ** kr1-desktop-5.6.09 [2021-12-06 Mon] - Steam
+- adds Ten'Shí hero! 
 - kr1: fixes Ignus fireball damage time checks
 - kr1-10yr: releases hero_10yr fireballs even when no more enemies in range
 - bumps iOS version to 11.0, to avoid 32bit cpus
@@ -28,8 +29,6 @@ Public link: http://ironhi.de/b/2SA4YFQ
 - mac: adds missing krequest lib when packaging appstore builds
 - updates changelog
 - dist: updates certificates for mac appstore version
-
-** kr1-tablet-5.6.07 kr1-phone-5.6.07 kr1-desktop-5.6.07 
 - kr1: updates Ten'Shi korean name, fixes Bolin short description
 - all-tablet: fixes size of map flags click rect (kr1/2)
 - storage: sanitizes hero skill levels between valid ranges
@@ -37,9 +36,6 @@ Public link: http://ironhi.de/b/2SA4YFQ
 - kr3-tablet: adds ipadhd go_* textues
 - kr3-tablet: fixes in-game bottom bar background not extending for wider tablets
 - kr2-tablet: adds ipadhd and ipadhd_etc2 textures
-
-** kr1-desktop-5.6.06 [2021-11-29 Mon] - Steam Debug
-- adds Ten'Shí hero! 
 - fixes cigumo/krli#1500 - kr1: Ulguk-Hai doesn't regen when unblocked.
 - fixes cigumo/krli#1491 - kr1: King Denas's skills are put on cooldown when interrupted
 - fixes cigumo/krli#1494 - kr1: Werewolf follows the Witch's path
