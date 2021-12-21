@@ -1,5 +1,15 @@
 * Changelog - KR1/KR2/KR3
 Public link: http://ironhi.de/b/2SA4YFQ
+** kr2-tablet-5.6.14 - [2021-12-21 Tue] iOS Appstore
+** kr2-phone-5.6.14 - [2021-12-21 Tue] iOS Appstore
+- fixes cigumo/krli#1461 - kr2: Mirage's Shadow Dance gets put on cooldown after moving
+- fixes cigumo/krli#1553 - info bar hides when powers cooldown finish
+- ios/admob: hides ATT dialog and sets flags for underage
+- kr1-desktop: fixes hero room select hero title alignment
+- fixes cigumo/krli#1559 - kr1: cancelling firerush triggers iron time before teleport
+- makes Ten'Shí, Ingvar invuln to poison while walking, and Karkinos with Battle Hardened active
+- ios: sets the default name of the app for those locales that show it instead of the localized version
+- kr1: fixes phone/tablet stats for all heroes including tenshi
 
 ** kr1-desktop-5.6.13 - [2021-12-15 Wed] - Gog Win/Mac/Linux
 - dist.lua: unifies names with game releases status spreadsheet
