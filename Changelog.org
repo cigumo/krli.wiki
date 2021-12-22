@@ -1,5 +1,19 @@
 * Changelog - KR1/KR2/KR3
 Public link: http://ironhi.de/b/2SA4YFQ
+
+** kr1-tablet-5.6.14 - [2021-12-21 Tue] iOS Appstore
+** kr1-phone-5.6.14 - [2021-12-21 Tue] iOS Appstore
+- fixes cigumo/krli#1554 - kr1: map path animation after completing Twin Rivers
+- fixes cigumo/krli#1560 - kr1: tenshi irontime damage range is smaller than melee slot distance
+- fixes cigumo/krli#1562 - kr1: tenshi description missing character
+- fixes cigumo/krli#1551 - KR1: Ingvar Bear Form idle regen is half speed compared to cocos
+
+** kr3-tablet-5.6.14 - [2021-12-21 Tue] iOS Appstore
+** kr3-phone-5.6.14 - [2021-12-21 Tue] iOS Appstore
+- fixes cigumo/krli#1502 - enemies regen faster for a short while after released from stun/timelapse/freeze
+- fixes cigumo/krli#1481 - kr3: Vez'nan, skills not interruptible
+- fixes cigumo/krli#1505 - kr3: item - restarting a level makes Hand of Midas permanent
+
 ** kr2-tablet-5.6.14 - [2021-12-21 Tue] iOS Appstore
 ** kr2-phone-5.6.14 - [2021-12-21 Tue] iOS Appstore
 - fixes cigumo/krli#1461 - kr2: Mirage's Shadow Dance gets put on cooldown after moving
