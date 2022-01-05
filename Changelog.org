@@ -1,6 +1,27 @@
 * Changelog - KR1/KR2/KR3
 Public link: http://ironhi.de/b/2SA4YFQ
 
+** kr1-tablet-5.6.21 - [2022-01-05 Tue] iOS Appstore
+** kr2-tablet-5.6.21 - [2022-01-05 Tue] iOS Appstore
+** kr3-tablet-5.6.21 - [2022-01-05 Tue] iOS Appstore
+** kr1-phone-5.6.21 - [2022-01-05 Tue] iOS Appstore
+** kr2-phone-5.6.21 - [2022-01-05 Tue] iOS Appstore
+** kr3-phone-5.6.21 - [2022-01-05 Tue] iOS Appstore
+- fixes cigumo/krli#1564 - difficulty mapping error when migrating save games
+
+** kr1-phone-5.6.20 - Android Yodo1SDK
+- calls user agreement update on init
+
+** kr1-phone-5.6.19 - Android Yodo1SDK
+- adds option footer text
+
+** kr1-phone-5.6.17 - Android Yodo1SDK
+- adds cadapa age rating icon and dialog
+
+** kr2-universal-premium-5.6.16 - [2021-12-21 Tue] iOS Appstore
+- fixes tower_engineer_3 bomb rotation
+- adds ipadhd textures
+
 ** kr3-phone-5.6.14 - [2021-12-22 Wed] Android Google Play
 ** kr2-phone-5.6.14 - [2021-12-22 Wed] Android Google Play
 ** kr1-phone-5.6.14 - [2021-12-22 Wed] Android Google Play
