@@ -1,6 +1,12 @@
 * Changelog - KR1/KR2/KR3
 Public link: http://ironhi.de/b/2SA4YFQ
 
+** kr1-phone-5.8.02 - [2022-10-04] Android 
+- Migrates to API 33
+- Migrates to Billing library 5
+- Fixes delayed purchases on Android
+- Fixes crash with ads reward in ingame shop
+
 ** kr1-tablet-5.6.21 - [2022-01-05 Tue] iOS Appstore
 ** kr2-tablet-5.6.21 - [2022-01-05 Tue] iOS Appstore
 ** kr3-tablet-5.6.21 - [2022-01-05 Tue] iOS Appstore
