@@ -1,7 +1,9 @@
 * Changelog - KR1/KR2/KR3
 Public link: http://ironhi.de/b/2SA4YFQ
 
-** kr1-phone-5.8.02 - [2022-10-04] Android 
+** kr3-phone-5.8.02 - [2022-10-25] Android 
+** kr2-phone-5.8.02 - [2022-10-25] Android 
+** kr1-phone-5.8.02 - [2022-10-25] Android 
 - Migrates to API 33
 - Migrates to Billing library 5
 - Fixes delayed purchases on Android
