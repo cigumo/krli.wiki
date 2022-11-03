@@ -1,6 +1,22 @@
 * Changelog - KR1/KR2/KR3
 Public link: http://ironhi.de/b/2SA4YFQ
 
+** kr1-tablet-5.8.08 - [2022-11-03 Thu] - iOS Appstore
+** kr2-tablet-5.8.08 - [2022-11-03 Thu] - iOS Appstore
+** kr3-tablet-5.8.08 - [2022-11-03 Thu] - iOS Appstore
+** kr1-phone-5.8.08 - [2022-11-03 Thu] - iOS Appstore
+** kr2-phone-5.8.08 - [2022-11-03 Thu] - iOS Appstore
+** kr3-phone-5.8.08 - [2022-11-03 Thu] - iOS Appstore
+- ipad: fixes language change confirm background overlay size
+
+** kr2-phone-5.8.07 - [2022-11-03 Thu] - Apple Arcade
+- fixes logging in ios services to prevent crashes with specific strings
+- features: adds new PP bundle for testing privacy policies
+- prevents screen_slots from crashing when iaps not defined
+- tablet: scales screen_consent background and overlays to fit non 4:3 tablet screens
+- fixes device detection and locale detection due to iOS 16 changes in autoreleasepool handling
+- fixes background crashes introduced by changes in iOS 16
+
 ** kr3-phone-5.8.02 - [2022-10-25] Android 
 ** kr2-phone-5.8.02 - [2022-10-25] Android 
 ** kr1-phone-5.8.02 - [2022-10-25] Android 
