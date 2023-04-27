@@ -3,11 +3,11 @@ This wiki is a central knowledgebase about the project issues and support questi
 
 ## Versions using the Love2D engine
 
-| game                   | PC | Mac | Linux | Android | iOS | Switch |
-|------------------------|----|-----|-------|---------|-----|--------|
-| Kingdom Rush           | X  | X   |   X   |    X    |  X   |   X    |
-| Kingdom Rush Frontiers | X  | X   |   X   |    X    |  X   |   X    |
-| Kingdom Rush Origins   | X  | X   |   X   |    X    |  X   |   X    |
+| game                   | PC | Mac | Linux | Android | iOS | Switch | Xbox|
+|------------------------|----|-----|-------|---------|-----|--------|-----|
+| Kingdom Rush           | X  | X   |   X   |    X    |  X   |   X    | X  |
+| Kingdom Rush Frontiers | X  | X   |   X   |    X    |  X   |   X    | X  |
+| Kingdom Rush Origins   | X  | X   |   X   |    X    |  X   |   X    |    |
 
 B: beta
 X: released
