@@ -1,6 +1,14 @@
 * Changelog - KR1/KR2/KR3
 Public link: http://ironhi.de/b/2SA4YFQ
 
+** kr2-phone-6.1.11 - [2023-08-29 Tue] - Android Google Play
+- adds new feature: Challenges
+
+** kr3-console-6.0.02 - [2023-05-25] - Xbox
+** kr2-console-6.0.02 - [2023-03-29] - Xbox
+** kr1-console-6.0.01 - [2023-01-25] - Xbox
+- first xbox releases
+
 ** kr1-tablet-5.8.08 - [2022-11-03 Thu] - iOS Appstore
 ** kr2-tablet-5.8.08 - [2022-11-03 Thu] - iOS Appstore
 ** kr3-tablet-5.8.08 - [2022-11-03 Thu] - iOS Appstore
