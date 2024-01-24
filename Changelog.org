@@ -1,9 +1,9 @@
 * Changelog - KR1/KR2/KR3
 Public link: http://ironhi.de/b/2SA4YFQ
 
-** kr1-phone-6.1.18 - [2024-01-24] - Android Google Play
-** kr2-phone-6.1.18 - [2024-01-24] - Android Google Play
-** kr3-phone-6.1.18 - [2024-01-24] - Android Google Play
+** kr1-phone-6.1.19 - [2024-01-24] - Android Google Play
+** kr2-phone-6.1.19 - [2024-01-24] - Android Google Play
+** kr3-phone-6.1.19 - [2024-01-24] - Android Google Play
 - patches change in how google play game services reports empty game saves list producing error 10 on new games
 - adds consent form before showing ads in the European Union region
 - removes adcolony 
