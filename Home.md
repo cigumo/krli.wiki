@@ -7,7 +7,7 @@ This wiki is a central knowledgebase about the project issues and support questi
 |------------------------|----|-----|-------|---------|-----|--------|-----|
 | Kingdom Rush           | X  | X   |   X   |    X    |  X   |   X    | X  |
 | Kingdom Rush Frontiers | X  | X   |   X   |    X    |  X   |   X    | X  |
-| Kingdom Rush Origins   | X  | X   |   X   |    X    |  X   |   X    |    |
+| Kingdom Rush Origins   | X  | X   |   X   |    X    |  X   |   X    | X  |
 
 B: beta
 X: released
