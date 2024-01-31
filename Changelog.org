@@ -1,6 +1,16 @@
 * Changelog - KR1/KR2/KR3
 Public link: http://ironhi.de/b/2SA4YFQ
 
+** kr1-phone-6.1.22 - [2024-01-24] - Android Google Play
+** kr3-phone-6.1.22 - [2024-01-24] - Android Google Play
+- fixes crash when going back from map
+- fixes missing buttin in message_view causing crash
+- fixes crash in victory screen
+- kr1 and kr3 still have no restore savegame via link functionality 
+
+** kr2-phone-6.1.21 - [2024-01-31] - Android Google Play
+- adds restore savegame via custom link
+
 ** kr1-phone-6.1.19 - [2024-01-24] - Android Google Play
 ** kr2-phone-6.1.19 - [2024-01-24] - Android Google Play
 ** kr3-phone-6.1.19 - [2024-01-24] - Android Google Play
