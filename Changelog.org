@@ -1,6 +1,12 @@
 * Changelog - KR1/KR2/KR3
 Public link: http://ironhi.de/b/2SA4YFQ
 
+** kr1-phone-6.1.24 - [2024-02-06] - Android Google Play
+** kr2-phone-6.1.24 - [2024-02-06] - Android Google Play
+** kr3-phone-6.1.24 - [2024-02-06] - Android Google Play
+- fixes crash in java services 
+- adds restore savegame via custom link to the three games
+
 ** kr1-phone-6.1.22 - [2024-01-24] - Android Google Play
 ** kr3-phone-6.1.22 - [2024-01-24] - Android Google Play
 - fixes crash when going back from map
