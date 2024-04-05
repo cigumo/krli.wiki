@@ -1,6 +1,14 @@
 * Changelog - KR1/KR2/KR3
 Public link: http://ironhi.de/b/2SA4YFQ
 
+** kr1-phone-6.1.25 - [2024-04-05] - iOS Appstore
+** kr2-phone-6.1.25 - [2024-04-05] - iOS Appstore
+** kr3-phone-6.1.25 - [2024-04-05] - iOS Appstore
+- follows new AppStore requirements regarding restricted APIs
+- iOS Firebase update 10.23.0
+- iOS AdMob udpate 11.2.0
+- adds restore savegame via custom link to iPhone
+
 ** kr1-phone-6.1.24 - [2024-02-06] - Android Google Play
 ** kr2-phone-6.1.24 - [2024-02-06] - Android Google Play
 ** kr3-phone-6.1.24 - [2024-02-06] - Android Google Play
