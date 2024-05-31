@@ -1,6 +1,11 @@
 * Changelog - KR1/KR2/KR3
 Public link: http://ironhi.de/b/2SA4YFQ
 
+** kr1-phone-6.1.26 - [2024-05-31] - Android Google Play
+** kr2-phone-6.1.26 - [2024-05-31] - Android Google Play
+** kr3-phone-6.1.26 - [2024-05-31] - Android Google Play
+- Fixes Google Play Pass compliance issue: gems shop shown only on the first launch in the gnome shop
+
 ** kr1-phone-6.1.25 - [2024-04-05] - iOS Appstore
 ** kr2-phone-6.1.25 - [2024-04-05] - iOS Appstore
 ** kr3-phone-6.1.25 - [2024-04-05] - iOS Appstore
