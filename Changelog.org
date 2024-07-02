@@ -3,6 +3,7 @@ Public link: http://ironhi.de/b/2SA4YFQ
 
 ** kr3-phone-6.1.28 - [2024-07-02] - Android Google Play
 - Fixes Firebase push notification permission in Android 13
+- Upgrades to Google Billing Library 7.0 (forcing minSDK to 21)
 
 ** kr1-phone-6.1.26 - [2024-05-31] - Android Google Play
 ** kr2-phone-6.1.26 - [2024-05-31] - Android Google Play
