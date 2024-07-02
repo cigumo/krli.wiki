@@ -1,6 +1,9 @@
 * Changelog - KR1/KR2/KR3
 Public link: http://ironhi.de/b/2SA4YFQ
 
+** kr3-phone-6.1.28 - [2024-07-02] - Android Google Play
+- Fixes Firebase push notification permission in Android 13
+
 ** kr1-phone-6.1.26 - [2024-05-31] - Android Google Play
 ** kr2-phone-6.1.26 - [2024-05-31] - Android Google Play
 ** kr3-phone-6.1.26 - [2024-05-31] - Android Google Play
