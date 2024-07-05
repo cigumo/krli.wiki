@@ -43,6 +43,9 @@ Public link: http://ironhi.de/b/2SA4YFQ
 - updates broken strategy guide links
 - kr2 only: hides weekly challenges tab if none are available
 
+** kr2-phone-6.1.12 - [2023-09-04 Mon] - Android Google Play
+- fixes crash in maps with challenges
+
 ** kr2-phone-6.1.11 - [2023-08-29 Tue] - Android Google Play
 - adds new feature: Challenges
 
