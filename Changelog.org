@@ -2,6 +2,8 @@
 Public link: http://ironhi.de/b/2SA4YFQ
 
 ** kr3-phone-6.1.28 - [2024-07-11] - Android Google Play
+** kr2-phone-6.1.28 - [2024-07-11] - Android Google Play
+** kr1-phone-6.1.28 - [2024-07-11] - Android Google Play
 - Fixes Google Play Games cloud save failing with error 12 in some cases
 - Adds "More Games" label to the button as required by Google
 
