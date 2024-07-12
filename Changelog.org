@@ -1,7 +1,11 @@
 * Changelog - KR1/KR2/KR3
 Public link: http://ironhi.de/b/2SA4YFQ
 
-** kr3-phone-6.1.28 - [2024-07-02] - Android Google Play
+** kr3-phone-6.1.28 - [2024-07-11] - Android Google Play
+- Fixes Google Play Games cloud save failing with error 12 in some cases
+- Adds "More Games" label to the button as required by Google
+
+** kr3-phone-6.1.27 - [2024-07-02] - Android Google Play
 - Fixes Firebase push notification permission in Android 13
 - Upgrades to Google Billing Library 7.0 (forcing minSDK to 21)
 
