@@ -1,6 +1,46 @@
 * Changelog - KR1/KR2/KR3
 Public link: http://ironhi.de/b/2SA4YFQ
 
+** kr1-desktop-6.4.44 - [2026-08-06] - Steam
+** kr2-desktop-6.4.44 - [2026-08-06] - Steam
+** kr3-desktop-6.4.44 - [2026-08-06] - Steam
+
+- Adds in-game news
+- Updates SDL version for the latest desktop builds
+- Fixes news fetch issues on Windows (date format / HTTP headers)
+- Fixes resolution fallback for vertical monitor aspects
+- Fixes video playback when the main window resolution changed before play
+
+** kr2-universal-premium-6.4.24 - [2026-03-30] - iOS Appstore
+
+- Ships universal (x86_64 + arm64) macOS / iOS love binaries
+- Adds PrivacyInfo / App Privacy compliance updates for the premium build
+- Enables hero sales for Bolin, Magnus and Ignus in KR1
+
+** kr1-phone-6.4.22 - [2025-09-29] - iOS Appstore
+** kr1-tablet-6.4.22 - [2025-09-29] - iOS Appstore
+
+- Adds Mountain of Gems in-app
+- Adds support for heroes on sale (separate SKUs)
+- Fixes home indicator behaviour on newer iOS versions
+- Fixes fullscreen / task bar behaviour on iOS
+- Fixes gems store scroll size after adding the new pack
+- Crash protection when store products were not properly synchronized
+
+** kr2-phone-6.4.22 - [2025-10-14] - iOS Appstore
+** kr2-tablet-6.4.22 - [2025-10-14] - iOS Appstore
+** kr3-phone-6.4.22 - [2025-10-14] - iOS Appstore
+** kr3-tablet-6.4.22 - [2025-10-14] - iOS Appstore
+
+- Adds $99.99 gems tier
+- Adds hero pack A/B testing and automatic hero sale config
+- Adjusts offer frequency
+- Fixes mountain of gems missing from remote config products (kr3)
+- Fixes missing stage 22 texture in ipadhd (kr2)
+- Hardens IAP logging / store product sync crash cases
+- Fixes crash on iOS with the push notification rationale message
+- Fixes y offset in engineering cannon and archer shooters
+
 ** kr1-phone-6.2.00 - [2024-08-05] - Android Google Play
 ** kr2-phone-6.2.00 - [2024-08-05] - Android Google Play
 ** kr3-phone-6.2.00 - [2024-08-05] - Android Google Play
