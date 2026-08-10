@@ -1,6 +1,19 @@
 * Changelog - KR1/KR2/KR3
 Public link: http://ironhi.de/b/2SA4YFQ
 
+** kr1-desktop-6.4.46 - [2026-08-10] - Steam
+** kr2-desktop-6.4.46 - [2026-08-10] - Steam
+** kr3-desktop-6.4.46 - [2026-08-10] - Steam
+
+- kr2/kr3 desktop: fixes window app icon
+- fixes cigumo/krli#1592 kr1: allow Alleria wildcat to follow onto winter ice terrain
+- core: moves xp gain order in y_soldier_melee_block_and_attacks to after attack completes
+- kr1: fix Bolin tar duration not scaling with skill level.
+- kr1: add TenShi to Spiked Armor upgrade hero list.
+- kr1/kr3: fix Alleria multishot using physical damage instead of true.
+- news: checks the interval value coming from the server to determine unseen status
+- desktop: fixes missing screen_slots news badge
+
 ** kr1-desktop-6.4.44 - [2026-08-06] - Steam
 ** kr2-desktop-6.4.44 - [2026-08-06] - Steam
 ** kr3-desktop-6.4.44 - [2026-08-06] - Steam
