@@ -8,5 +8,6 @@ OS | Path
 ---|------
 Windows XP | C:\\Documents and Settings\\**username**\\Application Data\\**game**
 Windows 7/8/10 | C:\\Users\\**username**\\AppData\Roaming\\**game**
-Mac | /Users/**username**/Library/Application Support/**game**
+Mac Steam | ~/Library/Application Support/**game**
+Mac Appstore / ~/Library/Containers/com.ironhidegames.kingdomrush.genesis.mac.appstore/Data/Library/Application Support/**game** 
 Linux | ~/.local/share/**game**
