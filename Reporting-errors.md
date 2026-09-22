@@ -10,6 +10,7 @@ Minimum information:
 If the error crashes the game and shows a blue screen, please include:
 - A screenshot or photo of the blue screen.
 - A description of what you were doing before the blue screen.
+- Crash files in the [save game directory](Save-game-files)
 
 If the error is related to gameplay, please include:
 - Description of what you did, what happened and what should have happened. 
